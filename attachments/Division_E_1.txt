@@ -1,0 +1,234 @@
+Canadian Income Tax Act
+DIVISION E.1: Minimum Tax
+=======================
+
+Section 127.5 — Obligation to pay minimum tax
+---------------------------------------------
+Notwithstanding any other provision of this Act but subject to subsection 120.4(3) and section 127.55, where the amount that, but for section 120, would be determined under Division E to be an individual’s tax payable for a taxation year is less than the amount determined under paragraph (a) in respect of the individual for the year, the individual’s tax payable under this Part for the year is the total of
+
+((a))
+  the amount, if any, by which
+((i))
+    the individual’s minimum amount for the year determined under section 127.51
+((ii))
+    the individual’s special foreign tax credit determined under section 127.54 for the year, and
+
+((b))
+  the amount, if any, required by section 120 to be added to the individual’s tax otherwise payable under this Part for the year.
+
+
+Section 127.51 — Minimum amount determined
+------------------------------------------
+An individual’s minimum amount for a taxation year is the amount determined by the formula
+
+
+Section 127.52 — Adjusted taxable income determined
+---------------------------------------------------
+((1))
+  Subject to subsection 127.52(2), an individual’s adjusted taxable income for a taxation year is the amount that would be the individual’s taxable income for the year or the individual’s taxable income earned in Canada for the year, as the case may be, if it were computed on the assumption that
+
+((a))
+  [Repealed, 1999, c. 22, s. 50(2)]
+
+((b))
+  the total of all amounts each of which is an amount deductible under paragraph 20(1)(a) or any of paragraphs 20(1)(c) to 20(1)(f) in computing the individual’s income for the year in respect of a rental or leasing property (other than an amount included in the individual’s share of a loss referred to in paragraph 127.52(1)(c.1)) were the lesser of the total of all amounts otherwise so deductible and the amount, if any, by which the total of
+((i))
+    the total of all amounts each of which is the individual’s income for the year from the renting or leasing of a rental or leasing property owned by the individual or by a partnership, computed without reference to paragraphs 20(1)(a) and 20(1)(c) to 20(1)(f), and
+((ii))
+    the amount, if any, by which
+
+((c))
+  the total of all amounts each of which is an amount deductible under paragraph 20(1)(a) or any of paragraphs 20(1)(c) to 20(1)(f) in computing the individual’s income for the year in respect of a film property referred to in paragraph 127.52(1)(w) of Class 10 of Schedule II to the Income Tax Regulations (other than an amount included in the individual’s share of a loss referred to in paragraph 127.52(1)(c.1)) were the lesser of the total of all amounts otherwise so deductible by the individual for the year and the amount, if any, by which the total of
+((i))
+    the total of all amounts each of which is the individual’s income for the year from the renting or leasing of a film property owned by the individual or by a partnership, computed without reference to paragraphs 20(1)(a) and 20(1)(c) to 20(1)(f), and
+((ii))
+    the amount, if any, by which
+
+((c.1))
+  if, during a partnership’s fiscal period that ends in the year (other than a fiscal period that ends because of subsection 99(1)), the individual’s interest in the partnership is an interest for which an identification number is required to be, or has been, obtained under section 237.1,
+((i))
+    the individual’s share of allowable capital losses of the partnership for the fiscal period were the lesser of
+((ii))
+    the individual’s share of each loss from a business of the partnership for the fiscal period were the lesser of
+((iii))
+    the individual’s share of losses from property of the partnership for the fiscal period were the lesser of
+
+((c.2))
+  where, during a fiscal period of a partnership that ends in the year (other than a fiscal period that ends because of the application of subsection 99(1)),
+((i))
+    the individual is a limited partner of the partnership, or is a member of the partnership who was a specified member of the partnership at all times since becoming a member of the partnership, or
+((ii))
+    the partnership owns a rental or leasing property or a film property and the individual is a member of the partnership,
+((iii))
+    the total of all amounts otherwise so deductible, and
+((iv))
+    the total of all amounts each of which is the individual’s share of any income of the partnership for the fiscal period, determined in accordance with subsection 96(1);
+
+((c.3))
+  the total of all amounts each of which is an amount deductible in computing the individual’s income for the year in respect of a property for which an identification number is required to be, or has been, obtained under section 237.1 (other than an amount to which any of paragraphs 127.52(1)(b) to 127.52(1)(c.2) applies) were nil;
+
+((d))
+  except in respect of dispositions of property occurring before 1986 or to which section 79 applies,
+((i))
+    the references to the fraction applicable to the individual for the year in each of paragraphs 38(a) and (b) and section 41 were read as a reference to “1/1”, and
+((ii))
+    each amount that is designated by a trust for a particular year of the trust in respect of the individual and deemed by subsection 104(21) to be a taxable capital gain for the year of the individual were equal to the amount obtained by the formula
+((iii))
+    [Repealed, 2013, c. 34, s. 271]
+
+((d.1))
+  in respect of a disposition to which paragraph 38(a.1) applies, the portion of that paragraph before subparagraph (i) were read as “a taxpayer’s taxable capital gain for a taxation year from the disposition of a property is equal to 3/10 of the taxpayer’s capital gain for the year from the disposition of the property if”;
+
+((e))
+  the total of all amounts deductible under section 65, 66, 66.1, 66.2, 66.21 or 66.4 or under subsection 29(10) or (12) of the Income Tax Application Rules in computing the individual’s income for the year were the lesser of the amounts otherwise so deductible by the individual for the year and the total of
+((i))
+    the individual’s income for the year from royalties in respect of, and such part of the individual’s income, other than royalties, for the year as may reasonably be considered as attributable to, the production of petroleum, natural gas and minerals, determined before deducting those amounts,
+((i.1))
+    the individual’s income for the year from property, or from the business of selling the product of property, described in Class 43.1 or 43.2 in Schedule II to the Income Tax Regulations , determined before deducting those amounts, and
+((ii))
+    all amounts included in computing the individual’s income for the year under section 59;
+
+((e.1))
+  the total of all amounts each of which is an amount deductible under any of paragraphs 20(1)(c) to 20(1)(f) in computing the individual’s income for the year in respect of a property that is a flow-through share (if the individual is the person to whom the share was issued under an agreement referred to in the definition flow-through share in subsection 66(15)), a Canadian resource property or a foreign resource property were the lesser of the total of the amounts otherwise so determined for the year and the amount, if any, by which
+((i))
+    the total of all amounts each of which is an amount described in subparagraph 127.52(1)(e)(i) or 127.52(1)(e)(ii), determined without reference to paragraphs 20(1)(c) to 20(1)(f),
+((ii))
+    the total of all amounts each of which is an amount deductible under section 65, 66, 66.1, 66.2, 66.21 or 66.4 or under subsection 29(10) or (12) of the Income Tax Application Rules in computing the individual’s income for the year;
+
+((f))
+  subsection 82(1) were read without reference to paragraph 82(1)(b);
+
+((g))
+  the total of all amounts deductible under section 104 in computing the income of a trust for the year were equal to the total of
+((i))
+    the total of all amounts otherwise deductible under that section, and
+((ii))
+    the total of all amounts each of which is
+
+((h))
+  the only amounts deductible under sections 110 to 110.7 in computing the individual’s taxable income for the year or taxable income earned in Canada for the year, as the case may be, were
+((i))
+    the amounts deducted under subsection 110(2),
+((ii))
+    7/5 of the amounts deducted under any of paragraph 110(1)(d.01) and subsections 110.6(2) and (2.1),
+((iii))
+    the amount that would be deductible under paragraph 110(1)(f) if the individual deducted 1/2 of the amount the individual deducted for the year under subparagraph 110(1)(f)(v),
+((iv))
+    1/2 of the amount deducted for the year under subsection 110.7(1),
+((v))
+    the amount deducted under paragraph 110(1)(g), and
+((vi))
+    twice the amount deducted under subsection 110.61(2);
+
+((h.1))
+  the formula in paragraph 110.6(21)(a) were read as
+
+((i))
+  in computing the individual’s taxable income for the year or the individual’s taxable income earned in Canada for the year, as the case may be, the only amounts deductible under
+((i))
+    paragraphs 111(1)(a), 111(1)(c), 111(1)(d) and 111(1)(e) were the lesser of
+((ii))
+    paragraph 111(1)(b) were the lesser of
+
+((j))
+  in computing the individual’s income for the year, the individual deducted 1/2 of the amount deducted for the year under
+((i))
+    paragraphs 8(1)(c) to (e), (g) to (l.2) and (p) to (t),
+((ii))
+    paragraphs 20(1)(c) to (f) in respect of an amount borrowed to earn income from property for the year, other than an amount described under any of paragraphs (b), (c), (c.2), (c.3) and (e.1),
+((iii))
+    paragraphs 60(e), (e.1) and (g),
+((iv))
+    subsections 62(1) and (2),
+((v))
+    subsections 63(1) and (2.2), and
+((vi))
+    section 64.
+
+((2))
+  For the purposes of subsection 127.52(1) and this subsection, any amount deductible under a provision of this Act in computing the income or loss of a partnership for a fiscal period is, to the extent of a member’s share of the partnership’s income or loss, deemed to be deductible by the member under that provision in computing the member’s income for the taxation year in which the fiscal period ends.
+
+((2.1))
+  Where it can reasonably be considered that one of the main reasons that a member of a partnership was not a specified member of the partnership at all times since becoming a member of the partnership is to avoid the application of this section to the member’s interest in the partnership, the member is deemed for the purpose of this section to have been a specified member of the partnership at all times since becoming a member of the partnership.
+
+((3))
+  For the purposes of this section,
+
+
+Section 127.53
+--------------
+[Repealed, 2014, c. 39, s. 45]
+
+
+Section 127.531 — Basic minimum tax credit determined
+-----------------------------------------------------
+An individual’s basic minimum tax credit for a taxation year is the total of all amounts each of which is
+
+((a))
+  1/2 of an amount deducted under any of subsections 118(1), (2), (3) and (10), sections 118.01 to 118.07, subsections 118.3(1), (2) and (3) and sections 118.5 to 118.9 in computing the individual’s tax payable for the year under this Part;
+
+((b))
+  1/2 of the amount that was claimed under section 118.2 in computing the individual’s tax payable for the year under this Part, determined without reference to this Division, to the extent that the amount claimed does not exceed the maximum amount deductible under that section in computing the individual’s tax payable for the year under this Part, determined without reference to this Division;
+
+((c))
+  4/5 of the amount that was claimed under section 118.1 in computing the individual’s tax payable for the year under this Part, determined without reference to this Division, to the extent that the amount claimed does not exceed the maximum amount deductible under that section in computing the individual’s tax payable for the year under this Part, determined without reference to this Division; and
+
+((d))
+  an amount deducted under section 119 or subsection 127(1) in computing the individual’s tax payable for the year under this Part.
+
+
+Section 127.54 — Definitions
+----------------------------
+((1))
+  In this section,
+
+((2))
+  For the purposes of section 127.5, an individual’s special foreign tax credit for a taxation year is the greater of
+
+((a))
+  the total of all amounts deductible under section 126 from the individual’s tax for the year, and
+
+((b))
+  the lesser of
+((i))
+    the individual’s foreign taxes for the year, and
+((ii))
+    the amount determined by the formula
+
+
+Section 127.55 — Application of s. 127.5
+----------------------------------------
+Section 127.5 does not apply in respect of
+
+((a))
+  a return of income of an individual filed under subsection 70(2), paragraph 104(23)(d) or 128(2)(e) or subsection 150(4);
+
+((b))
+  [Repealed, 2001, c. 17, s. 121(1)]
+
+((c))
+  an individual for the taxation year in which the individual dies;
+
+((d))
+  an individual for the 1986 taxation year if the individual dies in 1987;
+
+((e))
+  a trust described in paragraph 104(4)(a) or (a.1) for its taxation year that includes the day determined in respect of the trust under that paragraph; and
+
+((f))
+  a taxation year of a trust throughout which the trust is
+((i))
+    a trust referred to in paragraph 150(1.2)(f), (g), (i), (j), (l) or (n),
+((ii))
+    an investment fund (as defined in subsection 251.2(1)) unless the trust qualifies as an investment fund because of or in connection with a transaction or event or series of transactions or events one of the main purposes of which is to avoid tax under this Division,
+((iii))
+    a trust
+((iv))
+    a trust that is exempt from tax under this Part,
+((v))
+    a trust described in subsection 143(1),
+((vi))
+    a unit trust if the total fair market value of the units of the trust that are listed on a designated stock exchange represents all or substantially all of the total fair market value of all the units of the trust, or
+((vii))
+    an employee ownership trust.
+

@@ -1,0 +1,1936 @@
+Canadian Income Tax Act
+DIVISION C: Computation of Taxable Income
+=======================
+
+Section 110 — Definitions
+-------------------------
+((0.1))
+  The following definitions apply in this section.
+
+((1))
+  For the purpose of computing the taxable income of a taxpayer for a taxation year, there may be deducted such of the following amounts as are applicable
+
+((d))
+  an amount equal to 1/2 of the amount of the benefit deemed by subsection 7(1) to have been received by the taxpayer in the year in respect of a security (other than a security that is a non-qualified security) that a particular qualifying person has agreed after February 15, 1984 to sell or issue under an agreement, in respect of the transfer or other disposition of rights under the agreement or as a result of the death of the taxpayer because the taxpayer immediately before death owned a right to acquire the security under the agreement, if
+((i))
+    the security was acquired under the agreement
+((i.1))
+    the security
+((ii))
+    where rights under the agreement were not acquired by the taxpayer as a result of a disposition of rights to which subsection 7(1.4) applied,
+((iii))
+    where rights under the agreement were acquired by the taxpayer as a result of one or more dispositions to which subsection 7(1.4) applied,
+
+((d.01))
+  subject to subsection (2.1), if the taxpayer disposes of a security acquired in the year by the taxpayer under an agreement referred to in subsection 7(1) by making a gift of the security to a qualified donee, an amount in respect of the disposition of the security equal to 1/2 of the lesser of the benefit deemed by paragraph 7(1)(a) to have been received by the taxpayer in the year in respect of the acquisition of the security and the amount that would have been that benefit had the value of the security at the time of its acquisition by the taxpayer been equal to the value of the security at the time of the disposition, if
+((i))
+    the security is a security described in subparagraph 38(a.1)(i),
+((ii))
+    [Repealed, 2002, c. 9, s. 33(1)]
+((iii))
+    the gift is made in the year and on or before the day that is 30 days after the day on which the taxpayer acquired the security, and
+((iv))
+    the taxpayer is entitled to a deduction under paragraph (d) in respect of the acquisition of the security;
+
+((d.1))
+  where the taxpayer
+((i))
+    is deemed, under paragraph 7(1)(a) by virtue of subsection 7(1.1), to have received a benefit in the year in respect of a share acquired by the taxpayer after May 22, 1985,
+((ii))
+    has not disposed of the share (otherwise than as a consequence of the taxpayer’s death) or exchanged the share within two years after the date the taxpayer acquired it, and
+((iii))
+    has not deducted an amount under paragraph 110(1)(d) in respect of the benefit in computing the taxpayer’s taxable income for the year,
+
+((d.2))
+  where the taxpayer has, under paragraph 35(1)(d), included an amount in the taxpayer’s income for the year in respect of a share received after May 22, 1985, an amount equal to 1/2 of that amount unless that amount is exempt from income tax in Canada by reason of a provision contained in a tax convention or agreement with another country that has the force of law in Canada;
+
+((d.3))
+  where the taxpayer has, under subsection 147 (10.4), included an amount in computing the taxpayer’s income for the year, an amount equal to 1/2 of that amount;
+
+((e))
+  an amount equal to the amount of the benefit in respect of employment with the taxpayer deemed by subsection 7(1) to have been received by an individual in the year in respect of a non-qualified security that the taxpayer (or a qualifying person that does not deal at arm’s length with the taxpayer) has agreed to sell or issue under an agreement with the individual, if
+((i))
+    the taxpayer is a qualifying person,
+((ii))
+    at the time the agreement was entered into, the individual was an employee of the taxpayer,
+((iii))
+    the amount is not claimed as a deduction in computing the taxable income of another qualifying person,
+((iv))
+    an amount would have been deductible in computing the taxable income of the individual under paragraph (d) if the security were not a non-qualified security,
+((v))
+    in the case of an individual who is not resident in Canada throughout the year, the benefit deemed by subsection 7(1) to have been received by the individual was included in computing the taxable income earned in Canada of the individual for the year, and
+((vi))
+    the notification requirements in subsection (1.9) are met in respect of the security;
+
+((f))
+  any social assistance payment made on the basis of a means, needs or income test and included because of clause 56(1)(a)(i)(A) or paragraph 56(1)(u) in computing the taxpayer’s income for the year or any amount that is
+((i))
+    an amount exempt from income tax in Canada because of a provision contained in a tax convention or agreement with another country that has the force of law in Canada,
+((ii))
+    compensation received under an employees’ or workers’ compensation law of Canada or a province in respect of an injury, disability or death, except any such compensation received by a person as the employer or former employer of the person in respect of whose injury, disability or death the compensation was paid,
+((iii))
+    income from employment with a prescribed international organization,
+((iv))
+    the taxpayer’s income from employment with a prescribed international non-governmental organization, where the taxpayer
+((v))
+    the lesser of
+
+((g))
+  any amount that
+((i))
+    is received by the taxpayer in the year under a program referred to in subparagraph 56(1)(r)(ii) or (iii), a program established under the authority of the Department of Employment and Social Development Act or a prescribed program,
+((ii))
+    is financial assistance for the payment of tuition fees of the taxpayer that are not included in computing an amount deductible under subsection 118.5(1) in computing the taxpayer’s tax payable under this Part for any taxation year,
+((iii))
+    is included in computing the taxpayer’s income for the year, and
+((iv))
+    is not otherwise deductible in computing the taxpayer’s taxable income for the year;
+
+((h))
+  35 per cent of the total of all benefits (in this paragraph referred to as “U.S. social security benefits”) that are received by the taxpayer in the taxation year and to which paragraph 5 of Article XVIII of the Convention between Canada and the United States of America with respect to Taxes on Income and on Capital as set out in Schedule I to the Canada-United States Tax Convention Act, 1984 , S.C. 1984, c. 20, applies, if
+((i))
+    the taxpayer has continuously during a period that begins before 1996 and ends in the taxation year, been resident in Canada, and has received U.S. social security benefits in each taxation year that ends in that period, or
+((ii))
+    in the case where the benefits are payable to the taxpayer in respect of a deceased individual,
+
+((i))
+  [Repealed, 1994, c. 7, Sch. II, s. 78(3)]
+
+((j))
+  [Repealed, 2017, c. 20, s. 8]
+
+((k))
+  the amount determined by multiplying the taxpayer’s tax payable under subsection 191.1(1) for the year by
+((i))
+    if the taxation year ends before 2010, 3,
+((ii))
+    if the taxation year ends after 2009 and before 2012, 3.2, and
+((iii))
+    if the taxation year ends after 2011, 3.5.
+
+((1.1))
+  For the purpose of computing the taxable income of a taxpayer for a taxation year, paragraph (1)(d) shall be read without reference to its subparagraph (i) in respect of a right granted to the taxpayer under an agreement to sell or issue securities referred to in subsection 7(1) if
+
+((a))
+  the particular qualifying person elects in prescribed form that neither the particular qualifying person nor any person not dealing at arm’s length with the particular qualifying person will deduct in computing its income for a taxation year any amount (other than a designated amount described in subsection (1.2)) in respect of a payment to or for the benefit of a taxpayer for the taxpayer’s transfer or disposition of that right;
+
+((b))
+  the particular qualifying person files the election with the Minister;
+
+((c))
+  the particular qualifying person provides the taxpayer or, if the taxpayer is deceased, the graduated rate estate of the taxpayer, with evidence in writing of the election; and
+
+((d))
+  the taxpayer or, if the taxpayer is deceased, the graduated rate estate of the taxpayer, files the evidence with the Minister with the taxpayer’s return of income for the year in which a deduction under paragraph (1)(d) is claimed.
+
+((1.2))
+  For the purposes of subsections (1.1) and (1.44), an amount is a designated amount if the following conditions are met:
+
+((a))
+  the amount would otherwise be deductible in computing the income of the particular qualifying person in the absence of subsections (1.1) and (1.44);
+
+((b))
+  the amount is payable to a person
+((i))
+    with whom the particular qualifying person deals at arm’s length, and
+((ii))
+    who is neither an employee of the particular qualifying person nor of any person not dealing at arm’s length with the particular qualifying person; and
+
+((c))
+  the amount is payable in respect of an arrangement entered into for the purpose of managing the particular qualifying person’s financial risk associated with a potential increase in value of the securities under the agreement described in subsection (1.1) or (1.44).
+
+((1.3))
+  Subsection (1.31) applies to a taxpayer in respect of an agreement if
+
+((a))
+  a particular qualifying person agrees to sell or issue securities of the particular qualifying person (or another qualifying person that does not deal at arm’s length with the particular qualifying person) to the taxpayer under the agreement;
+
+((b))
+  at the time the agreement is entered into (in this subsection and subsection (1.31) referred to as the “relevant time”), the taxpayer is an employee of the particular qualifying person or of a qualifying person that does not deal at arm’s length with the particular qualifying person; and
+
+((c))
+  at the relevant time, any of the following persons is a specified person:
+((i))
+    the particular qualifying person,
+((ii))
+    the other qualifying person, if any, referred to in paragraph (a), or
+((iii))
+    the other qualifying person, if any, referred to in paragraph (b).
+
+((1.31))
+  If this subsection applies to a taxpayer in respect of an agreement, the securities to be sold or issued under the agreement, for each vesting year of those securities, are deemed to be non-qualified securities for the purposes of this section in the proportion determined by the formula
+
+((1.4))
+  If subsection (1.31) applies to a taxpayer in respect of an agreement and the particular qualifying person referred to in paragraph (1.3)(a) designates one or more securities to be sold or issued under the agreement as non-qualified securities, the following rules apply:
+
+((a))
+  those securities are deemed to be non-qualified securities for the purposes of this section; and
+
+((b))
+  the particular qualifying person may not elect under subsection (1.1) in respect of a right to acquire those securities.
+
+((1.41))
+  If a taxpayer acquires a security under an agreement and the acquired security could be a security that is not a non-qualified security, the security is to be considered a security that is not a non-qualified security for the purposes of this section.
+
+((1.42))
+  If two or more agreements to sell or issue options are entered into at the same time and the particular qualifying person referred to in subsection (1.3) designates the order of the agreements, then the agreements are deemed to have been entered into in that order for the purposes of paragraph (b) of the description of D in subsection (1.31).
+
+((1.43))
+  Subsection (1.44) applies in respect of a taxpayer’s right to acquire a security under an agreement if
+
+((a))
+  subsection (1.31) applies to the taxpayer in respect of the agreement;
+
+((b))
+  the security is not a non-qualified security; and
+
+((c))
+  a payment is made to or for the benefit of the taxpayer for the taxpayer’s transfer or disposition of the right.
+
+((1.44))
+  If this subsection applies in respect of a taxpayer’s right to acquire a security under an agreement
+
+((a))
+  no qualifying person may deduct, in computing its income for a taxation year, an amount (other than a designated amount described in subsection (1.2)) in respect of the payment referred to in paragraph (1.43)(c); and
+
+((b))
+  paragraph (1)(d) shall, in respect of the right, be read without reference to its subparagraph (i).
+
+((1.5))
+  For the purpose of paragraph (1)(d),
+
+((a))
+  the amount payable by a taxpayer to acquire a security under an agreement referred to in subsection 7(1) shall be determined without reference to any change in the value of a currency of a country other than Canada, relative to Canadian currency, occurring after the agreement was made;
+
+((b))
+  the fair market value of a security at the time an agreement in respect of the security was made shall be determined on the assumption that all specified events associated with the security that occurred after the agreement was made and before the sale or issue of the security or the disposition of the taxpayer’s rights under the agreement in respect of the security, as the case may be, had occurred immediately before the agreement was made; and
+
+((c))
+  in determining the amount that was included, in respect of a security that a qualifying person has agreed to sell or issue to a taxpayer, in the amount determined under subparagraph 7(1.4)(c)(ii) for the purpose of determining if the condition in paragraph 7(1.4)(c) was satisfied with respect to a particular disposition, an assumption shall be made that all specified events associated with the security that occurred after the particular disposition and before the sale or issue of the security or the taxpayer’s subsequent disposition of rights under the agreement in respect of the security, as the case may be, had occurred immediately before the particular disposition.
+
+((1.6))
+  For the purpose of subsection (1.5), a specified event associated with a security is
+
+((a))
+  where the security is a share of the capital stock of a corporation,
+((i))
+    a subdivision or consolidation of shares of the capital stock of the corporation,
+((ii))
+    a reorganization of share capital of the corporation, and
+((iii))
+    a stock dividend of the corporation; and
+
+((b))
+  where the security is a unit of a mutual fund trust,
+((i))
+    a subdivision or consolidation of the units of the trust, and
+((ii))
+    an issuance of units of the trust as payment, or in satisfaction of a person’s right to enforce payment, out of the trust’s income (determined before the application of subsection 104(6)) or out of the trust’s capital gains.
+
+((1.7))
+  If the amount payable by a taxpayer to acquire securities under an agreement referred to in subsection 7(1) is reduced at any particular time and the conditions in subsection (1.8) are satisfied in respect of the reduction,
+
+((a))
+  the rights (referred to in this subsection and subsection (1.8) as the “old rights”) that the taxpayer had under the agreement immediately before the particular time are deemed to have been disposed of by the taxpayer immediately before the particular time;
+
+((b))
+  the rights (referred to in this subsection and subsection (1.8) as the “new rights”) that the taxpayer has under the agreement at the particular time are deemed to be acquired by the taxpayer at the particular time; and
+
+((c))
+  the taxpayer is deemed to receive the new rights as consideration for the disposition of the old rights.
+
+((1.8))
+  The following are the conditions in respect of the reduction:
+
+((a))
+  that the taxpayer would not be entitled to a deduction under paragraph (1)(d) if the taxpayer acquired securities under the agreement immediately after the particular time and this section were read without reference to subsection (1.7); and
+
+((b))
+  that the taxpayer would be entitled to a deduction under paragraph (1)(d) if the taxpayer
+((i))
+    disposed of the old rights immediately before the particular time,
+((ii))
+    acquired the new rights at the particular time as consideration for the disposition, and
+((iii))
+    acquired securities under the agreement immediately after the particular time.
+
+((1.9))
+  If a security to be issued or sold under an agreement between an employee and a qualifying person is a non-qualified security, the employer of the employee shall
+
+((a))
+  notify the employee in writing that the security is a non-qualified security no later than 30 days after the day that the agreement is entered into; and
+
+((b))
+  notify the Minister in prescribed form that the security is a non-qualified security on or before the filing-due date for the taxation year of the qualifying person that includes the time that the agreement is entered into.
+
+((2))
+  Where an individual is, during a taxation year, a member of a religious order and has, as such, taken a vow of perpetual poverty, the individual may deduct in computing the individual’s taxable income for the year an amount equal to the total of the individual’s superannuation or pension benefits and the individual’s earned income for the year (within the meaning assigned by section 63) if, of the individual’s income, that amount is paid in the year to the order.
+
+((2.1))
+  Where a taxpayer, in exercising a right to acquire a security that a particular qualifying person has agreed to sell or issue to the taxpayer under an agreement referred to in subsection 7(1), directs a broker or dealer appointed or approved by the particular qualifying person (or by a qualifying person that does not deal at arm’s length with the particular qualifying person) to immediately dispose of the security and pay all or a portion of the proceeds of disposition of the security to a qualified donee,
+
+((a))
+  if the payment is a gift, the taxpayer is deemed, for the purpose of paragraph (1)(d.01), to have disposed of the security by making a gift of the security to the qualified donee at the time the payment is made; and
+
+((b))
+  the amount deductible under paragraph (1)(d.01) by the taxpayer in respect of the disposition of the security is the amount determined by the formula
+
+
+Section 110.1 — Deduction for gifts
+-----------------------------------
+((1))
+  For the purpose of computing the taxable income of a corporation for a taxation year, there may be deducted such of the following amounts as the corporation claims
+
+((a))
+  the total of all amounts each of which is the eligible amount of a gift (other than a gift described in paragraph (c) or (d)) made by the corporation in the year or in any of the five preceding taxation years to a qualified donee, not exceeding the lesser of the corporation’s income for the year and the amount determined by the formula
+
+((a.1))
+  [Repealed, 2017, c. 20, s. 9]
+
+((b))
+  [Repealed, 2014, c. 39, s. 29]
+
+((c))
+  the total of all amounts each of which is the eligible amount of a gift (other than a gift described in paragraph (d)) of an object that the Canadian Cultural Property Export Review Board has determined meets the criterion set out in paragraph 29(3)(b) of the Cultural Property Export and Import Act , which gift was made by the corporation in the year or in any of the five preceding taxation years to an institution or a public authority in Canada that was, at the time the gift was made, designated under subsection 32(2) of that Act either generally or for a specified purpose related to that object; and
+
+((d))
+  the total of all amounts each of which is the eligible amount of a gift of land (including a covenant or an easement to which land is subject or, in the case of land in the Province of Quebec, a personal servitude (the rights to which the land is subject and which has a term of not less than 100 years) or a real servitude) if
+((i))
+    the fair market value of the gift is certified by the Minister of the Environment,
+((ii))
+    the land is certified by that Minister, or by a person designated by that Minister, to be ecologically sensitive land, the conservation and protection of which is, in the opinion of that Minister or the designated person, important to the preservation of Canada’s environmental heritage, and
+((iii))
+    the gift was made by the corporation in the year or in any of the 10 preceding taxation years to a qualified donee that is
+
+((1.1))
+  For the purpose of determining the amount deductible under subsection 110.1(1) in computing a corporation’s taxable income for a taxation year,
+
+((a))
+  an amount in respect of a gift is deductible only to the extent that it exceeds amounts in respect of the gift deducted under that subsection in computing the corporation’s taxable income for preceding taxation years; and
+
+((b))
+  no amount in respect of a gift made in a particular taxation year is deductible under any of paragraphs 110.1(1)(a) to (d) until amounts deductible under that paragraph in respect of gifts made in taxation years preceding the particular year have been deducted.
+
+((1.2))
+  Notwithstanding paragraph 88(1)(e.6), if control of a particular corporation is acquired at any time by a person or group of persons,
+
+((a))
+  no amount is deductible under any of paragraphs (1)(a) to (d) in computing any corporation’s taxable income for a taxation year that ends on or after that time in respect of a gift made by the particular corporation before that time; and
+
+((b))
+  no amount is deductible under any of paragraphs (1)(a) to (d) in computing any corporation’s taxable income for a taxation year that ends on or after that time in respect of a gift made by any corporation on or after that time if the property that is the subject of the gift was acquired by the particular corporation under an arrangement under which it was expected that control of the particular corporation would be so acquired by a person or group of persons, other than a qualified donee that received the gift, and the gift would be so made.
+
+((2))
+  An eligible amount of a gift shall not be included for the purpose of determining a deduction under subsection (1) unless the making of the gift is evidenced by filing with the Minister
+
+((a))
+  a receipt for the gift that contains prescribed information;
+
+((b))
+  in the case of a gift described in paragraph (1)(c), the certificate issued under subsection 33(1) of the Cultural Property Export and Import Act ; and
+
+((c))
+  in the case of a gift described in paragraph (1)(d), both certificates referred to in that paragraph.
+
+((2.1))
+  Subsection (3) applies in circumstances where
+
+((a))
+  a corporation makes a gift at any time of
+((i))
+    capital property to a qualified donee, or
+((ii))
+    in the case of a corporation not resident in Canada, real or immovable property situated in Canada to a prescribed donee who provides an undertaking, in a form satisfactory to the Minister, to the effect that the property will be held for use in the public interest; and
+
+((b))
+  the fair market value of the property otherwise determined at that time exceeds
+((i))
+    in the case of depreciable property of a prescribed class, the lesser of the undepreciated capital cost of that class at the end of the taxation year of the corporation that includes that time (determined without reference to the proceeds of disposition designated in respect of the property under subsection (3)) and the adjusted cost base to the corporation of the property immediately before that time, and
+((ii))
+    in any other case, the adjusted cost base to the corporation of the property immediately before that time.
+
+((3))
+  If this subsection applies in respect of a gift by a corporation of property, and the corporation designates an amount in respect of the gift in its return of income under section 150 for the year in which the gift is made, the amount so designated is deemed to be its proceeds of disposition of the property and, for the purpose of subsection 248(31), the fair market value of the gift, but the amount so designated may not exceed the fair market value of the property otherwise determined and may not be less than the greater of
+
+((a))
+  in the case of a gift made after December 20, 2002, the amount of the advantage, if any, in respect of the gift, and
+
+((b))
+  the amount determined under subparagraph (2.1)(b)(i) or (ii), as the case may be, in respect of the property.
+
+((4))
+  If at the end of a fiscal period of a partnership a corporation is a member of the partnership, its share of any amount that would, if the partnership were a person, be the eligible amount of a gift made by the partnership to any donee is, for the purpose of this section, deemed to be the eligible amount of a gift made to that donee by the corporation in its taxation year in which the fiscal period of the partnership ends.
+
+((5))
+  For the purposes of applying subparagraph 69(1)(b)(ii), this section and section 207.31 in respect of a gift described in paragraph (1)(d) that is made by a taxpayer, the amount that is the fair market value (or, for the purpose of subsection (3), the fair market value otherwise determined) of the gift at the time the gift was made and, subject to subsection (3), the taxpayer’s proceeds of disposition of the gift, is deemed to be the amount determined by the Minister of the Environment to be
+
+((a))
+  where the gift is land, the fair market value of the gift; or
+
+((b))
+  where the gift is a covenant or an easement to which land is subject or, in the case of land in the Province of Quebec, a real or personal servitude, the greater of
+((i))
+    the fair market value otherwise determined of the gift, and
+((ii))
+    the amount by which the fair market value of the land is reduced as a result of the making of the gift.
+
+((6))
+  Subsections 118.1(13) to (14) and (16) to (20) apply to a corporation as if the references in those subsections to an individual were read as references to a corporation and as if a non-qualifying security of a corporation included a share (other than a share listed on a designated stock exchange) of the capital stock of the corporation.
+
+((7))
+  If, but for this subsection, a corporation (other than a corporation that was a predecessor corporation in an amalgamation to which subsection 87(1) applied or a corporation that was wound up in a winding-up to which subsection 88(1) applied) would be deemed by subsection 118.1(13) to have made a gift after the corporation ceased to exist, for the purpose of this section, the corporation is deemed to have made the gift in its last taxation year, except that the amount of interest payable under any provision of this Act is the amount that it would be if this subsection did not apply to the gift.
+
+((8) and (9))
+  [Repealed, 2017, c. 20, s. 9]
+
+((10))
+  Subject to subsections (12) and (13), if a corporation has granted an option to a qualified donee in a taxation year, no amount in respect of the option is to be included in computing an amount under any of paragraphs (1)(a) to (d) in respect of the corporation for any year.
+
+((11))
+  Subsection (12) applies if
+
+((a))
+  an option to acquire a property of a corporation is granted to a qualified donee;
+
+((b))
+  the option is exercised so that the property is disposed of by the corporation and acquired by the qualified donee at a particular time; and
+
+((c))
+  either
+((i))
+    the amount that is 80% of the fair market value of the property at the particular time is greater than or equal to the total of
+((ii))
+    the corporation establishes to the satisfaction of the Minister that the granting of the option or the disposition of the property was made by the corporation with the intention to make a gift to the qualified donee.
+
+((12))
+  If this subsection applies, notwithstanding subsection 49(3),
+
+((a))
+  the corporation is deemed to have received proceeds of disposition of the property equal to the property’s fair market value at the particular time; and
+
+((b))
+  there shall be included in the total referred to in paragraph (1)(a), for the corporation’s taxation year that includes the particular time, the amount by which the property’s fair market value exceeds the total described in subparagraph (11)(c)(i).
+
+((13))
+  If an option to acquire a particular property of a corporation is granted to a qualified donee and the option is disposed of by the qualified donee (otherwise than by the exercise of the option) at a particular time
+
+((a))
+  the corporation is deemed to have disposed of a property at the particular time
+((i))
+    the adjusted cost base of which to the corporation immediately before the particular time is equal to the consideration, if any, paid by the qualified donee for the option, and
+((ii))
+    the proceeds of disposition of which are equal to the lesser of the fair market value of the particular property at the particular time and the fair market value of any consideration (other than a non-qualifying security of any person) received by the qualified donee for the option; and
+
+((b))
+  there shall be included in the total referred to in paragraph (1)(a) for the corporation’s taxation year that includes the particular time the amount, if any, by which the proceeds of disposition as determined by paragraph (a) exceed the consideration, if any, paid by the qualified donee for the option.
+
+((14))
+  Subsection (15) applies if a qualified donee has issued to a corporation a receipt referred to in subsection (2) in respect of a transfer of a property (in this subsection and subsection (15) referred to as the “original property”) and a particular property that is
+
+((a))
+  the original property is later transferred to the corporation (unless that later transfer is reasonable consideration or remuneration for property acquired by or services rendered to a person); or
+
+((b))
+  any other property that may reasonably be considered compensation for or a substitute for, in whole or in part, the original property, is later transferred to the corporation.
+
+((15))
+  If this subsection applies, then
+
+((a))
+  irrespective of whether the transfer of the original property by the corporation to the qualified donee referred to in subsection (14) was a gift, the corporation is deemed not to have disposed of the original property at the time of that transfer nor to have made a gift;
+
+((b))
+  if the particular property is identical to the original property, the particular property is deemed to be the original property; and
+
+((c))
+  if the particular property is not the original property, then
+((i))
+    the corporation is deemed to have disposed of the original property at the time that the particular property is transferred to the corporation for proceeds of disposition equal to the greater of the fair market value of the particular property at that time and the fair market value of the original property at the time that it was transferred by the corporation to the donee, and
+((ii))
+    if the transfer of the original property by the corporation would be a gift if this section were read without reference to paragraph (a), the corporation is deemed to have, at the time of that transfer, transferred to the donee a property that is the subject of a gift having a fair market value equal to the amount, if any, by which the fair market value of the original property at the time of that transfer exceeds the fair market value of the particular property at the time that it is transferred to the corporation.
+
+((16))
+  If subsection (15) applies in respect of a transfer of property to a corporation and that property has a fair market value greater than $50, the transferor must file an information return containing prescribed information with the Minister not later than 90 days after the day on which the property was transferred and provide a copy of the return to the corporation.
+
+((17))
+  If subsection (15) applies in respect of a transfer of property to a corporation, the Minister may reassess a return of income of any person to the extent that the reassessment can reasonably be regarded as relating to the transfer.
+
+
+    Lump-sum Payments
+
+Section 110.2 — Definitions
+---------------------------
+((1))
+  The definitions in this subsection apply in this section and section 120.31.
+
+((2))
+  There may be deducted in computing the taxable income of an individual (other than a trust) for a particular taxation year the total of all amounts each of which is a specified portion of a qualifying amount received by the individual in the particular year, if that total is $3,000 or more.
+
+
+Section 110.4
+-------------
+[Repealed, 2000, c. 19, s. 18]
+
+
+Section 110.5 — Additions for foreign tax deductions
+----------------------------------------------------
+There shall be added to a corporation’s taxable income otherwise determined for a taxation year such amount as the corporation may claim to the extent that the addition thereof
+
+((a))
+  increases any amount deductible by the corporation under subsection 126(1) or (2) for the year; and
+
+((b))
+  does not increase an amount deductible by the corporation under any of sections 125, 125.1, 127, 127.2 and 127.3 for the year.
+
+
+Section 110.6 — Definitions
+---------------------------
+((1))
+  For the purposes of this section,
+
+((1.1))
+  For the purposes of the definitions qualified small business corporation share and share of the capital stock of a family farm or fishing corporation in subsection (1), the fair market value of a net income stabilization account is deemed to be nil.
+
+((1.2))
+  [Repealed, 2014, c. 39, s. 30]
+
+((1.3))
+  For the purpose of applying the definition qualified farm or fishing property , in subsection (1), of an individual, at any time, a property owned at that time by the individual, the spouse or common-law partner of the individual, or a partnership, an interest in which is an interest in a family farm or fishing partnership of the individual or of the individual’s spouse or common-law partner, will not be considered to have been used in the course of carrying on a farming or fishing business in Canada, unless
+
+((a))
+  the following apply in respect of the property or property for which the property was substituted (in this paragraph referred to as “the property”),
+((i))
+    the property was owned throughout the period of at least 24 months immediately preceding that time by one or more of
+((ii))
+    either
+
+((b))
+  [Repealed, 2013, c. 34, s. 240]
+
+((c))
+  if the property or property for which the property was substituted was last acquired by the individual or partnership before June 18, 1987 or after June 17, 1987 under an agreement in writing entered into before that date,
+((i))
+    in the year the property was disposed of by the individual, the property was used principally in the course of carrying on the business of farming in Canada by
+((ii))
+    in at least five years during which the property was owned by a person described in any of clauses (A) to (E), the property was used principally in the course of carrying on the business of farming in Canada by
+
+((2))
+  In computing the taxable income for a taxation year of an individual (other than a trust) who was resident in Canada throughout the year and who disposed of qualified farm or fishing property in the year or a preceding taxation year (or who disposed of before 2014 property that was qualified farm property or qualified fishing property at the time of disposition), there may be deducted such amount as the individual may claim not exceeding the least of
+
+((a))
+  the amount determined by the formula
+
+((b))
+  the individual’s cumulative gains limit at the end of the year,
+
+((c))
+  the individual’s annual gains limit for the year, and
+
+((d))
+  the amount that would be determined in respect of the individual for the year under paragraph 3(b) in respect of capital gains and capital losses if the only properties referred to in that paragraph were properties that, at the time they were disposed of, were qualified farm properties, qualified fishing properties or qualified farm or fishing properties.
+
+((2.1))
+  In computing the taxable income for a taxation year of an individual (other than a trust) who was resident in Canada throughout the year and who disposed of a share of a corporation in the year or a preceding taxation year and after June 17, 1987 that, at the time of disposition, was a qualified small business corporation share of the individual, there may be deducted such amount as the individual may claim not exceeding the least of
+
+((a))
+  the amount determined by the formula in paragraph (2)(a) in respect of the individual for the year,
+
+((b))
+  the amount, if any, by which the individual’s cumulative gains limit at the end of the year exceeds the amount deducted under subsection 110.6(2) in computing the individual’s taxable income for the year,
+
+((c))
+  the amount, if any, by which the individual’s annual gains limit for the year exceeds the amount deducted under subsection 110.6(2) in computing the individual’s taxable income for the year, and
+
+((d))
+  the amount that would be determined in respect of the individual for the year under paragraph 3(b) (to the extent that that amount is not included in computing the amount determined under paragraph (2)(d) in respect of the individual) in respect of capital gains and capital losses if the only properties referred to in paragraph 3(b) were qualified small business corporation shares of the individual.
+
+((2.2))
+  In computing the taxable income for a taxation year of an individual (other than a trust) who was resident in Canada throughout the year and who disposed of qualified farm or fishing property in the year or a preceding taxation year and after April 20, 2015, there may be deducted an amount claimed by the individual that does not exceed the least of
+
+((a))
+  the amount, if any, by which $500,000 exceeds the total of
+((i))
+    $400,000 adjusted for each year after 2014 in the manner set out by section 117.1, and
+((ii))
+    the total of all amounts each of which is an amount deducted under this subsection in computing the individual’s taxable income for a preceding taxation year that ended after 2014,
+
+((b))
+  the amount, if any, by which the individual’s cumulative gains limit at the end of the year exceeds the total of all amounts each of which is an amount deducted by the individual under subsection (2) or (2.1) in computing the individual’s taxable income for the year,
+
+((c))
+  the amount, if any, by which the individual’s annual gains limit for the year exceeds the total of all amounts each of which is an amount deducted by the individual under subsection (2) or (2.1) in computing the individual’s taxable income for the year, and
+
+((d))
+  the amount that would be determined in respect of the individual for the year under paragraph 3(b) in respect of capital gains and capital losses if the only properties referred to in that paragraph were qualified farm or fishing properties disposed of by the individual after April 20, 2015.
+
+((2.3))
+  Subsection (2.2) does not apply in computing the taxable income for a taxation year of an individual unless the individual has claimed the maximum amount that could be claimed under subsections (2) and (2.1) for the taxation year.
+
+((3))
+  [Repealed, 1995, c. 3, s. 32]
+
+((4))
+  Notwithstanding subsections (2) and (2.1), the total amount that may be deducted under this section in computing an individual’s income for a taxation year shall not exceed the total of the amount determined by the formula in paragraph (2)(a) and the amount that may be deducted under subsection (2.2), in respect of the individual for the year.
+
+((5))
+  For the purposes of subsections (2) to (2.2), an individual is deemed to have been resident in Canada throughout a particular taxation year if
+
+((a))
+  the individual was resident in Canada at any time in the particular taxation year; and
+
+((b))
+  the individual was resident in Canada throughout the immediately preceding taxation year or throughout the immediately following taxation year.
+
+((6))
+  Notwithstanding subsections (2) to (2.2), no amount may be deducted under this section in respect of a capital gain of an individual for a particular taxation year in computing the individual’s taxable income for the particular taxation year or any subsequent year, if
+
+((a))
+  the individual knowingly or under circumstances amounting to gross negligence
+((i))
+    fails to file the individual’s return of income for the particular taxation year within one year after the taxpayer’s filing-due date for the particular taxation year, or
+((ii))
+    fails to report the capital gain in the individual’s return of income for the particular taxation year; and
+
+((b))
+  the Minister establishes the facts justifying the denial of such an amount under this section.
+
+((7))
+  Notwithstanding subsections (2) to (2.2), no amount may be deducted under this section in computing an individual’s taxable income for a taxation year in respect of a capital gain of the individual for the taxation year if the capital gain is from a disposition of property which disposition is part of a series of transactions or events
+
+((a))
+  that includes a dividend received by a corporation to which dividend subsection 55(2) does not apply but would apply if this Act were read without reference to paragraph 55(3)(b); or
+
+((b))
+  in which any property is acquired by a corporation or partnership for consideration that is significantly less than the fair market value of the property at the time of acquisition (other than an acquisition as the result of an amalgamation or merger of corporations or the winding-up of a corporation or partnership or a distribution of property of a trust in satisfaction of all or part of a corporation’s capital interest in the trust).
+
+((8))
+  Notwithstanding subsections (2) to (2.2), if an individual has a capital gain for a taxation year from the disposition of a property and it can reasonably be concluded, having regard to all the circumstances, that a significant part of the capital gain is attributable to the fact that dividends were not paid on a share (other than a prescribed share) or that dividends paid on such a share in the taxation year or in any preceding taxation year were less than 90% of the average annual rate of return on that share for that year, no amount in respect of that capital gain shall be deducted under this section in computing the individual’s taxable income for the year.
+
+((9))
+  For the purpose of subsection 110.6(8), the average annual rate of return on a share (other than a prescribed share) of a corporation for a taxation year is the annual rate of return by way of dividends that a knowledgeable and prudent investor who purchased the share on the day it was issued would expect to receive in that year, other than the first year after the issue, in respect of the share if
+
+((a))
+  there was no delay or postponement of the payment of dividends and no failure to pay dividends in respect of the share;
+
+((b))
+  there was no variation from year to year in the amount of dividends payable in respect of the share (other than where the amount of dividends payable is expressed as an invariant percentage of or by reference to an invariant difference between the dividend expressed as a rate of interest and a generally quoted market interest rate); and
+
+((c))
+  the proceeds to be received by the investor on the disposition of the share are the same amount the corporation received as consideration on the issue of the share.
+
+((11))
+  Where it is reasonable to consider that one of the main reasons for an individual acquiring, holding or having an interest in a partnership or trust (other than an interest in a personal trust) or a share of an investment corporation, mortgage investment corporation or mutual fund corporation, or for the existence of any terms, conditions, rights or other attributes of the interest or share, is to enable the individual to receive or have allocated to the individual a percentage of any capital gain or taxable capital gain of the partnership, trust or corporation that is larger than the individual’s percentage of the income of the partnership, trust or corporation, as the case may be, notwithstanding any other provision of this Act,
+
+((a))
+  no amount may be deducted under this section by the individual in respect of any such gain allocated or distributed to the individual after November 21, 1985; and
+
+((b))
+  where the individual is a trust, any such gain allocated or distributed to it after November 21, 1985 shall not be included in computing its eligible taxable capital gain (within the meaning assigned by subsection 108(1)).
+
+((12))
+  [Repealed, 2014, c. 39, s. 30]
+
+((13))
+  For the purposes of this section, the amount determined under paragraph 3(b) in respect of an individual for a period throughout which the individual was not resident in Canada is nil.
+
+((14))
+  For the purposes of the definition qualified small business corporation share in subsection 110.6(1),
+
+((a))
+  a taxpayer shall be deemed to have disposed of shares that are identical properties in the order in which the taxpayer acquired them;
+
+((b))
+  in determining whether a corporation is a small business corporation or a Canadian-controlled private corporation at any time, a right referred to in paragraph 251(5)(b) shall not include a right under a purchase and sale agreement relating to a share of the capital stock of a corporation;
+
+((c))
+  a personal trust shall be deemed
+((i))
+    to be related to a person or partnership for any period throughout which the person or partnership was a beneficiary of the trust, and
+((ii))
+    in respect of shares of the capital stock of a corporation, to be related to the person from whom it acquired those shares where, at the time the trust disposed of the shares, all of the beneficiaries (other than registered charities) of the trust were related to that person or would have been so related if that person were living at that time;
+
+((d))
+  a partnership shall be deemed to be related to a person for any period throughout which the person was a member of the partnership;
+
+((d.1))
+  a person who is a member of a partnership that is a member of another partnership is deemed to be a member of the other partnership;
+
+((e))
+  where a corporation acquires shares of a class of the capital stock of another corporation from any person, it shall be deemed in respect of those shares to be related to the person where all or substantially all the consideration received by that person from the corporation in respect of those shares was common shares of the capital stock of the corporation;
+
+((f))
+  shares issued after June 13, 1988 by a corporation to a particular person or partnership shall be deemed to have been owned immediately before their issue by a person who was not related to the particular person or partnership unless the shares were issued
+((i))
+    as consideration for other shares,
+((ii))
+    as part of a transaction or series of transactions in which the person or partnership disposed of property to the corporation that consisted of
+((iii))
+    as payment of a stock dividend; and
+
+((g))
+  where, immediately before the death of an individual, or, in the case of a deemed transfer under subsection 248(23), immediately before the time that is immediately before the death of an individual, a share would, but for paragraph (a) of the definition qualified small business corporation share in subsection 110.6(1), be a qualified small business corporation share of the individual, the share shall be deemed to be a qualified small business corporation share of the individual if it was a qualified small business corporation share of the individual at any time in the 12-month period immediately preceding the death of the individual.
+
+((15))
+  For the purposes of the definitions qualified small business corporation share and share of the capital stock of a family farm or fishing corporation in subsection (1), the definition share of the capital stock of a family farm or fishing corporation in subsection 70(10) and the definition small business corporation in subsection 248(1),
+
+((a))
+  where a person (in this subsection referred to as the “insured”), whose life was insured under an insurance policy owned by a particular corporation, owned shares of the capital stock (in this subsection referred to as the “subject shares”) of the particular corporation, any corporation connected with the particular corporation or with which the particular corporation is connected or any corporation connected with any such corporation or with which any such corporation is connected (within the meaning of subsection 186(4) on the assumption that the corporation referred to in this subsection was a payer corporation within the meaning of that subsection),
+((i))
+    the fair market value of the life insurance policy shall, at any time before the death of the insured, be deemed to be its cash surrender value (within the meaning assigned by subsection 148(9)) at that time, and
+((ii))
+    the total fair market value of assets — other than assets described in any of subparagraphs (c)(i) to (iii) of the definition qualified small business corporation share in subsection (1), any of subparagraphs (a)(i) to (iii) of the definition share of the capital stock of a family farm or fishing corporation in subsection (1) or any of paragraphs (a) to (c) of the definition small business corporation in subsection 248(1), as the case may be — of any of those corporations that are
+
+((b))
+  the fair market value of an asset of a particular corporation that is a share of the capital stock or indebtedness of another corporation with which the particular corporation is connected shall be deemed to be nil and, for the purpose of this paragraph, a particular corporation is connected with another corporation only where
+((i))
+    the particular corporation is connected (within the meaning assigned by paragraph (d) of the definition qualified small business corporation share in subsection 110.6(1)) with the other corporation, and
+((ii))
+    the other corporation is not connected (within the meaning of subsection 186(4) as determined without reference to subsection 186(2) and on the assumption that the other corporation is a payer corporation within the meaning of subsection 186(4)) with the particular corporation,
+
+((16))
+  For the purposes of the definition qualified small business corporation share in subsection 110.6(1) and of paragraph 110.6(14)(c), a personal trust shall be deemed to include a trust described in subsection 7(2).
+
+((17))
+  For the purpose of clause 110.6(2)(a)(iii)(A), amounts deducted under this section in computing an individual’s taxable income for a taxation year that ended before 1990 shall be deemed to have first been deducted in respect of amounts that were included in computing the individual’s income under this Part for the year because of subparagraph 14(1)(a)(v) before being deducted in respect of any other amounts that were included in computing the individual’s income under this Part for the year.
+
+((18))
+  [Repealed, 1995, c. 3, s. 32]
+
+((19))
+  Subject to subsection 110.6(20), where an individual (other than a trust) or a personal trust (each of which is referred to in this subsection and subsections 110.6(20) to 110.6(29) as the “elector”), elects in prescribed form to have the provisions of this subsection apply in respect of
+
+((a))
+  a capital property (other than an interest in a trust referred to in any of paragraphs (f) to (j) of the definition flow-through entity in subsection 39.1(1)) owned at the end of February 22, 1994 by the elector, the property shall be deemed, except for the purposes of sections 7 and 35 and subparagraph 110(1)(d.1)(ii),
+((i))
+    to have been disposed of by the elector at that time for proceeds of disposition equal to the greater of
+((ii))
+    to have been reacquired by the elector immediately after that time at a cost equal to
+
+((b))
+  a business carried on by the elector (otherwise than as a member of a partnership) on February 22, 1994,
+((i))
+    the amount that would be determined under subparagraph 14(1)(a)(v) at the end of that day in respect of the elector if
+((ii))
+    for the purpose of paragraph 14(3)(b), the amount of the taxable capital gain determined under subparagraph 110.6(19)(b)(i) shall be deemed to have been claimed, by a person who does not deal at arm’s length with each person or partnership that does not deal at arm’s length with the elector, as a deduction under this section in respect of a disposition at that time of the eligible capital property; and
+
+((c))
+  an interest owned at the end of February 22, 1994 by the elector in a trust referred to in any of paragraphs (f) to (j) of the definition flow-through entity in subsection 39.1(1), the elector shall be deemed to have a capital gain for the year from the disposition on February 22, 1994 of property equal to the lesser of
+((i))
+    the total of amounts designated in elections made under this subsection by the elector in respect of interests in the trust, and
+((ii))
+    4/3 of the amount that would, if all of the trust’s capital properties were disposed of at the end of February 22, 1994 for proceeds of disposition equal to their fair market value at that time and that portion of the trust’s capital gains and capital losses or its net taxable capital gains, as the case may be, arising from the dispositions as can reasonably be considered to represent the elector’s share thereof were allocated to or designated in respect of the elector, be the increase in the annual gains limit of the elector for the 1994 taxation year as a result of the dispositions.
+
+((20))
+  Subsection 110.6(19) applies to a property or to a business, as the case may be, of an elector only if
+
+((a))
+  where the elector is an individual (other than a trust),
+((i))
+    its application to all of the properties in respect of which elections were made under that subsection by the elector or a spouse or common-law partner of the elector and to all the businesses in respect of which elections were made under that subsection by the elector
+((ii))
+    the amount designated in the election in respect of the property exceeds 11/10 of its fair market value at the end of February 22, 1994, or
+((iii))
+    the amount designated in the election in respect of the business is $1.00 or exceeds 11/10 of the fair market value at the end of February 22, 1994 of all the eligible capital property owned at that time by the elector in respect of the business; and
+
+((b))
+  where the elector is a personal trust, its application to all of the properties in respect of which an election was made under that subsection by the elector would result in
+((i))
+    an increase in the amount deemed by subsection 104(21.2) to be a taxable capital gain of an individual (other than a trust) who was a beneficiary under the trust at the end of February 22, 1994 and resident in Canada at any time in the individual’s taxation year in which the trust’s taxation year that includes that day ends, or
+((ii))
+    where subsection 110.6(12) applies to the trust for the trust’s taxation year that includes that day, an increase in the amount deductible under that subsection in computing the trust’s taxable income for that year.
+
+((21))
+  Where an elector is deemed by subsection 110.6(19) to have disposed of a non-qualifying real property,
+
+((a))
+  in computing the elector’s taxable capital gain from the disposition, there shall be deducted the amount determined by the formula
+
+((b))
+  in determining at any time after the disposition the capital cost to the elector of the property where it is a depreciable property and the adjusted cost base to the elector of the property in any other case (other than where the property was at the end of February 22, 1994 an interest in or a share of the capital stock of a flow-through entity within the meaning assigned by subsection 39.1(1)), there shall be deducted 4/3 of the amount determined under paragraph 110.6(21)(a) in respect of the property.
+
+((22))
+  Where an elector is deemed by paragraph 110.6(19)(a) to have reacquired a property, there shall be deducted in computing the adjusted cost base to the elector of the property at any time after the reacquisition the amount, if any, by which
+
+((a))
+  the amount determined by the formula
+
+((b))
+  where the property is an interest in or a share of the capital stock of a flow-through entity (within the meaning assigned by subsection 39.1(1)), 4/3 of the axable capital gain that would have resulted from the election if the amount designated in the election were equal to the fair market value of the property at the end of February 22, 1994 and, in any other case, the fair market value of the property at the end of February 22, 1994.
+
+((23))
+  Where an elector is deemed by subsection 110.6(19) to have disposed of an interest in a partnership, in computing the adjusted cost base to the elector of the interest immediately before the disposition
+
+((a))
+  there shall be added the amount determined by the formula
+
+((b))
+  “(B - A) × C/D - E”
+
+((24))
+  An election made under subsection 110.6(19) shall be filed with the Minister
+
+((a))
+  where the elector is an individual (other than a trust),
+((i))
+    if the election is in respect of a business of the elector, on or before the individual’s filing-due date for the taxation year in which the fiscal period of the business that includes February 22, 1994 ends, and
+((ii))
+    in any other case, on or before the individual’s balance-due day for the 1994 taxation year; and
+
+((b))
+  where the elector is a personal trust, on or before March 31 of the calendar year following the calendar year in which the taxation year of the trust that includes February 22, 1994 ends.
+
+((25))
+  Subject to subsection 110.6(28), an elector may revoke an election made under subsection 110.6(19) by filing a written notice of the revocation with the Minister before 1998.
+
+((26))
+  Where an election made under subsection 110.6(19) is filed with the Minister after the day (referred to in this subsection and subsections 110.6(27) and 110.6(29) as the “election filing date”) on or before which the election is required by subsection 110.6(24) to have been filed and on or before the day that is 2 years after the election filing date, the election shall be deemed for the purposes of this section (other than subsection 110.6(29)) to have been filed on the election filing date if an estimate of the penalty in respect of the election is paid by the elector when the election is filed with the Minister.
+
+((27))
+  Subject to subsection 110.6(28), an election under subsection 110.6(19) in respect of a property or a business is deemed to be amended and the election, as amended, is deemed for the purpose of this section (other than subsection 110.6(29)) to have been filed on the election filing date if
+
+((a))
+  an amended election in prescribed form in respect of the property or the business is filed with the Minister before 1998; and
+
+((b))
+  an estimate of the penalty, if any, in respect of the amended election is paid by the elector when the amended election is filed with the Minister.
+
+((28))
+  An election under subsection 110.6(19) cannot be revoked or amended where the amount designated in the election exceeds 11/10 of
+
+((a))
+  if the election is in respect of a property other than an interest in a partnership, the fair market value of the property at the end of February 22, 1994;
+
+((b))
+  if the election is in respect of an interest in a partnership, the greater of $1 and the fair market value of the property at the end of February 22, 1994; and
+
+((c))
+  if the election is in respect of a business, the greater of $1 and the fair market value at the end of February 22, 1994 of all the eligible capital property owned at that time by the elector in respect of the business.
+
+((29))
+  The penalty in respect of an election to which subsection 110.6(26) or 110.6(27) applies is the amount determined by the formula
+
+((30))
+  The Minister shall, with all due dispatch, examine each election to which subsection 110.6(26) or 110.6(27) applies, assess the penalty payable and send a notice of assessment to the elector who made the election, and the elector shall pay forthwith to the Receiver General the amount, if any, by which the penalty so assessed exceeds the total of all amounts previously paid on account of that penalty.
+
+((31))
+  If an amount is included in an individual’s income for a particular taxation year because of subparagraph 40(1)(a)(ii) in respect of a disposition of property in a preceding taxation year that, at the time of the disposition, is qualified farm or fishing property, a qualified small business corporation share, qualified farm property or qualified fishing property, the total of all amounts deductible by the individual for the particular year under this section is reduced by the amount, if any, determined by the formula
+
+((32))
+  [Repealed, 2013, c. 40, s. 46]
+
+
+Section 110.61 — Capital gains deduction for qualifying business transfer – conditions
+--------------------------------------------------------------------------------------
+((1))
+  Subsection (2) applies to an individual (other than a trust) if, at the time of a disposition (referred to in this section as the “disposition time”) of shares of the capital stock (referred to in this section as the “subject shares”) of a corporation (referred to in this section as the “subject corporation”) to a trust (or to a purchaser corporation wholly owned by the trust) that occurred after 2023 and before 2027 under a qualifying business transfer, the following conditions are met:
+
+((a))
+  no individual has prior to the disposition time sought a deduction under this section in respect of a disposition of shares that, at the time of that disposition, derived their value from an active business that is also relevant to the determination of whether the disposition of the subject shares satisfies the condition set out in paragraph (a) of the definition qualifying business transfer in subsection 248(1);
+
+((b))
+  throughout the 24 months immediately preceding the disposition time,
+((i))
+    the subject shares were not owned by anyone other than the individual or a person or partnership related to the individual, and
+((ii))
+    more than 50% of the fair market value of the subject shares was derived from assets which were used principally in an active business;
+
+((c))
+  immediately before the disposition time,
+((i))
+    the subject corporation and each corporation affiliated with the subject corporation in which the subject corporation owns (directly or indirectly) shares is not a professional corporation, and
+((ii))
+    the trust does not control a corporation whose employees are beneficiaries of the trust;
+
+((d))
+  at the disposition time,
+((i))
+    the individual is at least 18 years of age,
+((ii))
+    throughout any 24-month period ending before the disposition time, the individual, or a spouse or common-law partner of the individual, was actively engaged on a regular and continuous basis in the business that is relevant to the determination of whether the subject shares satisfy the condition set out in paragraph (a) of the definition qualifying business transfer in subsection 248(1), and
+((iii))
+    at least 75% of the beneficiaries of the trust are resident in Canada; and
+
+((e))
+  the trust, any purchaser corporation owned by the trust, the individual and any other individual entitled to a deduction under subsection (2) in respect of the qualifying business transfer
+((i))
+    jointly elect, in prescribed form, for the deduction provided under subsection (2) to apply in respect of the disposition of the subject shares,
+((ii))
+    include the following information in the election:
+((iii))
+    file the election with the Minister on or before the trust’s filing-due date for the taxation year that includes the disposition time.
+
+((2))
+  If this subsection applies to an individual, in computing the taxable income for a taxation year of the individual, there may be deducted such amount as the individual may claim not exceeding the least of
+
+((a))
+  the amount that would be determined in respect of the individual for the year under paragraph 3(b) (to the extent that that amount is not included in computing an amount determined under paragraph 110.6(2)(d) or (2.1)(d) for the individual) in respect of capital gains and capital losses if the only properties referred to in paragraph 3(b) were the subject shares of the individual, and
+
+((b))
+  an amount determined by the formula
+
+((3))
+  For the purposes of this section, a disqualifying event in respect of a qualifying business transfer occurs at the earliest of
+
+((a))
+  the time when the trust that participated in the qualifying business transfer ceases to be an employee ownership trust, and
+
+((b))
+  the time that is the beginning of the taxation year of a qualifying business of the trust in which less than 50% of the fair market value of the shares of the qualifying business is attributable to assets used principally in an active business carried on by one or more qualifying businesses controlled by the trust at both that time and at the beginning of the preceding taxation year of the qualifying business.
+
+((4))
+  If a disqualifying event in respect of a qualifying business transfer occurs
+
+((a))
+  within 24 months of the disposition time for the qualifying business transfer, subsection (2) is deemed to have never applied in respect of the subject shares disposed of under the qualifying business transfer; or
+
+((b))
+  any time after the day that is 24 months after the disposition time for the qualifying business transfer, in computing the income of the trust that participated in the qualifying business transfer, the trust is deemed to have a gain equal to the elected amount (within the meaning of clause (1)(e)(ii)(A)) included in the joint election referred to in paragraph (1)(e), for the year in which the disqualifying event occurs, from the disposition of a capital property.
+
+((5))
+  Despite any other provision in this section, subsection (2) does not apply in respect of a qualifying business transfer if it is reasonable to consider that one of the purposes of any transaction (as defined in subsection 245(1)), or series of transactions, is to
+
+((a))
+  involve the trust (or the purchaser corporation) in the qualifying business transfer to accommodate the direct or indirect acquisition of subject shares (or the acquisition of all or substantially all of the risk of loss and opportunity for gain or profit in respect of the subject shares) by another person or partnership (other than the trust or the purchaser corporation) in a manner that permits an individual to claim a deduction under subsection (2) that would otherwise not be available; or
+
+((b))
+  organize or reorganize a subject corporation or any other corporation, partnership or trust in a manner that allows a deduction to be claimed under subsection (2) in respect of more than one qualifying business transfer of a business that is relevant to the determination of whether subject shares satisfied the condition set out in paragraph (a) of the definition qualifying business transfer in subsection 248(1).
+
+((6))
+  Despite subsection (2), no amount may be deducted under this section in respect of a capital gain of an individual for a particular taxation year in computing the individual’s taxable income for the particular taxation year or any subsequent year, if
+
+((a))
+  the individual knowingly or under circumstances amounting to gross negligence
+((i))
+    fails to file the individual’s return of income for the particular taxation year within one year after the taxpayer’s filing-due date for the particular taxation year, or
+((ii))
+    fails to report the capital gain in the individual’s return of income for the particular taxation year; and
+
+((b))
+  the Minister establishes the facts justifying the denial of such an amount under this section.
+
+((7))
+  Despite subsection (2), no amount may be deducted under this section in computing an individual’s taxable income for a taxation year in respect of a capital gain of the individual for the taxation year if the capital gain is from a disposition of property which disposition is part of a series of transactions or events
+
+((a))
+  that includes a dividend received by a corporation to which dividend subsection 55(2) does not apply but would apply if this Act were read without reference to paragraph 55(3)(b); or
+
+((b))
+  in which any property is acquired by a corporation or partnership for consideration that is significantly less than the fair market value of the property at the time of acquisition (other than an acquisition as the result of an amalgamation or merger of corporations or the winding-up of a corporation or partnership or a distribution of property of a trust in satisfaction of all or part of a corporation’s capital interest in the trust).
+
+((8))
+  Despite subsection (2), if an individual has a capital gain for a taxation year from the disposition of a property and it can reasonably be concluded, having regard to all the circumstances, that a significant part of the capital gain is attributable to the fact that dividends were not paid on a share (other than a prescribed share within the meaning of subsection 110.6(8)) or that dividends paid on such a share in the taxation year or in any preceding taxation year were less than 90% of the average annual rate of return on that share for that year, no amount in respect of that capital gain shall be deducted under this section in computing the individual’s taxable income for the year.
+
+((9))
+  For the purpose of subsection (8), the average annual rate of return on a share (other than a prescribed share within the meaning of subsection 110.6(8)) of a corporation for a taxation year is the annual rate of return by way of dividends that a knowledgeable and prudent investor who purchased the share on the day it was issued would expect to receive in that year, other than the first year after the issue, in respect of the share if
+
+((a))
+  there was no delay or postponement of the payment of dividends and no failure to pay dividends in respect of the share;
+
+((b))
+  there was no variation from year to year in the amount of dividends payable in respect of the share (other than where the amount of dividends payable is expressed as an invariant percentage of or by reference to an invariant difference between the dividend expressed as a rate of interest and a generally quoted market interest rate); and
+
+((c))
+  the proceeds to be received by the investor on the disposition of the share are the same amount the corporation received as consideration on the issue of the share.
+
+((10))
+  If it is reasonable to consider that one of the main reasons for an individual acquiring, holding or having an interest in a partnership or trust (other than an interest in a personal trust) or for the existence of any terms, conditions, rights or other attributes of the interest is to enable the individual to receive or have allocated to the individual a percentage of any capital gain or taxable capital gain of the partnership or trust that is larger than the individual’s percentage of the income of the partnership or trust, as the case may be, despite any other provision of this Act, no amount may be deducted under subsection (2) by the individual in respect of any such gain allocated or distributed to the individual.
+
+((11))
+  For the purposes of this section,
+
+((a))
+  a taxpayer shall be deemed to have disposed of shares that are identical properties in the order in which the taxpayer acquired them;
+
+((b))
+  a personal trust shall be deemed
+((i))
+    to be related to a person or partnership for any period throughout which the person or partnership was a beneficiary of the trust, and
+((ii))
+    in respect of shares of the capital stock of a corporation, to be related to the person from whom it acquired those shares if, at the time the trust disposed of the shares, all of the beneficiaries (other than registered charities) of the trust were related to that person or would have been so related if that person were living at that time;
+
+((c))
+  a partnership shall be deemed to be related to a person for any period throughout which the person was a member of the partnership;
+
+((d))
+  a person who is a member of a partnership that is a member of another partnership is deemed to be a member of the other partnership;
+
+((e))
+  if a corporation acquires shares of a class of the capital stock of another corporation from any person, it shall be deemed in respect of those shares to be related to the person if all or substantially all the consideration received by that person from the corporation in respect of those shares was common shares of the capital stock of the corporation; and
+
+((f))
+  shares issued by a corporation to a particular person or partnership shall be deemed to have been owned immediately before their issue by a person who was not related to the particular person or partnership unless the shares were issued
+((i))
+    as consideration for other shares,
+((ii))
+    as part of a transaction or series of transactions in which the person or partnership disposed of property to the corporation that consisted of
+((iii))
+    as payment of a stock dividend.
+
+
+Section 110.7 — Residing in prescribed zone
+-------------------------------------------
+((1))
+  Where, throughout a period (in this section referred to as the “qualifying period”) of not less than 6 consecutive months beginning or ending in a taxation year, a taxpayer who is an individual has resided in one or more particular areas each of which is a prescribed northern zone or prescribed intermediate zone for the year and files for the year a claim in prescribed form, there may be deducted in computing the taxpayer’s taxable income for the year
+
+((a))
+  the total of all amounts each of which is the amount, in respect of a particular period during the taxation year, determined by the formula
+
+((b))
+  the lesser of
+((i))
+    20% of the taxpayer’s income for the year, and
+((ii))
+    the total of all amounts each of which is the product obtained by multiplying the specified percentage for a particular area for the year in which the taxpayer so resided by the total of
+
+((2))
+  For the purpose of subsection 110.7(1), the specified percentage for a particular area for a taxation year is
+
+((a))
+  where the area is a prescribed northern zone for the year, 100%; and
+
+((b))
+  where the area is a prescribed intermediate zone for the year, 50%.
+
+((3))
+  The total of all amounts determined under paragraph (1)(a) for all taxpayers in a taxation year in respect of an individual shall not be in respect of more than two trips made by the individual that begin in the year (other than trips to obtain medical services that are not available in the locality in which the taxpayer resided).
+
+((3.1))
+  For the purpose of paragraph (1)(a), an amount may only be included in the amount determined for B for a particular area for a taxation year if
+
+((a))
+  the amount is not otherwise deducted in computing the income for any taxation year of any individual (except by an employer under section 9 if it is included in an employee’s income);
+
+((b))
+  the amount is not included in determining an amount deducted under subsection 118.2(1) for any taxation year;
+
+((c))
+  the amount is in respect of trips made by the taxpayer or an eligible family member of the taxpayer that begin during the part of the year in which the taxpayer resided in the particular area; and
+
+((d))
+  neither the taxpayer nor an eligible family member of the taxpayer is at any time entitled to a reimbursement or any form of assistance (other than a reimbursement or assistance included in computing the income of the taxpayer or the eligible family member) in respect of trips to which paragraph (c) applies.
+
+((3.2))
+  If all amounts determined under paragraph 7304(2)(a) of the Income Tax Regulations are nil in respect of trips (beginning in the taxation year) made by an individual, the total of all amounts determined for B in paragraph (1)(a) in the taxation year for all taxpayers in respect of the individual must not exceed the standard amount for the individual for the taxation year.
+
+((3.3))
+  If an employer-provided travel benefit was claimed by a taxpayer in respect of an individual in respect of the taxation year, the standard amount for the individual is deemed to be nil for the taxation year.
+
+((4))
+  The amount determined under subparagraph (1)(b)(ii) for a particular area for a taxpayer for a taxation year shall not exceed the amount by which the amount otherwise determined under that subparagraph for the particular area for the year exceeds the value of, or an allowance in respect of expenses incurred by the taxpayer for, the taxpayer’s board and lodging in the particular area (other than at a work site described in paragraph 67.1(2)(e)) that
+
+((a))
+  would, but for subparagraph 6(6)(a)(i), be included in computing the taxpayer’s income for the year; and
+
+((b))
+  can reasonably be considered to be attributable to that portion of the qualifying period that is in the year and during which the taxpayer maintained a self-contained domestic establishment as the taxpayer’s principal place of residence in an area other than a prescribed northern zone or a prescribed intermediate zone for the year.
+
+((5))
+  Where on any day an individual resides in more than one particular area referred to in subsection 110.7(1), for the purpose of that subsection, the individual shall be deemed to reside in only one such area on that day.
+
+((6))
+  The following definitions apply in this section.
+
+
+Section 111 — Losses deductible
+-------------------------------
+((1))
+  For the purpose of computing the taxable income of a taxpayer for a taxation year, there may be deducted such portion as the taxpayer may claim of the taxpayer’s
+
+((a))
+  non-capital losses for the 20 taxation years immediately preceding and the 3 taxation years immediately following the year;
+
+((a.1))
+  restricted interest and financing expenses for taxation years preceding the year, but no amount is deductible for the year in respect of restricted interest and financing expenses except to the extent of the amount determined by the formula
+
+((b))
+  net capital losses for taxation years preceding and the three taxation years immediately following the year;
+
+((c))
+  restricted farm losses for the 20 taxation years immediately preceding and the 3 taxation years immediately following the year, but no amount is deductible for the year in respect of restricted farm losses except to the extent of the taxpayer’s incomes for the year from all farming businesses carried on by the taxpayer;
+
+((d))
+  farm losses for the 20 taxation years immediately preceding and the 3 taxation years immediately following the year; and
+
+((e))
+  limited partnership losses in respect of a partnership for taxation years preceding the year, but no amount is deductible for the year in respect of a limited partnership loss except to the extent of the amount by which
+((i))
+    the taxpayer’s at-risk amount in respect of the partnership (within the meaning assigned by subsection 96(2.2)) at the end of the last fiscal period of the partnership ending in the taxation year
+((ii))
+    the total of all amounts each of which is
+
+((1.1))
+  Notwithstanding paragraph 111(1)(b), the amount that may be deducted under that paragraph in computing a taxpayer’s taxable income for a particular taxation year is the total of
+
+((a))
+  the lesser of
+((i))
+    the amount, if any, determined under paragraph 3(b) in respect of the taxpayer for the particular year, and
+((ii))
+    the total of all amounts each of which is an amount determined by the formula
+
+((b))
+  where the taxpayer is an individual, the least of
+((i))
+    $2,000,
+((ii))
+    the taxpayer’s pre-1986 capital loss balance for the particular year, and
+((iii))
+    the amount, if any, by which
+
+((c))
+  the amount, if any, that the Minister determines to be reasonable in the circumstances for the particular year and after considering the application to the taxpayer of subsections 104(21.6), 130.1(4), 131(1) and 138.1(3.2) as they read in their application to the taxpayer’s last taxation year that began before November 2011.
+
+((2))
+  Where a taxpayer dies in a taxation year, for the purpose of computing the taxpayer’s taxable income for that year and the immediately preceding taxation year, the following rules apply:
+
+((a))
+  “111(1)(b) the taxpayer’s net capital losses for all taxation years not claimed for the purpose of computing the taxpayer’s taxable income for any other taxation year;”; and
+
+((b))
+  “111(1.1)(b) the amount, if any, by which (i) the amount claimed under paragraph 111(1)(b) in respect of the taxpayer’s net capital losses for the particular year exceeds the total of (ii) all amounts in respect of the taxpayer’s net capital losses that, using the formula in subparagraph 111(2)(a)(ii), would be required to be claimed under paragraph 111(1)(b) for the particular year to produce the amount determined under paragraph 111(2)(a) for the particular year, and (iii) all amounts each of which is an amount deducted under section 110.6 in computing the taxpayer’s taxable income for a taxation year, except to the extent that, where the particular year is the year in which the taxpayer died, the amount, if any, by which the amount determined under subparagraph 111(2)(b)(i) in respect of the taxpayer for the immediately preceding taxation year exceeds the amount so determined under subparagraph 111(2)(b)(ii).”
+
+((3))
+  For the purposes of subsection (1),
+
+((a))
+  an amount in respect of a non-capital loss, restricted interest and financing expense, restricted farm loss, farm loss or limited partnership loss, as the case may be, for a taxation year is deductible, and an amount in respect of a net capital loss for a taxation year may be claimed, in computing the taxable income of a taxpayer for a particular taxation year only to the extent that it exceeds the total of
+((i))
+    amounts deducted under this section in respect of that non-capital loss, restricted interest and financing expense, restricted farm loss, farm loss or limited partnership loss in computing taxable income (or, in the case of a restricted interest and financing expense, in computing a non-capital loss) for taxation years preceding the particular taxation year,
+((i.1))
+    the amount that was claimed under paragraph 111(1)(b) in respect of that net capital loss for taxation years preceding the particular taxation year,
+((ii))
+    amounts claimed in respect of that loss under paragraph 186(1)(c) for the year in which the loss was incurred or under paragraph 186(1)(d) for the particular taxation year and taxation years preceding the particular taxation year, and
+((iii))
+    amounts claimed in respect of that limited partnership loss in computing taxable income for taxation years preceding the particular taxation year to the extent that subsection 18.2(2) denied a deduction in respect of those amounts for the preceding taxation year; and
+
+((b))
+  no amount is deductible in respect of a non-capital loss, restricted interest and financing expense, net capital loss, restricted farm loss, farm loss or limited partnership loss, as the case may be, for a taxation year until
+((i))
+    in the case of a non-capital loss, the deductible non-capital losses,
+((i.1))
+    in the case of a restricted interest and financing expense, the restricted interest and financing expenses,
+((ii))
+    in the case of a net capital loss, the deductible net capital losses,
+((iii))
+    in the case of a restricted farm loss, the deductible restricted farm losses,
+((iv))
+    in the case of a farm loss, the deductible farm losses, and
+((v))
+    in the case of a limited partnership loss, the deductible limited partnership losses,
+
+((4))
+  Notwithstanding subsection (1), and subject to subsection (5.5), if at any time (in this subsection referred to as “that time”) a taxpayer is subject to a loss restriction event,
+
+((a))
+  no amount in respect of a net capital loss for a taxation year that ended before that time is deductible in computing the taxpayer’s taxable income for a taxation year that ends after that time;
+
+((b))
+  no amount in respect of a net capital loss for a taxation year that ends after that time is deductible in computing the taxpayer’s taxable income for a taxation year that ends before that time;
+
+((c))
+  in computing the adjusted cost base to the taxpayer at and after that time of each capital property, other than a depreciable property, of the taxpayer immediately before that time, there is to be deducted the amount, if any, by which the adjusted cost base to the taxpayer of the property immediately before that time exceeds its fair market value immediately before that time;
+
+((d))
+  each amount required by paragraph (c) to be deducted in computing the adjusted cost base to the taxpayer of a property is deemed to be a capital loss of the taxpayer for the taxation year that ended immediately before that time from the disposition of the property;
+
+((e))
+  if the taxpayer designates — in its return of income under this Part for the taxation year that ended immediately before that time or in a prescribed form filed with the Minister on or before the day that is 90 days after the day on which a notice of assessment of tax payable for the year or notification that no tax is payable for the year is sent to the taxpayer — a property that was a capital property of the taxpayer immediately before that time (other than a property in respect of which an amount would, but for this paragraph, be required by paragraph (c) to be deducted in computing its adjusted cost base to the taxpayer or a depreciable property of a prescribed class to which, but for this paragraph, subsection (5.1) would apply),
+((i))
+    the taxpayer is deemed to have disposed of the property at the time that is immediately before the time that is immediately before that time for proceeds of disposition equal to the lesser of
+((ii))
+    subject to subparagraph (iii), the taxpayer is deemed to have reacquired the property at that time at a cost equal to those proceeds of disposition, and
+((iii))
+    if the property is depreciable property of the taxpayer the capital cost of which to the taxpayer immediately before the disposition exceeds those proceeds of disposition, for the purposes of sections 13 and 20 and any regulations made for the purposes of paragraph 20(1)(a),
+
+((f))
+  for the purposes of the definition capital dividend account in subsection 89(1), each amount that because of paragraph (d) or (e) is a capital loss or gain of the taxpayer from a disposition of a property for the taxation year that ended immediately before that time is deemed to be a capital loss or gain, as the case may be, of the taxpayer from the disposition of the property immediately before the time that a capital property of the taxpayer in respect of which paragraph (e) would be applicable would be deemed by that paragraph to have been disposed of by the taxpayer.
+
+((5))
+  If at any time a taxpayer is subject to a loss restriction event,
+
+((a))
+  no amount in respect of the taxpayer’s non-capital loss, restricted interest and financing expense or farm loss for a taxation year that ended before that time is deductible by the taxpayer for a taxation year that ends after that time, except that the portion of the taxpayer’s non-capital loss, restricted interest and financing expense or farm loss, as the case may be, for a taxation year that ended before that time as may reasonably be regarded as the taxpayer’s loss from carrying on a business or the taxpayer’s expense or loss incurred in the course of carrying on a business, as the case may be, and, if a business was carried on by the taxpayer in that year, the portion of the non-capital loss as may reasonably be regarded as being in respect of an amount deductible under paragraph 110(1)(k) in computing the taxpayer’s taxable income for that year is deductible by the taxpayer for a particular taxation year that ends after that time
+((i))
+    only if that business was carried on by the taxpayer for profit or with a reasonable expectation of profit throughout the particular year, and
+((ii))
+    only to the extent of the total of the taxpayer’s income for the particular year from
+
+((b))
+  no amount in respect of the taxpayer’s non-capital loss or farm loss for a taxation year that ends after that time is deductible by the taxpayer for a taxation year that ended before that time, except that the portion of the taxpayer’s non-capital loss or farm loss, as the case may be, for a taxation year that ended after that time as may reasonably be regarded as the taxpayer’s loss from carrying on a business and, if a business was carried on by the taxpayer in that year, the portion of the non-capital loss as may reasonably be regarded as being in respect of an amount deductible under paragraph 110(1)(k) in computing the taxpayer’s taxable income for that year is deductible by the taxpayer for a particular taxation year that ends before that time
+((i))
+    only if throughout the taxation year and in the particular year that business was carried on by the taxpayer for profit or with a reasonable expectation of profit, and
+((ii))
+    only to the extent of the taxpayer’s income for the particular year from
+
+((5.01))
+  If at any time a particular taxpayer is subject to a loss restriction event, the cumulative unused excess capacity of any taxpayer for any taxation year that ends after that time shall be determined without regard to any absorbed capacity, excess capacity or transferred capacity of the particular taxpayer for any taxation year that ended before that time.
+
+((5.1))
+  Subject to subsection (5.5), if at any time a taxpayer is subject to a loss restriction event and, if this Act were read without reference to subsection 13(24), the undepreciated capital cost to the taxpayer of depreciable property of a prescribed class immediately before that time would have exceeded the total of
+
+((a))
+  the fair market value of all the property of that class immediately before that time, and
+
+((b))
+  the amount in respect of property of that class otherwise allowed under regulations made under paragraph 20(1)(a) or deductible under subsection 20(16) in computing the taxpayer’s income for the taxation year that ended immediately before that time,
+
+((5.2))
+  [Repealed, 2016, c. 12, s. 40]
+
+((5.3))
+  Subject to subsection (5.5), if at any time a taxpayer is subject to a loss restriction event,
+
+((a))
+  no amount may be deducted under paragraph 20(1)(l) in computing the taxpayer’s income for the taxation year that ended immediately before that time; and
+
+((b))
+  in respect of each debt owing to the taxpayer immediately before that time
+((i))
+    the amount that is the greatest amount that would, but for this subsection and subsection 26(2) of this Act and subsection 33(1) of the Income Tax Act , chapter 148 of the Revised Statutes of Canada, 1952, have been deductible under paragraph 20(1)(l)
+((ii))
+    the amount by which the debt exceeds that separate debt is deemed to be a separate debt incurred at the same time and under the same circumstances as the debt was incurred.
+
+((5.4))
+  Where, at any time, control of a corporation has been acquired by a person or persons, such portion of the corporation’s non-capital loss for a taxation year ending before that time as
+
+(111(5.4)(a))
+  was not deductible in computing the corporation’s income for a taxation year ending before that time, and
+
+((b))
+  can reasonably be considered to be a non-capital loss of a subsidiary corporation (in this subsection referred to as the “former subsidiary corporation”) from carrying on a particular business (in this subsection referred to as the “former subsidiary corporation’s loss business”) that was deemed by subsection 88(1.1) of the Income Tax Act , chapter 148 of the Revised Statutes of Canada, 1952, as it read on November 12, 1981 to be the non-capital loss of the corporation for the taxation year of the corporation in which the former subsidiary corporation’s loss year ended
+
+((5.5))
+  If at any time a taxpayer is subject to a loss restriction event,
+
+((a))
+  paragraphs (4)(c) to (f) and subsections (5.1) to (5.3) do not apply to the taxpayer in respect of the loss restriction event if at that time the taxpayer becomes or ceases to be exempt from tax under this Part on its taxable income; and
+
+((b))
+  if it can reasonably be considered that the main reason that the taxpayer is subject to the loss restriction event is to cause paragraph (4)(d) or any of subsections (5.1) to (5.3) to apply with respect to the loss restriction event, the following do not apply with respect to the loss restriction event:
+((i))
+    that provision and paragraph (4)(e), and
+((ii))
+    if that provision is paragraph (4)(d), paragraph (4)(c).
+
+((6))
+  For the purposes of this section and paragraph 53(1)(i), any loss of a taxpayer for a taxation year from a farming business shall, after the taxpayer disposes of the land used in that farming business and to the extent that the amount of the loss is required by paragraph 53(1)(i) to be added in computing the adjusted cost base to the taxpayer of the land immediately before the disposition, be deemed not to be a loss.
+
+((7))
+  For the purposes of this section, any loss of a taxpayer for a taxation year from a farming business shall, to the extent that the loss is included in the amount of any deduction permitted by section 101 in computing the taxpayer’s income for any subsequent taxation year, be deemed not to be a loss of the taxpayer for the purpose of computing the taxpayer’s taxable income for that subsequent year or any taxation year subsequent thereto.
+
+((7.1) to (7.2))
+  [Repealed, 2013, c. 34, s. 241]
+
+((7.3))
+  Paragraph (1)(a) does not apply in computing the taxable income of a trust for a taxation year if the trust is, in the year, an employee life and health trust.
+
+((7.4))
+  For the purposes of computing the taxable income of an employee life and health trust for a taxation year, there may be deducted such portion as the trust may claim of the trust’s non-capital losses for the seven taxation years immediately preceding and the three taxation years immediately following the year.
+
+((7.5))
+  Notwithstanding paragraph (1)(a) and subsection (7.4), no amount in respect of the trust’s non-capital losses for a taxation year in which the trust was an employee life and health trust may be deducted in computing the trust’s taxable income for another taxation year (referred to in this subsection as the “specified year”) if
+
+((a))
+  the trust was not an employee life and health trust for the specified year; or
+
+((b))
+  the trust is an employee life and health trust that, because of the application of subsection 144.1(3), is not permitted to deduct any amount under subsection 104(6) for the specified year.
+
+((8))
+  In this section,
+
+((9))
+  In this section, a taxpayer’s non-capital loss, restricted interest and financing expense, net capital loss, restricted farm loss, farm loss and limited partnership loss for a taxation year during which the taxpayer was not resident in Canada shall be determined as if
+
+((a))
+  in the part of the year throughout which the taxpayer was non-resident, if section 114 applies to the taxpayer in respect of the year, and
+
+((b))
+  throughout the year, in any other case,
+
+((10))
+  Where in a particular taxation year a taxpayer received an amount (in this subsection referred to as a “rebate”) as a fuel tax rebate under subsection 68.4(2) or (3.1) of the Excise Tax Act , in computing the taxpayer’s non-capital loss for a taxation year (in this subsection referred to as the “loss year”) that is one of the 7 taxation years preceding the particular year, there shall be deducted the lesser of
+
+((a))
+  the amount determined by the formula
+
+((b))
+  such amount as the taxpayer claims, not exceeding the portion of the taxpayer’s non-capital loss for the loss year (determined without reference to this subsection) that would be deductible in computing the taxpayer’s taxable income for the particular year if the taxpayer had sufficient income for the particular year from businesses carried on by the taxpayer in the particular year.
+
+((11))
+  Where a taxpayer was a member of a partnership at any time in a fiscal period of the partnership during which it received a fuel tax rebate under subsection 68.4(2), (3) or (3.1) of the Excise Tax Act , the taxpayer is deemed
+
+((a))
+  to have received at that time as a rebate under subsection 68.4(2), 68.4(3) or 68.4(3.1), as the case may be, of that Act an amount equal to that proportion of the amount of the rebate received by the partnership that the member’s share of the partnership’s income or loss for that fiscal period is of the whole of that income or loss, determined without reference to any rebate under section 68.4 of that Act; and
+
+((b))
+  to have paid as a repayment under subsection 68.4(7) of that Act an amount equal to that proportion of all amounts repaid under subsection 68.4(7) of that Act in respect of the rebate that the member’s share of the partnership’s income or loss for that fiscal period is of the whole of that income or loss, determined without reference to any rebate under section 68.4 of that Act.
+
+((12))
+  For the purposes of subsection (4), if at any time a taxpayer owes a foreign currency debt in respect of which the taxpayer would have had, if the foreign currency debt had been repaid at that time, a capital loss or gain, the taxpayer is deemed to own at the time (in this subsection referred to as the “measurement time”) that is immediately before that time a property
+
+((a))
+  the adjusted cost base of which at the measurement time is the amount determined by the formula
+
+((b))
+  the fair market value of which is the amount that would be the amount of the principal owed by the taxpayer under the foreign currency debt at the measurement time if that amount were calculated using the exchange rate applicable at the time of the original borrowing.
+
+
+Section 111.1 — Order of applying provisions
+--------------------------------------------
+In computing an individual’s taxable income for a taxation year, the provisions of this Division shall be applied in the following order: sections 110, 110.2, 111, 110.6 and 110.7.
+
+
+Section 112 — Deduction of taxable dividends received by corporation resident in Canada
+---------------------------------------------------------------------------------------
+((1))
+  Where a corporation in a taxation year has received a taxable dividend from
+
+((a))
+  a taxable Canadian corporation, or
+
+((b))
+  a corporation resident in Canada (other than a non-resident-owned investment corporation or a corporation exempt from tax under this Part) and controlled by it,
+
+((2))
+  Where a taxpayer that is a corporation has, in a taxation year, received a dividend from a corporation (other than a foreign affiliate of the taxpayer) that was taxable under subsection 2(3) for the year and that has, throughout the period from June 18, 1971 to the time when the dividend was received, carried on a business in Canada through a permanent establishment as defined by regulation, an amount equal to that proportion of the dividend that the paying corporation’s taxable income earned in Canada for the immediately preceding year is of the whole of the amount that its taxable income for that year would have been if it had been resident in Canada throughout that year, may be deducted from the income of the receiving corporation for the taxation year for the purpose of computing its taxable income.
+
+((2.01))
+  No deduction may be made under subsection (1) or (2) or 138(6) in computing the taxable income of a corporation for a taxation year in respect of a dividend received on a share if
+
+((a))
+  the corporation is a financial institution at any time in the year; and
+
+((b))
+  the share
+((i))
+    is a mark-to-market property of the corporation for the year, or
+((ii))
+    would be a mark-to-market property of the corporation for the year if the share was held at any time in the year by the corporation.
+
+((2.02))
+  For the purpose of paragraph (2.01)(b),
+
+((a))
+  a share (other than a share of a financial institution) is deemed to be a mark-to-market property of the corporation for the year if the share
+((i))
+    is a tracking property of the corporation at any time in the year, or
+((ii))
+    would be a tracking property of the corporation if the share was held at any time in the year by the corporation; and
+
+((b))
+  a taxable preferred share is deemed not to be a mark-to-market property of the corporation for the year unless the share would be described in subparagraph (a)(i) or (ii) if paragraph (a) were read without reference to “(other than a share of a financial institution)”.
+
+((2.03))
+  Subsection (2.01) does not apply to a dividend received by an insurance corporation in a taxation year that is
+
+((a))
+  either
+((i))
+    received on a share (other than a share described in subparagraph (2.02)(a)(i)) held by the corporation in connection with an insurance contract entered into, issued or acquired in the ordinary course of an insurance business of the corporation, or
+((ii))
+    deemed to be received by the corporation as a result of a designation by a mutual fund trust under subsection 104(19) in respect of a unit of the trust that is held by the corporation in connection with an insurance contract entered into, issued or acquired in the ordinary course of an insurance business of the corporation; and
+
+((b))
+  identified in the corporation’s return of income under this Part for the year.
+
+((2.1))
+  No deduction may be made under subsection (1) or (2) in computing the taxable income of a specified financial institution in respect of a dividend received by it on a share that was, at the time the dividend was received, a term preferred share, other than a dividend on a share of the capital stock of a corporation that was not acquired in the ordinary course of the business carried on by the institution, and for the purposes of this subsection, if a restricted financial institution received the dividend on a share of the capital stock of a mutual fund corporation or an investment corporation at any time after the mutual fund or investment corporation has elected under subsection 131(10) not to be a restricted financial institution, the share is deemed to be a term preferred share acquired in the ordinary course of business.
+
+((2.2))
+  No deduction may be made under subsection (1), (2) or 138(6) in computing the taxable income of a particular corporation in respect of a dividend received on a share of the capital stock of a corporation that was issued after 8:00 p.m. Eastern Daylight Saving Time, June 18, 1987 where
+
+((a))
+  a person or partnership (in this subsection and subsection (2.21) referred to as the “guarantor”) that is a specified financial institution or a specified person in relation to a specified financial institution, but that is not the issuer of the share or an individual other than a trust, is, at or immediately before the time the dividend was received, obligated, either absolutely or contingently and either immediately or in the future, to effect any undertaking (in this subsection and subsections (2.21) and (2.22) referred to as a “guarantee agreement”), including any guarantee, covenant or agreement to purchase or repurchase the share and including the lending of funds to or the placing of amounts on deposit with, or on behalf of, the particular corporation or any specified person in relation to the particular corporation given to ensure that
+((i))
+    any loss that the particular corporation or a specified person in relation to the particular corporation may sustain by reason of the ownership, holding or disposition of the share or any other property is limited in any respect, or
+((ii))
+    the particular corporation or a specified person in relation to the particular corporation will derive earnings by reason of the ownership, holding or disposition of the share or any other property; and
+
+((b))
+  the guarantee agreement was given as part of a transaction or event or a series of transactions or events that included the issuance of the share.
+
+((2.21))
+  Subsection (2.2) does not apply to a dividend received by a particular corporation on
+
+((a))
+  a share that is at the time the dividend is received a share described in paragraph (e) of the definition term preferred share in subsection 248(1);
+
+((b))
+  a grandfathered share, a taxable preferred share issued before December 16, 1987 or a prescribed share;
+
+((c))
+  a taxable preferred share issued after December 15, 1987 and of a class of the capital stock of a corporation that is listed on a designated stock exchange where all guarantee agreements in respect of the share were given by one or more of the issuer of the share and persons that are related (otherwise than because of a right referred to in paragraph 251(5)(b)) to the issuer unless, at the time the dividend is paid to the particular corporation, dividends in respect of more than 10 per cent of the issued and outstanding shares to which the guarantee agreement applies are paid to the particular corporation or the particular corporation and specified persons in relation to the particular corporation; or
+
+((d))
+  a share
+((i))
+    that was not acquired by the particular corporation in the ordinary course of its business,
+((ii))
+    in respect of which the guarantee agreement was not given in the ordinary course of the guarantor’s business, and
+((iii))
+    the issuer of which is, at the time the dividend is paid, related (otherwise than because of a right referred to in paragraph 251(5)(b)) to both the particular corporation and the guarantor.
+
+((2.22))
+  For the purposes of subsections (2.2) and (2.21),
+
+((a))
+  where a guarantee agreement in respect of a share is given at any particular time after 8:00 p.m. Eastern Daylight Saving Time, June 18, 1987, otherwise than under a written arrangement to do so entered into before 8:00 p.m. Eastern Daylight Saving Time, June 18, 1987, the share is deemed to have been issued at the particular time and the guarantee agreement is deemed to have been given as part of a series of transactions that included the issuance of the share; and
+
+((b))
+  specified person has the meaning assigned by paragraph (h) of the definition taxable preferred share in subsection 248(1).
+
+((2.3))
+  No deduction may be made under subsection (1) or (2) or 138(6) in computing the taxable income of a particular corporation in respect of a dividend received on a share of the capital stock of a corporation where there is, in respect of the share, a dividend rental arrangement of the particular corporation, a partnership of which the particular corporation is directly or indirectly a member or a trust under which the particular corporation is a beneficiary.
+
+((2.31))
+  Subsection (2.3) does not apply to a dividend received on a share where there is, in respect of the share, a dividend rental arrangement of a person or partnership (referred to in this subsection and subsection (2.32) as the taxpayer ) throughout a particular period during which the synthetic equity arrangement referred to in paragraph (c) of the definition dividend rental arrangement in subsection 248(1) is in effect if
+
+((a))
+  the dividend rental arrangement is a dividend rental arrangement because of that paragraph; and
+
+((b))
+  the taxpayer establishes that, throughout the particular period, no tax-indifferent investor or group of tax-indifferent investors, each member of which is affiliated with every other member, has all or substantially all of the risk of loss and opportunity for gain or profit in respect of the share.
+
+((2.32))
+  A taxpayer is considered to have satisfied the condition described in paragraph (2.31)(b) in respect of a share if
+
+((a))
+  the taxpayer or the connected person referred to in paragraph (a) of the definition synthetic equity arrangement in subsection 248(1) (either of which is referred to in this subsection as the synthetic equity arrangement party ) obtains accurate representations in writing from its counterparty, or from each member of a group comprised of all its counterparties each of which is affiliated with each other (each member of this group of counterparties is referred to in this subsection as an affiliated counterparty ), with respect to the synthetic equity arrangement, as appropriate, that
+((i))
+    it is not a tax-indifferent investor and it does not reasonably expect to become a tax-indifferent investor during the particular period referred to in subsection (2.31), and
+((ii))
+    all or substantially all of its risk of loss and opportunity for gain or profit in respect of the share during the particular period referred to in subsection (2.31) has not been eliminated and cannot reasonably be expected by it to be eliminated;
+
+((b))
+  the synthetic equity arrangement party obtains accurate representations in writing from its counterparty, or from each affiliated counterparty, with respect to the synthetic equity arrangement that the counterparty, or each affiliated counterparty, as appropriate
+((i))
+    is not a tax-indifferent investor and does not reasonably expect to become a tax-indifferent investor during the particular period referred to in subsection (2.31),
+((ii))
+    has entered into one or more specified synthetic equity arrangements that have the effect of eliminating all or substantially all of its risk of loss and opportunity for gain or profit, in respect of the share, in one of the following circumstances:
+((iii))
+    has obtained accurate representations in writing from each of its specified counterparties, or from each member of the group of affiliated specified counterparties referred to in subclause (A)(II) or (B)(II), as appropriate, that
+
+((c))
+  the synthetic equity arrangement party obtains accurate representations in writing from its counterparty, or from each affiliated counterparty, with respect to the synthetic equity arrangement that the counterparty, or each affiliated counterparty, as appropriate
+((i))
+    is not a tax-indifferent investor and does not reasonably expect to become a tax-indifferent investor during the particular period referred to in subsection (2.31),
+((ii))
+    has entered into specified synthetic equity arrangements
+((iii))
+    has obtained accurate representations in writing from each of its specified counterparties, or from each of its affiliated specified counterparties, that
+
+((d))
+  where a person or partnership is a party to a synthetic equity arrangement chain in respect of the share, the person or partnership
+((i))
+    has obtained all or substantially all of the risk of loss and opportunity for gain or profit in respect of the share under the synthetic equity arrangement chain,
+((ii))
+    has entered into one or more specified synthetic equity arrangements that have the effect of eliminating all or substantially all of its risk of loss and opportunity for gain or profit in respect of the share, and
+((iii))
+    obtains accurate representations in writing of the type described in paragraph (a), (b) or (c), as if it were a synthetic equity arrangement party, from each of its counterparties where each such counterparty deals at arm’s length with that person or partnership.
+
+((2.33))
+  If, at a time during a particular period referred to in subsection (2.31), a counterparty, specified counterparty, affiliated counterparty or affiliated specified counterparty reasonably expects to become a tax-indifferent investor or — if it has provided a representation described by subparagraph (2.32)(a)(ii) or clause (2.32)(b)(iii)(B) or (c)(iii)(B) in respect of a share — that all or substantially all of its risk of loss and opportunity for gain or profit in respect of the share will be eliminated, the particular period for which it has provided a representation in respect of the share is deemed to end at that time.
+
+((2.34))
+  For greater certainty, each reference in subsection (2.32) to a “counterparty”, a “specified counterparty”, an “affiliated counterparty” or an “affiliated specified counterparty” is to be read as referring only to a person or partnership that obtains all or any portion of the risk of loss or opportunity for gain or profit in respect of the share.
+
+((2.4))
+  No deduction may be made under subsection 112(1) or 112(2) or subsection 138(6) in computing the taxable income of a particular corporation in respect of a dividend received on a share (in this subsection referred to as the “subject share”), other than an exempt share, of the capital stock of another corporation where
+
+((a))
+  any person or partnership was obligated, either absolutely or contingently, to effect an undertaking, including any guarantee, covenant or agreement to purchase or repurchase the subject share, under which an investor is entitled, either immediately or in the future, to receive or obtain any amount or benefit for the purpose of reducing the impact, in whole or in part, of any loss that an investor may sustain by virtue of the ownership, holding or disposition of the subject share, and any property is used, in whole or in part, either directly or indirectly in any manner whatever, to secure the undertaking; or
+
+((b))
+  the consideration for which the subject share was issued or any other property received, either directly or indirectly, by an issuer from an investor, or any property substituted therefor, is or includes
+((i))
+    an obligation of an investor to make payments that are required to be included, in whole or in part, in computing the income of the issuer, other than an obligation of a corporation that, immediately before the subject share was issued, would be related to the corporation that issued the subject share if this Act were read without reference to paragraph 251(5)(b), or
+((ii))
+    any right to receive payments that are required to be included, in whole or in part, in computing the income of the issuer where that right is held on condition that it or property substituted therefor may revert or pass to an investor or a person or partnership to be determined by an investor,
+
+((2.5))
+  Subsection 112(2.4) applies only in respect of a dividend on a share where, having regard to all the circumstances, it may reasonably be considered that the share was issued or acquired as part of a transaction or event or a series of transactions or events that enabled any corporation to earn investment income, or any income substituted therefor, and, as a result, the amount of its taxes payable under this Act for a taxation year is less than the amount that its taxes payable under this Act would be for the year if that investment income were the only income of the corporation for the year and all other taxation years and no amount were deductible under subsections 127(5) and 127.2(1) in computing its taxes payable under this Act.
+
+((2.6))
+  For the purposes of this subsection and subsection 112(2.4),
+
+((2.7))
+  For the purposes of the definition exempt share in subsection 112(2.6), where at any time after 5:00 p.m. Eastern Standard Time, November 27, 1986 the terms or conditions of a share of the capital stock of a corporation have been changed or any agreement in respect of the share has been changed or entered into by the corporation, the share shall be deemed to have been issued at that time.
+
+((2.8))
+  For the purposes of paragraph 112(2.4)(a), any loss that an investor may sustain by virtue of the ownership, holding or disposition of the subject share referred to in that paragraph shall be deemed to include any loss with respect to an obligation or share that was issued or acquired as part of a transaction or event or a series of transactions or events that included the issuance or acquisition of the subject share, or a share for which the subject share was substituted.
+
+((2.9))
+  For the purposes of subparagraph 112(2.4)(b)(i), where it may reasonably be considered having regard to all the circumstances that a corporation has become related to any other corporation for the purpose of avoiding any limitation on the deduction of a dividend under subsection 112(1), 112(2) or 138(6), the corporation shall be deemed not to be related to the other corporation.
+
+((3))
+  Subject to subsections 112(5.5) and 112(5.6), the amount of any loss of a taxpayer (other than a trust) from the disposition of a share that is capital property of the taxpayer (other than a share that is property of a partnership) is deemed to be the amount of the loss determined without reference to this subsection minus,
+
+((a))
+  where the taxpayer is an individual, the lesser of
+((i))
+    the total of all amounts each of which is a dividend received by the taxpayer on the share in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, and
+((ii))
+    the loss determined without reference to this subsection minus all taxable dividends received by the taxpayer on the share; and
+
+((b))
+  where the taxpayer is a corporation, the total of all amounts received by the taxpayer on the share each of which is
+((i))
+    a taxable dividend, to the extent of the amount of the dividend that was deductible under this section or subsection 115(1) or 138(6) in computing the taxpayer’s taxable income or taxable income earned in Canada for any taxation year,
+((ii))
+    a dividend in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, or
+((iii))
+    a life insurance capital dividend.
+
+((3.01))
+  A qualified dividend shall not be included in the total determined under subparagraph (3)(a)(i) or paragraph (3)(b) if the taxpayer establishes that
+
+((a))
+  it was received when the taxpayer and persons with whom the taxpayer was not dealing at arm’s length did not own in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received; and
+
+((b))
+  it was received on a share that the taxpayer owned throughout the 365-day period that ended immediately before the disposition.
+
+((3.1))
+  Subject to subsections 112(5.5) and 112(5.6), where a taxpayer (other than a partnership or a mutual fund trust) is a member of a partnership, the taxpayer’s share of any loss of the partnership from the disposition of a share that is held by a particular partnership as capital property is deemed to be that share of the loss determined without reference to this subsection minus,
+
+((a))
+  where the taxpayer is an individual, the lesser of
+((i))
+    the total of all amounts each of which is a dividend received by the taxpayer on the share in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, and
+((ii))
+    that share of the loss determined without reference to this subsection minus all taxable dividends received by the taxpayer on the share;
+
+((b))
+  where the taxpayer is a corporation, the total of all amounts received by the taxpayer on the share each of which is
+((i))
+    a taxable dividend, to the extent of the amount of the dividend that was deductible under this section or subsection 115(1) or 138(6) in computing the taxpayer’s taxable income or taxable income earned in Canada for any taxation year,
+((ii))
+    a dividend in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, or
+((iii))
+    a life insurance capital dividend; and
+
+((c))
+  where the taxpayer is a trust, the total of all amounts each of which is
+((i))
+    a taxable dividend, or
+((ii))
+    a life insurance capital dividend
+
+((3.11))
+  A qualified dividend shall not be included in the total determined under subparagraph (3.1)(a)(i) or paragraph (3.1)(b) or (c) if the taxpayer establishes that
+
+((a))
+  it was received when the particular partnership, the taxpayer and persons with whom the taxpayer was not dealing at arm’s length did not hold in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received; and
+
+((b))
+  it was received on a share that the particular partnership held throughout the 365-day period that ended immediately before the disposition.
+
+((3.12))
+  A taxable dividend received on a share and designated under subsection 104(19) by a particular trust in respect of a beneficiary that was a partnership or trust shall not be included in the total determined under paragraph 112(3.1)(c) where the particular trust establishes that the dividend was received by an individual (other than a trust).
+
+((3.2))
+  Subject to subsections 112(5.5) and 112(5.6), the amount of any loss of a trust (other than a mutual fund trust) from the disposition of a share of the capital stock of a corporation that is capital property of the trust is deemed to be the amount of the loss determined without reference to this subsection minus the total of
+
+((a))
+  the amount, if any, by which the lesser of
+((i))
+    the total of all amounts each of which is a dividend received by the trust on the share in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, and
+((ii))
+    the loss determined without reference to this subsection minus the total of all amounts each of which is the amount of a taxable dividend
+((iii))
+    if the trust is an individual’s graduated rate estate, the share was acquired as a consequence of the individual’s death and the disposition occurs during the trust’s first taxation year, 1/2 of the lesser of
+
+((b))
+  the total of all amounts each of which is
+((i))
+    a taxable dividend, or
+((ii))
+    a life insurance capital dividend
+
+((3.3))
+  Notwithstanding subsection 112(3.2), where a trust has at any time acquired a share of the capital stock of a corporation because of subsection 104(4), the amount of any loss of the trust from a disposition after that time is deemed to be the amount of the loss determined without reference to subsection 112(3.2) and this subsection minus the total of
+
+((a))
+  the amount, if any, by which the lesser of
+((i))
+    the total of all amounts each of which is a dividend received after that time by the trust on the share in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, and
+((ii))
+    the loss determined without reference to subsection 112(3.2) and this subsection minus the total of all amounts each of which is the amount of a taxable dividend
+((iii))
+    1/2 of the lesser of
+
+((b))
+  the total of all amounts each of which is a taxable dividend received on the share after that time and designated under subsection 104(19) by the trust in respect of a beneficiary that was a corporation, partnership or trust.
+
+((3.31))
+  A qualified dividend received by a trust shall not be included under subparagraph (3.2)(a)(i) or (b)(ii) or (3.3)(a)(i) if the trust establishes that the dividend
+
+((a))
+  was received,
+((i))
+    in any case where the dividend was designated under subsection 104(19) or 104(20) by the trust, when the trust, the beneficiary and persons with whom the beneficiary was not dealing at arm’s length did not own in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received, or
+((ii))
+    in any other case, when the trust and persons with whom the trust was not dealing at arm’s length did not own in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received, and
+
+((b))
+  was received on a share that the trust owned throughout the 365-day period that ended immediately before the disposition.
+
+((3.32))
+  A qualified dividend that is a taxable dividend received on the share and that is designated under subsection 104(19) by the trust in respect of a beneficiary that was a corporation, partnership or trust, shall not be included under paragraph (3.2)(b) or (3.3)(b) if the trust establishes that the dividend was received by an individual (other than a trust), or
+
+((a))
+  was received when the trust, the beneficiary and persons with whom the beneficiary was not dealing at arm’s length did not own in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received; and
+
+((b))
+  was received on a share that the trust owned throughout the 365-day period that ended immediately before the disposition.
+
+((4))
+  Subject to subsections 112(5.5) and 112(5.6), the amount of any loss of a taxpayer (other than a trust) from the disposition of a share of the capital stock of a corporation that is property (other than capital property) of the taxpayer is deemed to be the amount of the loss determined without reference to this subsection minus,
+
+((a))
+  where the taxpayer is an individual and the corporation is resident in Canada, the total of all dividends received by the individual on the share;
+
+((b))
+  where the taxpayer is a partnership, the total of all dividends received by the partnership on the share; and
+
+((c))
+  where the taxpayer is a corporation, the total of all amounts received by the taxpayer on the share each of which is
+((i))
+    a taxable dividend, to the extent of the amount of the dividend that was deductible under this section, section 113 or subsection 115(1) or 138(6) in computing the taxpayer’s taxable income or taxable income earned in Canada for any taxation year, or
+((ii))
+    a dividend (other than a taxable dividend).
+
+((4.01))
+  A qualified dividend shall not be included in the total determined under paragraph (4)(a), (b) or (c) if the taxpayer establishes that
+
+((a))
+  it was received when the taxpayer and persons with whom the taxpayer was not dealing at arm’s length did not own in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received; and
+
+((b))
+  it was received on a share that the taxpayer owned throughout the 365-day period that ended immediately before the disposition.
+
+((4.1))
+  For the purpose of section 10, the fair market value at any time of a share of the capital stock of a corporation is deemed to be equal to the fair market value of the share at that time, plus
+
+((a))
+  where the shareholder is a corporation, the total of all amounts received by the shareholder on the share before that time each of which is
+((i))
+    a taxable dividend, to the extent of the amount of the dividend that was deductible under this section, section 113 or subsection 115(1) or 138(6) in computing the shareholder’s taxable income or taxable income earned in Canada for any taxation year, or
+((ii))
+    a dividend (other than a taxable dividend);
+
+((b))
+  where the shareholder is a partnership, the total of all amounts each of which is a dividend received by the shareholder on the share before that time; and
+
+((c))
+  where the shareholder is an individual and the corporation is resident in Canada, the total of all amounts each of which is a dividend received by the shareholder on the share before that time (or, where the shareholder is a trust, that would have been so received if this Act were read without reference to subsection 104(19)).
+
+((4.11))
+  A qualified dividend shall not be included in the total determined under paragraph (4.1)(a), (b) or (c) if the shareholder establishes that
+
+((a))
+  it was received while the shareholder and persons with whom the shareholder was not dealing at arm’s length did not hold in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received; and
+
+((b))
+  it was received on a share that the shareholder held throughout the 365-day period that ended at the time referred to in subsection 112(4.1).
+
+((4.2))
+  Subject to subsections 112(5.5) and 112(5.6), the amount of any loss of a trust from the disposition of a share that is property (other than capital property) of the trust is deemed to be the amount of the loss determined without reference to this subsection minus
+
+((a))
+  the total of all amounts each of which is a dividend received by the trust on the share, to the extent that the amount was not designated under subsection 104(20) in respect of a beneficiary of the trust; and
+
+((b))
+  the total of all amounts each of which is a dividend received on the share that was designated under subsection 104(19) or 104(20) by the trust in respect of a beneficiary of the trust.
+
+((4.21))
+  A qualified dividend shall not be included in the total determined under paragraph (4.2)(a) if the taxpayer establishes that
+
+((a))
+  it was received when the trust and persons with whom the trust was not dealing at arm’s length did not own in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received; and
+
+((b))
+  it was received on a share that the trust owned throughout the 365-day period that ended immediately before the disposition.
+
+((4.22))
+  A qualified dividend shall not be included in the total determined under paragraph (4.2)(b) if the taxpayer establishes that
+
+((a))
+  it was received when the trust, the beneficiary and persons with whom the beneficiary was not dealing at arm’s length did not own in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received; and
+
+((b))
+  it was received on a share that the trust owned throughout the 365-day period that ended immediately before the disposition.
+
+((4.3))
+  [Repealed, 1998, c. 19, s. 131]
+
+((5))
+  Subsection 112(5.2) applies to the disposition of a share by a taxpayer in a taxation year where
+
+((a))
+  the taxpayer is a financial institution in the year;
+
+((b))
+  the share is a mark-to-market property for the year; and
+
+((c))
+  the taxpayer received
+((i))
+    a dividend on the share at a time when the taxpayer and persons with whom the taxpayer was not dealing at arm’s length held in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received, or
+((ii))
+    a dividend on the share under subsection 84(3).
+
+((5.1))
+  Subsection 112(5.2) applies to the disposition of a share by a taxpayer in a taxation year where
+
+((a))
+  the disposition is an actual disposition;
+
+((b))
+  the taxpayer did not hold the share throughout the 365-day period that ended immediately before the disposition; and
+
+((c))
+  the share was a mark-to-market property of the taxpayer for a taxation year that begins after October 1994 and in which the taxpayer was a financial institution.
+
+((5.2))
+  Subject to subsection 112(5.3), where subsection 112(5) or 112(5.1) provides that this subsection applies to the disposition of a share by a taxpayer at any time, the taxpayer’s proceeds of disposition shall be deemed to be the amount determined by the formula
+
+((5.21))
+  A dividend, other than a dividend received under subsection 84(3), shall not be included in the total determined under subparagraph (b)(ii) of the description of B in subsection (5.2) unless
+
+((a))
+  the dividend was received when the taxpayer and persons with whom the taxpayer did not deal at arm’s length held in total more than 5% of the issued shares of any class of the capital stock of the corporation from which the dividend was received; or
+
+((b))
+  the share was not held by the taxpayer throughout the 365-day period that ended immediately before the disposition.
+
+((5.3))
+  For the purpose of determining the cost of a share to a taxpayer on a deemed reacquisition of the share after a deemed disposition of the share, the taxpayer’s proceeds of disposition shall be determined without regard to subsection 112(5.2).
+
+((5.4))
+  Where a taxpayer disposes of a share at any time,
+
+((a))
+  for the purpose of determining whether subsection 112(5.2) applies to the disposition, the conditions in subsections 112(5) and 112(5.1) shall be applied without regard to a deemed disposition and reacquisition of the share before that time; and
+
+((b))
+  total amounts under subsection 112(5.2) in respect of the disposition shall be determined from the time when the taxpayer actually acquired the share.
+
+((5.5))
+  Subsections 112(3) to 112(4) and 112(4.2) do not apply to the disposition of a share by a taxpayer in a taxation year that begins after October 1994 where
+
+((a))
+  the share is a mark-to-market property for the year and the taxpayer is a financial institution in the year; or
+
+((b))
+  subsection 112(5.2) applies to the disposition.
+
+((5.6))
+  In determining whether any of subsections 112(3) to 112(4) and 112(4.2) apply to reduce a loss of a taxpayer from the disposition of a share, this Act shall be read without reference to paragraphs 112(3.01)(b) and 112(3.11)(b), subclauses 112(3.2)(a)(ii)(C)(I) and 112(3.3)(a)(ii)(C)(I) and paragraphs 112(3.31)(b), 112(3.32)(b), 112(4.01)(b), 112(4.21)(b) and 112(4.22)(b) where
+
+((a))
+  the disposition occurs
+((i))
+    because of subsection 142.5(2) in a taxation year that includes October 31, 1994, or
+((ii))
+    because of paragraph 142.6(1)(b) after October 30, 1994; or
+
+((b))
+  the share was a mark-to-market property of the taxpayer for a taxation year that begins after October 1994 in which the taxpayer was a financial institution.
+
+((6))
+  For the purposes of this section,
+
+((a))
+  “dividend” and “taxable dividend” do not include a capital gains dividend (within the meaning assigned by subsection 131(1)) or any dividend received by a taxpayer on which the taxpayer was required to pay tax under Part VII of the Income Tax Act , chapter 148 of the Revised Statutes of Canada, 1952, as it read on March 31, 1977;
+
+((b))
+  one corporation is controlled by another corporation if more than 50% of its issued share capital (having full voting rights under all circumstances) belongs to the other corporation, to persons with whom the other corporation does not deal at arm’s length, or to the other corporation and persons with whom the other corporation does not deal at arm’s length; and
+
+((c))
+  financial institution , mark-to-market property and tracking property have the same meaning as in subsection 142.2(1).
+
+((6.1))
+  For the purposes of this section, a dividend on a share is a qualified dividend to the extent that
+
+((a))
+  it is a dividend other than a dividend received under subsection 84(3); or
+
+((b))
+  it is received under subsection 84(3) and,
+((i))
+    if the share is held by an individual other than a trust, the dividend is received by the individual,
+((ii))
+    if the share is held by a corporation, the dividend is received by the corporation while it is a private corporation, and is paid by another private corporation,
+((iii))
+    if the share is held by a trust,
+((iv))
+    if the share is held by a partnership,
+
+((7))
+  Where a share (in this subsection referred to as the “new share”) has been acquired in exchange for another share (in this subsection referred to as the “old share”) in a transaction to which section 51, 85.1, 86 or 87 applies, for the purposes of the application of any of subsections 112(3) to 112(3.32) in respect of a disposition of the new share, the new share is deemed to be the same share as the old share, except that
+
+((a))
+  any dividend received on the old share is deemed for those purposes to have been received on the new share only to the extent of the proportion of the dividend that
+((i))
+    the shareholder’s adjusted cost base of the new share immediately after the exchange
+((ii))
+    the shareholder’s adjusted cost base of all new shares immediately after the exchange acquired in exchange for the old share; and
+
+((b))
+  the amount, if any, by which a loss from the disposition of the new share is reduced because of the application of this subsection shall not exceed the proportion of the shareholder’s adjusted cost base of the old share immediately before the exchange that
+((i))
+    the shareholder’s adjusted cost base of the new share immediately after the exchange
+((ii))
+    the shareholder’s adjusted cost base of all new shares, immediately after the exchange, acquired in exchange for the old share.
+
+((8))
+  If a synthetic disposition arrangement is entered into in respect of a property owned by a taxpayer and the synthetic disposition period of the arrangement is 30 days or more, for the purposes of paragraphs (3.01)(b) and (3.11)(b), subclauses (3.2)(a)(ii)(C)(I) and (3.3)(a)(ii)(C)(I) and paragraphs (3.31)(b), (3.32)(b), (4.01)(b), (4.11)(b), (4.21)(b), (4.22)(b), (5.1)(b) and (5.21)(b) and subsection (9), the taxpayer is deemed not to own the property during the synthetic disposition period.
+
+((9))
+  Subsection (8) does not apply in respect of a property owned by a taxpayer in respect of a synthetic disposition arrangement if the taxpayer owned the property throughout the 365-day period (determined without reference to this subsection) that ended immediately before the synthetic disposition period of the arrangement.
+
+((9.1))
+  Subsection (8) does not apply for the purpose of paragraph (5.21)(b) in respect of a dividend received on a share, referred to in paragraph (a) of the description of B in subsection (5.2), during a synthetic disposition period of a synthetic disposition arrangement in respect of that share.
+
+((10))
+  For the purposes of subsections (3), (3.1), (4), (4.1) and (5.2), if a synthetic equity arrangement is in respect of a number of shares that are identical properties (referred to in this subsection as identical shares ) that is less than the total number of such identical shares owned by a person or partnership at that time and in respect of which there is no other synthetic equity arrangement, the synthetic equity arrangement is deemed to be in respect of those identical shares in the order in which the person or partnership acquired them.
+
+((11))
+  In computing the cost to a taxpayer, at any time, of an interest in a partnership that is property (other than capital property) of the taxpayer, there is to be deducted an amount equal to the total of all amounts each of which is the taxpayer’s share of any loss of the partnership from the disposition by the partnership, or another partnership of which the partnership is directly or indirectly a member, of a share of the capital stock of a corporation (referred to in this subsection and subsection (12) as the “partnership loss”) in a fiscal period of the partnership that includes that time or a prior fiscal period, computed without reference to subsections (3.1), (4) and (5.2), to the extent that the taxpayer’s share of the partnership loss has not previously reduced the taxpayer’s cost of the interest in the partnership because of the application of this subsection.
+
+((12))
+  For the purposes of subsection (11), if a taxpayer disposes of an interest in a partnership at any particular time, the taxpayer’s share of a partnership loss is to be computed as if
+
+((a))
+  the fiscal period of each partnership of which the taxpayer is directly or indirectly a member had ended immediately before the time that is immediately before the particular time;
+
+((b))
+  any share of the capital stock of a corporation that was property of a partnership referred to in paragraph (a) at the particular time had been disposed of by the relevant partnership immediately before the end of that fiscal period for proceeds equal to its fair market value at the particular time; and
+
+((c))
+  each member of a partnership referred to in paragraph (a) were allocated a share of any loss (computed without reference to subsections (3.1), (4) and (5.2)) in respect of dispositions described in paragraph (b) determined by reference to the member’s specified proportion for the fiscal period referred to in paragraph (a).
+
+((13))
+  For the purposes of subsection (11), if a taxpayer (referred to as the “transferee” in this subsection) acquires an interest in a partnership at any time from another taxpayer (referred to as the “transferor” in this subsection), in computing the cost of the partnership interest to the transferee there is to be added an amount equal to the total of all amounts each of which is an amount deducted from the transferor’s cost of the partnership interest because of subsection (11), other than an amount to which subsection (3.1) would apply.
+
+
+Section 113 — Deduction in respect of dividend received from foreign affiliate
+------------------------------------------------------------------------------
+((1))
+  Where in a taxation year a corporation resident in Canada has received a dividend on a share owned by it of the capital stock of a foreign affiliate of the corporation, there may be deducted from the income for the year of the corporation for the purpose of computing its taxable income for the year, an amount equal to the total of
+
+((a))
+  an amount equal to such portion of the dividend as is prescribed to have been paid out of the exempt surplus, as defined by regulation (in this Part referred to as “exempt surplus”) of the affiliate,
+
+((a.1))
+  an amount equal to the total of
+((i))
+    one-half of the portion of the dividend that is prescribed to have been paid out of the hybrid surplus, as defined by regulation (in this Part referred to as “hybrid surplus”), of the affiliate, and
+((ii))
+    the lesser of
+
+((b))
+  an amount equal to the lesser of
+((i))
+    the product obtained when the foreign tax prescribed to be applicable to such portion of the dividend as is prescribed to have been paid out of the taxable surplus, as defined by regulation (in this Part referred to as “taxable surplus”) of the affiliate is multiplied by the amount by which
+((ii))
+    that portion of the dividend,
+
+((c))
+  an amount equal to the lesser of
+((i))
+    the product obtained when
+((ii))
+    the amount by which such portion of the dividend as is prescribed to have been paid out of the taxable surplus of the affiliate exceeds the deduction in respect thereof referred to in paragraph 113(1)(b), and
+
+((d))
+  an amount equal to such portion of the dividend as is prescribed to have been paid out of the pre-acquisition surplus of the affiliate,
+
+((2))
+  Where, at any particular time in a taxation year ending after 1975, a corporation resident in Canada has received a dividend on a share owned by it at the end of its 1975 taxation year of the capital stock of a foreign affiliate of the corporation, there may be deducted from the income for the year of the corporation for the purpose of computing its taxable income for the year, an amount in respect of the dividend equal to the lesser of
+
+((a))
+  the amount, if any, by which the amount of the dividend so received exceeds the total of
+((i))
+    the deduction in respect of the dividend permitted by subsection 91(5) in computing the corporation’s income for the year, and
+((ii))
+    the deduction in respect of the dividend permitted by subsection 113(1) from the income for the year of the corporation for the purpose of computing its taxable income, and
+
+((b))
+  the amount, if any, by which
+((i))
+    the adjusted cost base to the corporation of the share at the end of its 1975 taxation year
+((iii))
+    such amounts in respect of dividends received by the corporation on the share after the end of its 1975 taxation year and before the particular time as are deductible under paragraph 113(1)(d) in computing the taxable income of the corporation for taxation years ending after 1975,
+((iii.1))
+    the total of all amounts received by the corporation on the share after the end of its 1975 taxation year and before the particular time
+((iv))
+    the total of all amounts deducted under this subsection in respect of dividends received by the corporation on the share before the particular time.
+
+((3))
+  In this section,
+
+((4))
+  Such portion of any dividend received at any time in a taxation year by a corporation resident in Canada on a share owned by it of the capital stock of a foreign affiliate of the corporation, that was received after the 1971 taxation year of the affiliate and before the affiliate’s 1976 taxation year, as exceeds the amount deductible in respect of the dividend under paragraph 113(1)(d) in computing the corporation’s taxable income for the year shall, for the purposes of paragraph 113(1)(a), be deemed to be the portion of the dividend prescribed to have been paid out of the exempt surplus of the affiliate.
+
+((5))
+  Any amount that, in the absence of this subsection, would be a dividend received by a corporation resident in Canada on a share owned by it of the capital stock of a foreign affiliate of the corporation is deemed, for the purposes of this section (other than this subsection), not to be a dividend received by the corporation on a share of the capital stock of the affiliate to the extent of the total of all amounts, each of which, in respect of the dividend,
+
+((a))
+  is an amount that is or can reasonably be expected to be deductible in computing
+((i))
+    relevant foreign income or profits, for a foreign taxation year, of
+((ii))
+    income or profits of the affiliate that are taken into account in determining relevant foreign income or profits of another entity for a foreign taxation year; or
+
+((b))
+  would, in the absence of any foreign hybrid mismatch rule or foreign expense restriction rule, be described in paragraph (a).
+
+((6))
+  If, for the purposes of this section (other than subsection (5)), all or any portion of a particular amount is deemed by subsection (5) not to be a dividend received by a corporation on a share of the capital stock of a foreign affiliate in a taxation year of the corporation, there may be deducted from the corporation’s income for the taxation year for the purpose of computing its taxable income for the year an amount equal to the lesser of
+
+((a))
+  the particular amount or portion of the particular amount, as the case may be, and
+
+((b))
+  the amount determined by the formula
+
+((7))
+  Each corporation shall file with its return of income for a taxation year a prescribed form containing prescribed information if subsection (5) deems an amount not to be a dividend received by the corporation on a share of the capital stock of a foreign affiliate.
+
+
+Section 114 — Individual resident in Canada for only part of year
+-----------------------------------------------------------------
+Notwithstanding subsection 2(2), the taxable income for a taxation year of an individual who is resident in Canada throughout part of the year and non-resident throughout another part of the year is the amount, if any, by which
+
+((a))
+  the amount that would be the individual’s income for the year if the individual had no income or losses, for the part of the year throughout which the individual was non-resident, other than
+((i))
+    income or losses described in paragraphs 115(1)(a) to (c), and
+((ii))
+    income that would have been included in the individual’s taxable income earned in Canada for the year under subparagraph 115(1)(a)(v) if the part of the year throughout which the individual was non-resident were the whole taxation year,
+
+  exceeds the total of
+
+((b))
+  the deductions permitted by subsection 111(1) and, to the extent that they relate to amounts included in computing the amount determined under paragraph (a), the deductions permitted by any of paragraphs 110(1)(d) to (d.2) and (f), and
+
+((c))
+  any other deduction permitted for the purpose of computing taxable income to the extent that
+((i))
+    it can reasonably be considered to be applicable to the part of the year throughout which the individual was resident in Canada, or
+((ii))
+    if all or substantially all of the individual’s income for the part of the year throughout which the individual was non-resident is included in the amount determined under paragraph (a), it can reasonably be considered to be applicable to that part of the year.
+
+
+Section 114.1
+-------------
+[Repealed, 2001, c. 17, s. 89]
+
+
+Section 114.2 — Deductions in separate returns
+----------------------------------------------
+Where a separate return of income with respect to a taxpayer is filed under subsection 70(2), 104(23) or 150(4) for a particular period and another return of income under this Part with respect to the taxpayer is filed for a period ending in the calendar year in which the particular period ends, for the purpose of computing the taxable income under this Part of the taxpayer in those returns, the total of all deductions claimed in all those returns under section 110 shall not exceed the total that could be deducted under that section for the year with respect to the taxpayer if no separate returns were filed under subsections 70(2), 104(23) and 150(4).
+

@@ -1,0 +1,276 @@
+[
+  {
+    "id": "a5f34804-ea5a-464f-a931-789d2fcfde74",
+    "text": "((0.1))\n((1))\n((d))\n((i))\n((i.1))\n((ii))\n((iii))\n((d.01))\n((i))\n((ii))\n((iii))\n((iv))\n((d.1))\n((i))\n((ii))\n((iii))\n((d.2))\n((d.3))\n((e))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((vi))\n((f))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((g))\n((i))\n((ii))\n((iii))\n((iv))\n((h))\n((i))\n((ii))\n((i))\n((j))\n((k))\n((i))\n((ii))\n((iii))\n((1.1))\n((a))\n((b))\n((c))\n((d))\n((1.2))\n((a))\n((b))\n((i))\n((ii))\n((c))\n((1.3))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((iii))\n((1.31))\n((1.4))\n((a))\n((b))\n((1.41))\n((1.42))\n((1.43))\n((a))\n((b))\n((c))\n((1.44))\n((a))\n((b))\n((1.5))\n((a))\n((b))\n((c))\n((1.6))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((i))\n((ii))\n((1.7))\n((a))\n((b))\n((c))\n((1.8))\n((a))\n((b))\n((i))\n((ii))\n((iii))\n((1.9))\n((a))\n((b))\n((2))\n((2.1))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "110",
+      "marginal_note": "Definitions",
+      "heading_context": [],
+      "section_index": 0
+    },
+    "chunk_index": 0,
+    "char_count": 715
+  },
+  {
+    "id": "ff540f7a-2ce8-4e2c-8773-8703e0f562ab",
+    "text": "((1))\n((a))\n((a.1))\n((b))\n((c))\n((d))\n((i))\n((ii))\n((iii))\n((1.1))\n((a))\n((b))\n((1.2))\n((a))\n((b))\n((2))\n((a))\n((b))\n((c))\n((2.1))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((3))\n((a))\n((b))\n((4))\n((5))\n((a))\n((b))\n((i))\n((ii))\n((6))\n((7)) ((8) and (9))\n((10))\n((11))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((12))\n((a))\n((b))\n((13))\n((a))\n((i))\n((ii))\n((b))\n((14))\n((a))\n((b))\n((15))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((16))\n((17))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "110.1",
+      "marginal_note": "Deduction for gifts",
+      "heading_context": [
+        "the amount deductible under paragraph (1)(d.01) by the taxpayer in respect of the disposition of the security is the amount determined by the formula"
+      ],
+      "section_index": 1
+    },
+    "chunk_index": 0,
+    "char_count": 416
+  },
+  {
+    "id": "a92553e0-e2d0-413b-b9fd-9ff41b9badad",
+    "text": "((1))\n((2))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "110.2",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "If subsection (15) applies in respect of a transfer of property to a corporation, the Minister may reassess a return of income of any person to the extent that the reassessment can reasonably be regarded as relating to the transfer.",
+        "Lump-sum Payments"
+      ],
+      "section_index": 2
+    },
+    "chunk_index": 0,
+    "char_count": 11
+  },
+  {
+    "id": "d31622a7-533b-4944-be06-6257a174aa43",
+    "text": "[Repealed, 2000, c. 19, s. 18]",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "110.4",
+      "marginal_note": "",
+      "heading_context": [
+        "There may be deducted in computing the taxable income of an individual (other than a trust) for a particular taxation year the total of all amounts each of which is a specified portion of a qualifying amount received by the individual in the particular year, if that total is $3,000 or more."
+      ],
+      "section_index": 3
+    },
+    "chunk_index": 0,
+    "char_count": 30
+  },
+  {
+    "id": "de2d2dc7-65e9-4de9-84e0-4abd8b9eade4",
+    "text": "There shall be added to a corporation’s taxable income otherwise determined for a taxation year such amount as the corporation may claim to the extent that the addition thereof\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "110.5",
+      "marginal_note": "Additions for foreign tax deductions",
+      "heading_context": [
+        "There may be deducted in computing the taxable income of an individual (other than a trust) for a particular taxation year the total of all amounts each of which is a specified portion of a qualifying amount received by the individual in the particular year, if that total is $3,000 or more."
+      ],
+      "section_index": 4
+    },
+    "chunk_index": 0,
+    "char_count": 188
+  },
+  {
+    "id": "9d9b6111-cc36-4d67-9b5f-abba11187c2a",
+    "text": "((1))\n((1.1))\n((1.2))\n((1.3))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((i))\n((ii))\n((2))\n((a))\n((b))\n((c))\n((d))\n((2.1))\n((a))\n((b))\n((c))\n((d))\n((2.2))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((d))\n((2.3))\n((3))\n((4))\n((5))\n((a))\n((b))\n((6))\n((a))\n((i))\n((ii))\n((b))\n((7))\n((a))\n((b))\n((8))\n((9))\n((a))\n((b))\n((c))\n((11))\n((a))\n((b))\n((12))\n((13))\n((14))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((d))\n((d.1))\n((e))\n((f))\n((i))\n((ii))\n((iii))\n((g))\n((15))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((16))\n((17))\n((18))\n((19))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((c))\n((i))\n((ii))\n((20))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((i))\n((ii))\n((21))\n((a))\n((b))\n((22))\n((a))\n((b))\n((23))\n((a))\n((b))\n((24))\n((a))\n((i))\n((ii))\n((b))\n((25))\n((26))\n((27))\n((a))\n((b))\n((28))\n((a))\n((b))\n((c))\n((29))\n((30))\n((31))\n((32))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "110.6",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "does not increase an amount deductible by the corporation under any of sections 125, 125.1, 127, 127.2 and 127.3 for the year."
+      ],
+      "section_index": 5
+    },
+    "chunk_index": 0,
+    "char_count": 779
+  },
+  {
+    "id": "722f4058-a04e-4ac5-acc8-c08dba74b010",
+    "text": "((1))\n((a))\n((b))\n((i))\n((ii))\n((c))\n((i))\n((ii))\n((d))\n((i))\n((ii))\n((iii))\n((e))\n((i))\n((ii))\n((iii))\n((2))\n((a))\n((b))\n((3))\n((a))\n((b))\n((4))\n((a))\n((b))\n((5))\n((a))\n((b))\n((6))\n((a))\n((i))\n((ii))\n((b))\n((7))\n((a))\n((b))\n((8))\n((9))\n((a))\n((b))\n((c))\n((10))\n((11))\n((a))\n((b))\n((i))\n((ii))\n((c))\n((d))\n((e))\n((f))\n((i))\n((ii))\n((iii))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "110.61",
+      "marginal_note": "Capital gains deduction for qualifying business transfer – conditions",
+      "heading_context": [
+        "[Repealed, 2013, c. 40, s. 46]"
+      ],
+      "section_index": 6
+    },
+    "chunk_index": 0,
+    "char_count": 338
+  },
+  {
+    "id": "707661d0-515a-45af-9a3d-c75704d230ca",
+    "text": "((1))\n((a))\n((b))\n((i))\n((ii))\n((2))\n((a))\n((b))\n((3))\n((3.1))\n((a))\n((b))\n((c))\n((d))\n((3.2))\n((3.3))\n((4))\n((a))\n((b))\n((5))\n((6))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "110.7",
+      "marginal_note": "Residing in prescribed zone",
+      "heading_context": [
+        "shares issued by a corporation to a particular person or partnership shall be deemed to have been owned immediately before their issue by a person who was not related to the particular person or partnership unless the shares were issued",
+        "as payment of a stock dividend."
+      ],
+      "section_index": 7
+    },
+    "chunk_index": 0,
+    "char_count": 132
+  },
+  {
+    "id": "bc4c6d28-875d-4048-9973-dcf5316ba8d9",
+    "text": "((1))\n((a))\n((a.1))\n((b))\n((c))\n((d))\n((e))\n((i))\n((ii))\n((1.1))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((iii))\n((c))\n((2))\n((a))\n((b))\n((3))\n((a))\n((i))\n((i.1))\n((ii))\n((iii))\n((b))\n((i))\n((i.1))\n((ii))\n((iii))\n((iv))\n((v))\n((4))\n((a))\n((b))\n((c))\n((d))\n((e))\n((i))\n((ii))\n((iii))\n((f))\n((5))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((5.01))\n((5.1))\n((a))\n((b))\n((5.2))\n((5.3))\n((a))\n((b))\n((i))\n((ii))\n((5.4)) (111(5.4)(a))\n((b))\n((5.5))\n((a))\n((b))\n((i))\n((ii))\n((6))\n((7)) ((7.1) to (7.2))\n((7.3))\n((7.4))\n((7.5))\n((a))\n((b))\n((8))\n((9))\n((a))\n((b))\n((10))\n((a))\n((b))\n((11))\n((a))\n((b))\n((12))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "111",
+      "marginal_note": "Losses deductible",
+      "heading_context": [
+        "The following definitions apply in this section."
+      ],
+      "section_index": 8
+    },
+    "chunk_index": 0,
+    "char_count": 607
+  },
+  {
+    "id": "d9c26e7d-ee58-451b-82c0-f82c7a5e7229",
+    "text": "In computing an individual’s taxable income for a taxation year, the provisions of this Division shall be applied in the following order: sections 110, 110.2, 111, 110.6 and 110.7.",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "111.1",
+      "marginal_note": "Order of applying provisions",
+      "heading_context": [
+        "the fair market value of which is the amount that would be the amount of the principal owed by the taxpayer under the foreign currency debt at the measurement time if that amount were calculated using the exchange rate applicable at the time of the original borrowing."
+      ],
+      "section_index": 9
+    },
+    "chunk_index": 0,
+    "char_count": 180
+  },
+  {
+    "id": "06cf121f-66e3-4d4b-9a61-a32e287398fa",
+    "text": "((1))\n((a))\n((b))\n((2))\n((2.01))\n((a))\n((b))\n((i))\n((ii))\n((2.02))\n((a))\n((i))\n((ii))\n((b))\n((2.03))\n((a))\n((i))\n((ii))\n((b))\n((2.1))\n((2.2))\n((a))\n((i))\n((ii))\n((b))\n((2.21))\n((a))\n((b))\n((c))\n((d))\n((i))\n((ii))\n((iii))\n((2.22))\n((a))\n((b))\n((2.3))\n((2.31))\n((a))\n((b))\n((2.32))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((iii))\n((c))\n((i))\n((ii))\n((iii))\n((d))\n((i))\n((ii))\n((iii))\n((2.33))\n((2.34))\n((2.4))\n((a))\n((b))\n((i))\n((ii))\n((2.5))\n((2.6))\n((2.7))\n((2.8))\n((2.9))\n((3))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((iii))\n((3.01))\n((a))\n((b))\n((3.1))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((iii))\n((c))\n((i))\n((ii))\n((3.11))\n((a))\n((b))\n((3.12))\n((3.2))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((i))\n((ii))\n((3.3))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((3.31))\n((a))\n((i))\n((ii))\n((b))\n((3.32))\n((a))\n((b))\n((4))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((4.01))\n((a))\n((b))\n((4.1))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((4.11))\n((a))\n((b))\n((4.2))\n((a))\n((b))\n((4.21))\n((a))\n((b))\n((4.22))\n((a))\n((b))\n((4.3))\n((5))\n((a))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "112",
+      "marginal_note": "Deduction of taxable dividends received by corporation resident in Canada",
+      "heading_context": [
+        "the fair market value of which is the amount that would be the amount of the principal owed by the taxpayer under the foreign currency debt at the measurement time if that amount were calculated using the exchange rate applicable at the time of the original borrowing."
+      ],
+      "section_index": 10
+    },
+    "chunk_index": 0,
+    "char_count": 996
+  },
+  {
+    "id": "233b3ce2-6c61-4c78-974f-980e6b89d5b4",
+    "text": "((4))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((4.01))\n((a))\n((b))\n((4.1))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((4.11))\n((a))\n((b))\n((4.2))\n((a))\n((b))\n((4.21))\n((a))\n((b))\n((4.22))\n((a))\n((b))\n((4.3))\n((5))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((5.1))\n((a))\n((b))\n((c))\n((5.2))\n((5.21))\n((a))\n((b))\n((5.3))\n((5.4))\n((a))\n((b))\n((5.5))\n((a))\n((b))\n((5.6))\n((a))\n((i))\n((ii))\n((b))\n((6))\n((a))\n((b))\n((c))\n((6.1))\n((a))\n((b))\n((i))\n((ii))\n((iii))\n((iv))\n((7))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((8))\n((9))\n((9.1))\n((10))\n((11))\n((12))\n((a))\n((b))\n((c))\n((13))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "112",
+      "marginal_note": "Deduction of taxable dividends received by corporation resident in Canada",
+      "heading_context": [
+        "the fair market value of which is the amount that would be the amount of the principal owed by the taxpayer under the foreign currency debt at the measurement time if that amount were calculated using the exchange rate applicable at the time of the original borrowing."
+      ],
+      "section_index": 10
+    },
+    "chunk_index": 1,
+    "char_count": 542
+  },
+  {
+    "id": "e34c61aa-3846-4285-ad1e-9022b010d36a",
+    "text": "((1))\n((a))\n((a.1))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((c))\n((i))\n((ii))\n((d))\n((2))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((iii))\n((iii.1))\n((iv))\n((3))\n((4))\n((5))\n((a))\n((i))\n((ii))\n((b))\n((6))\n((a))\n((b))\n((7))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "113",
+      "marginal_note": "Deduction in respect of dividend received from foreign affiliate",
+      "heading_context": [
+        "For the purposes of subsection (11), if a taxpayer (referred to as the “transferee” in this subsection) acquires an interest in a partnership at any time from another taxpayer (referred to as the “transferor” in this subsection), in computing the cost of the partnership interest to the transferee there is to be added an amount equal to the total of all amounts each of which is an amount deducted from the transferor’s cost of the partnership interest because of subsection (11), other than an amount to which subsection (3.1) would apply."
+      ],
+      "section_index": 11
+    },
+    "chunk_index": 0,
+    "char_count": 205
+  },
+  {
+    "id": "803a4d23-2e72-4377-9512-7881f65f44e7",
+    "text": "Notwithstanding subsection 2(2), the taxable income for a taxation year of an individual who is resident in Canada throughout part of the year and non-resident throughout another part of the year is the amount, if any, by which\n((a))\n((i))\n((ii))\n((b))\n((c))\n((i))\n((ii))",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "114",
+      "marginal_note": "Individual resident in Canada for only part of year",
+      "heading_context": [
+        "Each corporation shall file with its return of income for a taxation year a prescribed form containing prescribed information if subsection (5) deems an amount not to be a dividend received by the corporation on a share of the capital stock of a foreign affiliate."
+      ],
+      "section_index": 12
+    },
+    "chunk_index": 0,
+    "char_count": 271
+  },
+  {
+    "id": "c2a557f6-957c-40bf-b14b-cf9e5d1c20ae",
+    "text": "[Repealed, 2001, c. 17, s. 89]",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "114.1",
+      "marginal_note": "",
+      "heading_context": [
+        "any other deduction permitted for the purpose of computing taxable income to the extent that",
+        "if all or substantially all of the individual’s income for the part of the year throughout which the individual was non-resident is included in the amount determined under paragraph (a), it can reasonably be considered to be applicable to that part of the year."
+      ],
+      "section_index": 13
+    },
+    "chunk_index": 0,
+    "char_count": 30
+  },
+  {
+    "id": "dda2ebfe-ee52-4ef5-b9c2-375017ee894c",
+    "text": "Where a separate return of income with respect to a taxpayer is filed under subsection 70(2), 104(23) or 150(4) for a particular period and another return of income under this Part with respect to the taxpayer is filed for a period ending in the calendar year in which the particular period ends, for the purpose of computing the taxable income under this Part of the taxpayer in those returns, the total of all deductions claimed in all those returns under section 110 shall not exceed the total that could be deducted under that section for the year with respect to the taxpayer if no separate returns were filed under subsections 70(2), 104(23) and 150(4).",
+    "metadata": {
+      "source_file": "Division_C.txt",
+      "division_name": "DIVISION C",
+      "division_title": "Computation of Taxable Income",
+      "section_number": "114.2",
+      "marginal_note": "Deductions in separate returns",
+      "heading_context": [
+        "any other deduction permitted for the purpose of computing taxable income to the extent that",
+        "if all or substantially all of the individual’s income for the part of the year throughout which the individual was non-resident is included in the amount determined under paragraph (a), it can reasonably be considered to be applicable to that part of the year."
+      ],
+      "section_index": 14
+    },
+    "chunk_index": 0,
+    "char_count": 659
+  }
+]

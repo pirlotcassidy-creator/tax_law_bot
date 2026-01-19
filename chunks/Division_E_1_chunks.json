@@ -1,0 +1,120 @@
+[
+  {
+    "id": "845dd031-1634-4247-a48d-68ff3abea445",
+    "text": "Notwithstanding any other provision of this Act but subject to subsection 120.4(3) and section 127.55, where the amount that, but for section 120, would be determined under Division E to be an individual’s tax payable for a taxation year is less than the amount determined under paragraph (a) in respect of the individual for the year, the individual’s tax payable under this Part for the year is the total of\n((a))\n((i))\n((ii))\n((b))",
+    "metadata": {
+      "source_file": "Division_E_1.txt",
+      "division_name": "DIVISION E.1",
+      "division_title": "Minimum Tax",
+      "section_number": "127.5",
+      "marginal_note": "Obligation to pay minimum tax",
+      "heading_context": [],
+      "section_index": 0
+    },
+    "chunk_index": 0,
+    "char_count": 434
+  },
+  {
+    "id": "9621075f-285f-47a4-ba74-1261a5a7a107",
+    "text": "An individual’s minimum amount for a taxation year is the amount determined by the formula",
+    "metadata": {
+      "source_file": "Division_E_1.txt",
+      "division_name": "DIVISION E.1",
+      "division_title": "Minimum Tax",
+      "section_number": "127.51",
+      "marginal_note": "Minimum amount determined",
+      "heading_context": [
+        "the amount, if any, required by section 120 to be added to the individual’s tax otherwise payable under this Part for the year."
+      ],
+      "section_index": 1
+    },
+    "chunk_index": 0,
+    "char_count": 90
+  },
+  {
+    "id": "c678f834-2766-4f35-a099-70eae084c16c",
+    "text": "((1))\n((a))\n((b))\n((i))\n((ii))\n((c))\n((i))\n((ii))\n((c.1))\n((i))\n((ii))\n((iii))\n((c.2))\n((i))\n((ii))\n((iii))\n((iv))\n((c.3))\n((d))\n((i))\n((ii))\n((iii))\n((d.1))\n((e))\n((i))\n((i.1))\n((ii))\n((e.1))\n((i))\n((ii))\n((f))\n((g))\n((i))\n((ii))\n((h))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((vi))\n((h.1))\n((i))\n((i))\n((ii))\n((j))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((vi))\n((2))\n((2.1))\n((3))",
+    "metadata": {
+      "source_file": "Division_E_1.txt",
+      "division_name": "DIVISION E.1",
+      "division_title": "Minimum Tax",
+      "section_number": "127.52",
+      "marginal_note": "Adjusted taxable income determined",
+      "heading_context": [
+        "the amount, if any, required by section 120 to be added to the individual’s tax otherwise payable under this Part for the year."
+      ],
+      "section_index": 2
+    },
+    "chunk_index": 0,
+    "char_count": 371
+  },
+  {
+    "id": "c07c5235-7a54-4f88-b9f0-101938dd258b",
+    "text": "[Repealed, 2014, c. 39, s. 45]",
+    "metadata": {
+      "source_file": "Division_E_1.txt",
+      "division_name": "DIVISION E.1",
+      "division_title": "Minimum Tax",
+      "section_number": "127.53",
+      "marginal_note": "",
+      "heading_context": [
+        "For the purposes of this section,"
+      ],
+      "section_index": 3
+    },
+    "chunk_index": 0,
+    "char_count": 30
+  },
+  {
+    "id": "75c7bce5-7b35-4e16-8e64-b0fba3dc9255",
+    "text": "An individual’s basic minimum tax credit for a taxation year is the total of all amounts each of which is\n((a))\n((b))\n((c))\n((d))",
+    "metadata": {
+      "source_file": "Division_E_1.txt",
+      "division_name": "DIVISION E.1",
+      "division_title": "Minimum Tax",
+      "section_number": "127.531",
+      "marginal_note": "Basic minimum tax credit determined",
+      "heading_context": [
+        "For the purposes of this section,"
+      ],
+      "section_index": 4
+    },
+    "chunk_index": 0,
+    "char_count": 129
+  },
+  {
+    "id": "fcf63b1c-8808-4cf0-8f78-c2ac8d4c5bed",
+    "text": "((1))\n((2))\n((a))\n((b))\n((i))\n((ii))",
+    "metadata": {
+      "source_file": "Division_E_1.txt",
+      "division_name": "DIVISION E.1",
+      "division_title": "Minimum Tax",
+      "section_number": "127.54",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "an amount deducted under section 119 or subsection 127(1) in computing the individual’s tax payable for the year under this Part."
+      ],
+      "section_index": 5
+    },
+    "chunk_index": 0,
+    "char_count": 36
+  },
+  {
+    "id": "247ca03f-7328-401b-842d-accb99d0f012",
+    "text": "((a))\n((b))\n((c))\n((d))\n((e))\n((f))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((vi))\n((vii))",
+    "metadata": {
+      "source_file": "Division_E_1.txt",
+      "division_name": "DIVISION E.1",
+      "division_title": "Minimum Tax",
+      "section_number": "127.5",
+      "marginal_note": "",
+      "heading_context": [
+        "the lesser of",
+        "the amount determined by the formula"
+      ],
+      "section_index": 6
+    },
+    "chunk_index": 0,
+    "char_count": 84
+  }
+]

@@ -1,0 +1,720 @@
+[
+  {
+    "id": "3a0ed76e-ef1b-4e77-bbe4-fdb63777a0ec",
+    "text": "((1))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((d))\n((i))\n((ii))\n((iii))\n((e))\n((1.1))\n((a))\n((b))\n((i))\n((ii))\n((iii))\n((iv))\n((1.2))\n((a))\n((b))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((vi))\n((vii))\n((c))\n((d))\n((e))\n((f))\n((g))\n((h))\n((i))\n((j))\n((k))\n((l))\n((m))\n((n))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((vi))\n((vii))\n((viii))\n((ix))\n((x))\n((xi))\n((o))\n((p))\n((1.3))\n((1.4))\n((2))\n((3))\n((4))\n((a))\n((b))\n((c))\n((d))\n((5))\n((a))\n((b))\n((c))\n((d))\n((i))\n((ii))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "150",
+      "marginal_note": "Filing returns of income — general rule",
+      "heading_context": [
+        "Returns"
+      ],
+      "section_index": 0
+    },
+    "chunk_index": 0,
+    "char_count": 449
+  },
+  {
+    "id": "c8d2627f-0b85-4a4e-be68-3ddabfa84fa8",
+    "text": "((1))\n((2))\n((2.1))\n((2.2))\n((2.3))\n((2.4))\n((a))\n((b))\n((c))\n((3))\n((4))\n((4.1))\n((a))\n((b))\n((5))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "150.1",
+      "marginal_note": "Definition of",
+      "heading_context": [
+        "each taxable Canadian property disposed of by the taxpayer in the taxation year is",
+        "a property in respect of the disposition of which the Minister has issued to the taxpayer a certificate under subsection 116(2), (4) or (5.2)."
+      ],
+      "section_index": 1
+    },
+    "chunk_index": 0,
+    "char_count": 99
+  },
+  {
+    "id": "cb9698b9-1000-4b33-b718-43be61a9979c",
+    "text": "Every person required by section 150 to file a return of income shall in the return estimate the amount of tax payable.",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "151",
+      "marginal_note": "Estimate of tax",
+      "heading_context": [
+        "This section also applies to Parts I.2 to XIII, with such modifications as the circumstances require.",
+        "Estimate of Tax"
+      ],
+      "section_index": 2
+    },
+    "chunk_index": 0,
+    "char_count": 119
+  },
+  {
+    "id": "0a0ead45-762d-452f-bb0d-dbdef8249f2c",
+    "text": "((1))\n((a))\n((b))\n((1.01))\n((1.1))\n((1.11))\n((a))\n((b))\n((c))\n((1.111))\n((1.12))\n((1.2))\n((a))\n((b))\n((c))\n((d))\n((1.3))\n((1.4))\n((a))\n((b))\n((1.5))\n((1.6))\n((1.7))\n((a))\n((b))\n((1.8))\n((a))\n((b))\n((c))\n((1.9))\n((a))\n((b))\n((2))\n((3))\n((3.1))\n((a))\n((b))\n((3.2))\n((3.3))\n((3.4))\n((3.5))\n((4))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((iii))\n((iii.1))\n((iv))\n((v))\n((v.1))\n((vi))\n((vii))\n((viii))\n((b.1))\n((b.2))\n((i))\n((ii))\n((b.3))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((b.4))\n((i))\n((ii))\n((iii))\n((b.5))\n((i))\n((ii))\n((b.6))\n((i))\n((ii))\n((b.7))\n((i))\n((ii))\n((b.8))\n((i))\n((ii))\n((b.9))\n((i))\n((ii))\n((b.91))\n((i))\n((ii))\n((b.92))\n((i))\n((ii))\n((b.93))\n((i))\n((ii))\n((b.94))\n((c))\n((c.1))\n((d))\n((i))\n((ii))\n((4.01))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((vi))\n((vii))\n((viii))\n((ix))\n((x))\n((x.1))\n((x.2))\n((xi))\n((xii))\n((xiii))\n((xiv))\n((c))\n((d))\n((4.1))\n((4.2))\n((a))\n((b))\n((4.3))\n((4.31))\n((4.4))\n((5))\n((6))\n((a))\n((b))\n((b.1))\n((c))\n((c.1))\n((d))\n((e))\n((f))\n((f.1))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "152",
+      "marginal_note": "Assessment",
+      "heading_context": [
+        "This section also applies to Parts I.2 to XIII, with such modifications as the circumstances require.",
+        "Assessment"
+      ],
+      "section_index": 3
+    },
+    "chunk_index": 0,
+    "char_count": 996
+  },
+  {
+    "id": "092afa80-85b2-4a83-8867-a9d40233d323",
+    "text": "((ix))\n((x))\n((x.1))\n((x.2))\n((xi))\n((xii))\n((xiii))\n((xiv))\n((c))\n((d))\n((4.1))\n((4.2))\n((a))\n((b))\n((4.3))\n((4.31))\n((4.4))\n((5))\n((6))\n((a))\n((b))\n((b.1))\n((c))\n((c.1))\n((d))\n((e))\n((f))\n((f.1))\n((f.2))\n((f.3))\n((g))\n((h))\n((6.1))\n((a))\n((b))\n((i))\n((ii))\n((c))\n((6.2))\n((a))\n((b))\n((i))\n((ii))\n((6.3))\n((7))\n((8))\n((9))\n((a))\n((b))\n((10))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "152",
+      "marginal_note": "Assessment",
+      "heading_context": [
+        "This section also applies to Parts I.2 to XIII, with such modifications as the circumstances require.",
+        "Assessment"
+      ],
+      "section_index": 3
+    },
+    "chunk_index": 1,
+    "char_count": 354
+  },
+  {
+    "id": "b0584089-e237-4b66-9bd1-8ddfef6c15c5",
+    "text": "((1))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((d))\n((d.1))\n((d.2))\n((e))\n((f))\n((g))\n((h))\n((i))\n((j))\n((k))\n((l))\n((m))\n((m.1))\n((n))\n((o))\n((p))\n((q))\n((r))\n((s))\n((t))\n((u))\n((v))\n((1.01))\n((a))\n((b))\n((c))\n((1.02))\n((a))\n((b))\n((c))\n((1.03))\n((1.04))\n((1.05))\n((a))\n((b))\n((1.1))\n((1.2))\n((a))\n((b))\n((1.3))\n((1.31))\n((1.4))\n((2))\n((3))\n((3.1))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((d))\n((e))\n((4))\n((a))\n((b))\n((c))\n((5))\n((a))\n((b))\n((6))\n((7))\n((a))\n((i))\n((ii))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "153",
+      "marginal_note": "Withholding",
+      "heading_context": [
+        "the amount is collected by the Minister, if information relevant to the assessment of the amount was provided to the Canada Revenue Agency under a contract entered into by a person under a program administered by the Canada Revenue Agency to obtain information relating to tax non-compliance.",
+        "Payment of Tax"
+      ],
+      "section_index": 4
+    },
+    "chunk_index": 0,
+    "char_count": 462
+  },
+  {
+    "id": "26afb761-e12d-468b-af6b-e4f2f3c30e83",
+    "text": "((1))\n((2))\n((a))\n((b))\n((c))\n((3))\n((4))\n((5))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "154",
+      "marginal_note": "Agreements providing for tax transfer payments",
+      "heading_context": [
+        "revoke an employer’s certification if the Minister is no longer satisfied that the employer meets the conditions referred to in subparagraph (a)(i) or (ii)."
+      ],
+      "section_index": 5
+    },
+    "chunk_index": 0,
+    "char_count": 47
+  },
+  {
+    "id": "05be39ac-de75-45e4-a40b-928798189fef",
+    "text": "((1))\n((a))\n((b))\n((2))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "155",
+      "marginal_note": "Farmers and fishermen",
+      "heading_context": [
+        "In this section, an amount deducted or withheld does not include any refund made in respect of that amount."
+      ],
+      "section_index": 6
+    },
+    "chunk_index": 0,
+    "char_count": 23
+  },
+  {
+    "id": "e45439c2-ed74-4845-9b44-0cd01cd62c84",
+    "text": "((1))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((2))\n((a))\n((b))\n((3))\n((4))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "156",
+      "marginal_note": "Other individuals",
+      "heading_context": [
+        "In this section, instalment base of an individual for a taxation year means the amount determined in prescribed manner to be the individual’s instalment base for the year."
+      ],
+      "section_index": 7
+    },
+    "chunk_index": 0,
+    "char_count": 73
+  },
+  {
+    "id": "6ff3cffa-0ef9-461b-965d-1b6b06ea0f03",
+    "text": "((1))\n((1.1))\n((a))\n((b))\n((1.2))\n((1.3))\n((2))\n((a))\n((b))\n((c))\n((3))\n((4))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "156.1",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "Subsections (1) to (3) and section 156.1 do not apply to a SIFT trust."
+      ],
+      "section_index": 8
+    },
+    "chunk_index": 0,
+    "char_count": 89
+  },
+  {
+    "id": "ca716a6e-c696-447b-8983-3d32a0e83a1d",
+    "text": "((1))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((1.1))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((1.2))\n((a))\n((b))\n((c))\n((d))\n((i))\n((ii))\n((1.3))\n((a))\n((b))\n((1.4))\n((a))\n((b))\n((1.5))\n((a))\n((i))\n((ii))\n((b))\n((2))\n((2.1))\n((a))\n((b))\n((3))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((d))\n((e))\n((3.1))\n((a))\n((b))\n((c))\n((4))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "157",
+      "marginal_note": "Payment by corporation",
+      "heading_context": [
+        "all other amounts paid to the Receiver General on or before that day on account of the individual’s tax payable under this Part for the year."
+      ],
+      "section_index": 9
+    },
+    "chunk_index": 0,
+    "char_count": 304
+  },
+  {
+    "id": "ef47636e-3624-4a7a-a6d7-022b8d64bed8",
+    "text": "((1))\n((2))\n((a))\n((b))\n((3))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "157.1",
+      "marginal_note": "Instalment deferral for January, February and March 2002 - definitions",
+      "heading_context": [
+        "In this section, first instalment base and second instalment base of a corporation for a taxation year have the meanings prescribed by regulation."
+      ],
+      "section_index": 10
+    },
+    "chunk_index": 0,
+    "char_count": 41
+  },
+  {
+    "id": "fea1c707-071e-4b22-a000-c1735d49e9d9",
+    "text": "Where the Minister mails a notice of assessment of any amount payable by a taxpayer, that part of the amount assessed then remaining unpaid is payable forthwith by the taxpayer to the Receiver General.",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "158",
+      "marginal_note": "Payment of remainder",
+      "heading_context": [
+        "in any other case, on the day that is deemed by subsection (2) to be the corporation’s balance-due day for the taxation year."
+      ],
+      "section_index": 11
+    },
+    "chunk_index": 0,
+    "char_count": 201
+  },
+  {
+    "id": "7e52cefa-df11-4233-9c3e-489c97702c12",
+    "text": "((1))\n((a))\n((i))\n((ii))\n((b))\n((2))\n((a))\n((b))\n((3))\n((a))\n((b))\n((c))\n((3.1)) ((4) and (4.1))\n((5))\n((5.1))\n((6))\n((6.1))\n((7))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "159",
+      "marginal_note": "Person acting for another",
+      "heading_context": [
+        "in any other case, on the day that is deemed by subsection (2) to be the corporation’s balance-due day for the taxation year."
+      ],
+      "section_index": 12
+    },
+    "chunk_index": 0,
+    "char_count": 130
+  },
+  {
+    "id": "56869ab1-f15d-4707-b00d-3166831430e3",
+    "text": "((0.1))\n((1))\n((a))\n((b))\n((c))\n((d))\n((e))\n((i))\n((ii))\n((1.1))\n((1.2))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((i))\n((ii))\n((1.3))\n((1.4))\n((1.5))\n((a))\n((b))\n((1.6))\n((2))\n((2.1))\n((3))\n((a))\n((b))\n((3.1))\n((4))\n((a))\n((i))\n((ii))\n((b))\n((5))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((i))\n((ii))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "160",
+      "marginal_note": "Interpretation",
+      "heading_context": [
+        "Every election made by a taxpayer under subsection 159(4) or 159(6.1) or by the legal representative of a taxpayer under subsection 159(5) shall be made in prescribed form and on condition that, at the time of payment of any amount payment of which is deferred by the election, the taxpayer shall pay to the Receiver General interest on the amount at the prescribed rate in effect at the time the election was made, computed from the day on or before which the amount would, but for the election, have been required to be paid to the day of payment."
+      ],
+      "section_index": 13
+    },
+    "chunk_index": 0,
+    "char_count": 281
+  },
+  {
+    "id": "6829ce4b-ec7e-479a-85bc-ae608277ce30",
+    "text": "((1))\n((2))\n((a))\n((b))\n((3))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "160.01",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "the amount determined under subparagraph (1)(e)(i) is deemed to be the greater of",
+        "the amount determined by the formula"
+      ],
+      "section_index": 14
+    },
+    "chunk_index": 0,
+    "char_count": 29
+  },
+  {
+    "id": "790c25f6-e56d-4178-824f-d68e668d2a14",
+    "text": "((1))\n((a))\n((b))\n((1.1))\n((a))\n((b))\n((1.2))\n((a))\n((b))\n((2))\n((2.1))\n((2.2))\n((3))\n((4))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "160.1",
+      "marginal_note": "Where excess refunded",
+      "heading_context": [
+        "Subsection (2) does not apply to a person solely because the person provided clerical services or secretarial services with respect to the planning."
+      ],
+      "section_index": 15
+    },
+    "chunk_index": 0,
+    "char_count": 91
+  },
+  {
+    "id": "f0674c0e-21aa-4959-8690-35288cf79e5e",
+    "text": "((1))\n((a))\n((b))\n((2))\n((a))\n((b))\n((2.1))\n((2.2))\n((a))\n((b))\n((2.3))\n((3))\n((4))\n((a))\n((b))\n((5))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "160.2",
+      "marginal_note": "Joint and several liability in respect of amounts received out of or under RRSP",
+      "heading_context": [
+        "Where an amount is applied to a liability of a taxpayer to Her Majesty in right of Canada in excess of the amount to which the taxpayer is entitled as a refund under this Act, this section applies as though that amount had been refunded to the taxpayer on the day it was so applied."
+      ],
+      "section_index": 16
+    },
+    "chunk_index": 0,
+    "char_count": 113
+  },
+  {
+    "id": "9413a1da-9d8d-425f-b2c3-8b9f8cb2db1f",
+    "text": "((1))\n((2))\n((a))\n((b))\n((3))\n((a))\n((b))\n((4))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "160.21",
+      "marginal_note": "Joint and several liability — registered disability savings plan",
+      "heading_context": [
+        "a payment by the taxpayer on account of the taxpayer’s liability only discharges the annuitant’s and the policyholder’s liability to the extent that the payment operates to reduce the taxpayer’s liability to an amount less than the amount in respect of which the annuitant and the policyholder were, by subsection (2.1), made liable."
+      ],
+      "section_index": 17
+    },
+    "chunk_index": 0,
+    "char_count": 47
+  },
+  {
+    "id": "21c26493-9f3c-47ea-8ddd-d28a53dd62b9",
+    "text": "((1))\n((2))\n((3))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "160.3",
+      "marginal_note": "Liability in respect of amounts received out of or under RCA trust",
+      "heading_context": [
+        "The Minister may at any time assess a taxpayer in respect of any amount payable because of this section, and the provisions of this Division (including, for greater certainty, the provisions in respect of interest payable) apply, with any modifications that the circumstances require, in respect of an assessment made under this section as though it had been made under section 152 in respect of taxes payable under this Part."
+      ],
+      "section_index": 18
+    },
+    "chunk_index": 0,
+    "char_count": 29
+  },
+  {
+    "id": "d14c58d7-277b-4d4e-97c8-b3472724b969",
+    "text": "((1))\n((2))\n((a))\n((b))\n((c))\n((3))\n((4))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "160.4",
+      "marginal_note": "Liability in respect of transfers by insolvent corporations",
+      "heading_context": [
+        "a payment by the taxpayer on account of the taxpayer’s liability discharges the other person’s liability only to the extent that the payment operates to reduce the taxpayer’s liability to an amount less than the amount in respect of which the other person was, by subsection (1), made jointly and severally, or solidarily, liable."
+      ],
+      "section_index": 19
+    },
+    "chunk_index": 0,
+    "char_count": 53
+  },
+  {
+    "id": "d1b5a0a9-23b1-4963-89e0-72bfeba58830",
+    "text": "((1))\n((2))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "160.5",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "a payment by the corporation on account of the corporation’s liability discharges the other person’s liability only to the extent that the payment operates to reduce the corporation’s liability to an amount less than the amount in respect of which the other person was, by subsection (1) or (2), as the case may be, made jointly and severally, or solidarily, liable.",
+        "Electronic Payments"
+      ],
+      "section_index": 20
+    },
+    "chunk_index": 0,
+    "char_count": 11
+  },
+  {
+    "id": "75370814-bcb4-46cf-847c-9b7f0dd9aa8d",
+    "text": "((1))\n((a))\n((b))\n((2))\n((2.1))\n((2.2))\n((a))\n((b))\n((i))\n((ii))\n((iii))\n((iv))\n((3))\n((4))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((4.01))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((d))\n((4.1))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((5))\n((6))\n((a))\n((b))\n((c))\n((6.1))\n((a))\n((b))\n((c))\n((d))\n((6.2))\n((a))\n((b))\n((7))\n((a))\n((i))\n((ii))\n((iii))\n((iv))\n((iv.1))\n((iv.2))\n((v))\n((vi))\n((vii))\n((viii))\n((viii.1))\n((ix))\n((x))\n((xi))\n((xii))\n((b))\n((i))\n((ii))\n((iii))\n((iv))\n((8))\n((9))\n((a))\n((b))\n((10))\n((a))\n((b))\n((11))\n((a))\n((i))\n((ii))\n((b))\n((b.1))\n((c))\n((12))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "161",
+      "marginal_note": "General",
+      "heading_context": [
+        "The remittance or payment of an amount to the Receiver General must be made as an electronic payment if the amount of the remittance or payment exceeds $10,000, unless the payor or remitter cannot reasonably remit or pay the amount in that manner.",
+        "Interest"
+      ],
+      "section_index": 21
+    },
+    "chunk_index": 0,
+    "char_count": 548
+  },
+  {
+    "id": "f96b5df7-4920-45f5-b110-38063f5ef9d6",
+    "text": "((1))\n((2))\n((a))\n((i))\n((ii))\n((b))\n((3))\n((a))\n((b))\n((i))\n((ii))\n((iii))\n((c))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((4))\n((5))\n((a))\n((i))\n((ii))\n((b))\n((6))\n((7))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "161.1",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "[Repealed, 2000, c. 19, s. 47(3)]",
+        "Offset of Refund Interest and Arrears Interest"
+      ],
+      "section_index": 22
+    },
+    "chunk_index": 0,
+    "char_count": 164
+  },
+  {
+    "id": "0df05d03-6b9d-4a42-88ef-321e88939d41",
+    "text": "Notwithstanding any other provision of this Act, if the Minister notifies a taxpayer that the taxpayer is required to pay a specified amount under this Act and the taxpayer pays the specified amount in full before the end of the period that the Minister specifies with the notice, interest is not payable on the specified amount for the period.",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "161.2",
+      "marginal_note": "Period where interest not payable",
+      "heading_context": [
+        "Notwithstanding subsections 152(4), (4.01) and (5), the Minister shall assess or reassess interest and penalties payable by a corporation in respect of any taxation year as necessary in order to take into account a reallocation of amounts under this section."
+      ],
+      "section_index": 23
+    },
+    "chunk_index": 0,
+    "char_count": 344
+  },
+  {
+    "id": "ee5cb939-bfcd-4d59-8945-03496d98ce1f",
+    "text": "If, at any time, a person pays an amount not less than the total of all amounts, other than interest and penalty, owing at that time to Her Majesty in right of Canada under this Act for a taxation year of the person and the total amount of interest and penalty payable by the person under this Act for that year is not more than $25.00, the Minister may cancel the interest and penalty.",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "161.3",
+      "marginal_note": "Interest and penalty amounts of $25 or less",
+      "heading_context": [
+        "Notwithstanding subsections 152(4), (4.01) and (5), the Minister shall assess or reassess interest and penalties payable by a corporation in respect of any taxation year as necessary in order to take into account a reallocation of amounts under this section.",
+        "Small Amounts Owing"
+      ],
+      "section_index": 24
+    },
+    "chunk_index": 0,
+    "char_count": 386
+  },
+  {
+    "id": "e9ca2c30-0ffe-4488-984e-8cf75120cfe6",
+    "text": "((1))\n((2))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "161.4",
+      "marginal_note": "Taxpayer",
+      "heading_context": [
+        "Notwithstanding subsections 152(4), (4.01) and (5), the Minister shall assess or reassess interest and penalties payable by a corporation in respect of any taxation year as necessary in order to take into account a reallocation of amounts under this section.",
+        "Small Amounts Owing"
+      ],
+      "section_index": 25
+    },
+    "chunk_index": 0,
+    "char_count": 11
+  },
+  {
+    "id": "17b0df71-58ef-4c70-9c2a-3efbf5770ab2",
+    "text": "((1))\n((a))\n((b))\n((2))\n((a))\n((b))\n((c))\n((d))\n((e))\n((2.1))\n((a))\n((b))\n((i))\n((ii))\n((3))\n((4))\n((a))\n((b))\n((c))\n((5))\n((a))\n((b))\n((5.1))\n((5.2))\n((5.3))\n((6))\n((a))\n((b))\n((7))\n((a))\n((b))\n((7.01))\n((a))\n((b))\n((c))\n((d))\n((e))\n((7.02))\n((a))\n((a.1))\n((b))\n((c))\n((d))\n((e))\n((7.1))\n((7.2))\n((7.3))\n((a))\n((b))\n((7.4))\n((8))\n((a))\n((b))\n((c))\n((8.1))\n((9))\n((10))\n((a))\n((b))\n((10.1))\n((a))\n((b))\n((c))\n((10.11))\n((10.2))\n((a))\n((b))\n((10.3))\n((a))\n((b))\n((10.4))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((d))\n((11))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "162",
+      "marginal_note": "Failure to file return of income",
+      "heading_context": [
+        "If, at any time, the total of all amounts payable by the Minister to a person under this Act does not exceed two dollars, the Minister may apply those amounts against any amount owing, at that time, by the person to Her Majesty in right of Canada. However, if the person, at that time, does not owe any amount to Her Majesty in right of Canada, those amounts payable are deemed to be nil.",
+        "Penalties"
+      ],
+      "section_index": 26
+    },
+    "chunk_index": 0,
+    "char_count": 513
+  },
+  {
+    "id": "5092920f-356b-43fc-b294-3fcdf02bd846",
+    "text": "((1))\n((a))\n((b))\n((c))\n((1.1))\n((a))\n((b))\n((2))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((i))\n((ii))\n((c.1))\n((i))\n((ii))\n((c.2))\n((i))\n((ii))\n((c.3))\n((i))\n((ii))\n((c.4))\n((i))\n((ii))\n((c.5))\n((i))\n((ii))\n((c.6))\n((i))\n((ii))\n((d))\n((i))\n((ii))\n((d.1))\n((i))\n((ii))\n((e))\n((i))\n((ii))\n((f))\n((i))\n((ii))\n((g))\n((i))\n((ii))\n((h))\n((i))\n((ii))\n((i))\n((i))\n((ii))\n((2.1))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((c))\n((i))\n((ii))\n((2.2))\n((a))\n((b))\n((2.21))\n((a))\n((b))\n((2.22))\n((a))\n((b))\n((c))\n((2.3))\n((a))\n((b))\n((2.4))\n((a))\n((b))\n((i))\n((ii))\n((c))\n((i))\n((ii))\n((d))\n((i))\n((ii))\n((e))\n((i))\n((ii))\n((2.41))\n((2.5))\n((a))\n((b))\n((2.6))\n((a))\n((b))\n((2.7))\n((2.8))\n((2.9))\n((2.901))\n((2.902))\n((2.91))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((d))\n((3))\n((4))\n((a))\n((b))\n((b.1))\n((c))\n((5))\n((a))\n((i))\n((ii))\n((b))\n((6))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "163",
+      "marginal_note": "Repeated failure to report income",
+      "heading_context": [
+        "For the purpose of computing a penalty under subsection 162(1) or 162(2) in respect of a person’s return of income for a taxation year, the person’s tax payable under this Part for the year shall be determined before taking into consideration the specified future tax consequences for the year."
+      ],
+      "section_index": 27
+    },
+    "chunk_index": 0,
+    "char_count": 823
+  },
+  {
+    "id": "76a0f1d3-36c3-436a-b296-33542641a373",
+    "text": "Every person who fails to pay all or any part of an instalment of tax for a taxation year on or before the day on or before which the instalment is required by this Part to be paid is liable to a penalty equal to 50% of the amount, if any, by which\n((a))\n((b))\n((c))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "163.1",
+      "marginal_note": "Penalty for late or deficient instalments",
+      "heading_context": [
+        "5% of the highest amount at any time in the year that is equal to the total fair market value of all the property held by the trust referred to in subsection (5) at that time."
+      ],
+      "section_index": 28
+    },
+    "chunk_index": 0,
+    "char_count": 266
+  },
+  {
+    "id": "ce318982-755b-4db3-ad39-597621bd7ca8",
+    "text": "((1))\n((2))\n((3))\n((a))\n((b))\n((4))\n((5))\n((a))\n((b))\n((i))\n((ii))\n((6))\n((7))\n((8))\n((a))\n((i))\n((ii))\n((b))\n((i))\n((ii))\n((iii))\n((9))\n((10))\n((a))\n((b))\n((11))\n((12))\n((a))\n((i))\n((ii))\n((b))\n((c))\n((13))\n((14))\n((a))\n((b))\n((15))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "163.2",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "25% of the interest that would have been payable by the person under section 161 in respect of all instalments for the year if no instalment had been made for that year.",
+        "Misrepresentation of a Tax Matter by a Third Party"
+      ],
+      "section_index": 29
+    },
+    "chunk_index": 0,
+    "char_count": 245
+  },
+  {
+    "id": "08f4b44b-b727-4264-8ce7-af71b0264ceb",
+    "text": "((1))\n((2))\n((a))\n((b))\n((3))\n((a))\n((b))\n((4))\n((a))\n((b))\n((c))\n((5))\n((6))\n((7))\n((8))\n((9))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "163.3",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "the conduct of the employee is deemed to be that of the other person for the purposes of applying subsection 163(2) to the other person."
+      ],
+      "section_index": 30
+    },
+    "chunk_index": 0,
+    "char_count": 95
+  },
+  {
+    "id": "7914a458-78e4-487d-a767-de0095580654",
+    "text": "((1))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((1.1))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((d))\n((i))\n((ii))\n((1.2))\n((1.3))\n((1.31))\n((1.4))\n((1.5))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((1.51))\n((a))\n((b))\n((c))\n((1.52))\n((1.53))\n((1.6))\n((1.61))\n((1.7))\n((1.8))\n((a))\n((b))\n((2))\n((2.01))\n((2.1))\n((2.2))\n((2.21))\n((2.22))\n((2.3))\n((3))\n((a))\n((b))\n((c))\n((i))\n((ii))\n((d))\n((e))\n((i))\n((ii))\n((3.1))\n((a))\n((b))\n((c))\n((3.2))\n((4))\n((a))\n((b))\n((c))\n((4.1))\n((a))\n((b))\n((c))\n((d))\n((5))\n((a))\n((a.1))\n((b))\n((c))\n((d))\n((e))\n((f))\n((g))\n((h))\n((h.01))\n((h.02))\n((h.1))\n((h.2))\n((h.3))\n((h.4))\n((i))\n((j))\n((k))\n((l))\n((5.1))\n((6))\n((a))\n((b))\n((c))\n((d))\n((e))\n((f))\n((6.1))\n((a))\n((i))\n((ii))\n((iii))\n((b))\n((c))\n((7))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "164",
+      "marginal_note": "Refunds",
+      "heading_context": [
+        "For the purposes of subsections (2) to (8), if an assessment of a penalty under subsections (2) to (4) is vacated, the penalty is deemed to have never been assessed.",
+        "Refunds"
+      ],
+      "section_index": 31
+    },
+    "chunk_index": 0,
+    "char_count": 718
+  },
+  {
+    "id": "14a3a682-97a9-4838-abc5-d4739dc6fbf6",
+    "text": "[Repealed, 1994, c. 7, Sch. VII, s. 19]",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "164.1",
+      "marginal_note": "",
+      "heading_context": [
+        "where the taxpayer is a corporation, the total of all amounts paid on account of the corporation’s liability under this Part or Parts I.3, VI or VI.1 for the year minus all amounts payable in respect thereof."
+      ],
+      "section_index": 32
+    },
+    "chunk_index": 0,
+    "char_count": 39
+  },
+  {
+    "id": "6e508cbc-34ae-44e6-ab00-710c5485b313",
+    "text": "((1))\n((a))\n((i))\n((ii))\n((b))\n((1.1))\n((a))\n((b))\n((c))\n((d))\n((e))\n((1.11))\n((a))\n((b))\n((c))\n((1.12))\n((1.13))\n((a))\n((b))\n((1.14))\n((1.15))\n((a))\n((b))\n((1.2))\n((2))\n((2.1))\n((3)) ((3.1) and (3.2))\n((4))\n((5))\n((6))\n((7))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "165",
+      "marginal_note": "Objections to assessment",
+      "heading_context": [
+        "where the taxpayer is a corporation, the total of all amounts paid on account of the corporation’s liability under this Part or Parts I.3, VI or VI.1 for the year minus all amounts payable in respect thereof.",
+        "Objections to Assessments"
+      ],
+      "section_index": 33
+    },
+    "chunk_index": 0,
+    "char_count": 237
+  },
+  {
+    "id": "bd702422-c44b-42fb-a1bb-89ce39d197ca",
+    "text": "An assessment shall not be vacated or varied on appeal by reason only of any irregularity, informality, omission or error on the part of any person in the observation of any directory provision of this Act.",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "166",
+      "marginal_note": "Irregularities",
+      "heading_context": [
+        "amend any appeal to the Tax Court of Canada that has been instituted with respect to the assessment by joining thereto an appeal in respect of the reassessment or the additional assessment in such manner and on such terms, if any, as the Tax Court of Canada directs.",
+        "General"
+      ],
+      "section_index": 34
+    },
+    "chunk_index": 0,
+    "char_count": 206
+  },
+  {
+    "id": "231b5254-5072-4bfb-b696-0ef1ce37c1f6",
+    "text": "((1))\n((2))\n((3))\n((4))\n((5))\n((6))\n((7))\n((a))\n((b))\n((i))\n((ii))\n((iii))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "166.1",
+      "marginal_note": "Extension of time by Minister",
+      "heading_context": [
+        "amend any appeal to the Tax Court of Canada that has been instituted with respect to the assessment by joining thereto an appeal in respect of the reassessment or the additional assessment in such manner and on such terms, if any, as the Tax Court of Canada directs.",
+        "General"
+      ],
+      "section_index": 35
+    },
+    "chunk_index": 0,
+    "char_count": 74
+  },
+  {
+    "id": "f648544f-08cd-4020-950f-0ddf5313ce93",
+    "text": "((1))\n((a))\n((b))\n((2))\n((3))\n((4))\n((5))\n((a))\n((b))\n((i))\n((ii))\n((iii))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "166.2",
+      "marginal_note": "Extension of time by Tax Court",
+      "heading_context": [
+        "the taxpayer demonstrates that",
+        "the application was made as soon as circumstances permitted."
+      ],
+      "section_index": 36
+    },
+    "chunk_index": 0,
+    "char_count": 74
+  },
+  {
+    "id": "8dface09-012d-401c-9d8b-a26b7e82780b",
+    "text": "((1))\n((2))\n((3))\n((4))\n((5))\n((a))\n((b))\n((i))\n((ii))\n((iii))\n((iv))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "167",
+      "marginal_note": "Extension of time to appeal",
+      "heading_context": [
+        "the taxpayer demonstrates that",
+        "the application was made under subsection 166.1(1) as soon as circumstances permitted."
+      ],
+      "section_index": 37
+    },
+    "chunk_index": 0,
+    "char_count": 69
+  },
+  {
+    "id": "ad2a92d3-5dd2-41c9-abed-d6194ff07113",
+    "text": "((1))\n((a))\n((b))\n((c))\n((d))\n((e))\n((f))\n((2))\n((a))\n((b))\n((3))\n((3.1))\n((4))\n((a))\n((b))\n((c))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "168",
+      "marginal_note": "Notice of intention to revoke registration",
+      "heading_context": [
+        "the taxpayer demonstrates that",
+        "Revocation of Registration of Certain Organizations and Associations"
+      ],
+      "section_index": 38
+    },
+    "chunk_index": 0,
+    "char_count": 97
+  },
+  {
+    "id": "cf4addc4-4ee2-44a4-97fa-33d385ce328f",
+    "text": "((1))\n((2))\n((3))\n((a))\n((b))",
+    "metadata": {
+      "source_file": "Division_I.txt",
+      "division_name": "DIVISION I",
+      "division_title": "Returns, Assessments, Payment and Appeals",
+      "section_number": "168.1",
+      "marginal_note": "Date of designation",
+      "heading_context": [
+        "in the case of a person described in any of subparagraphs (a)(i) to (v) and paragraph (b.1) of the definition qualified donee in subsection 149.1(1), that is or was registered by the Minister as a qualified donee or is an applicant for such registration, it objects to a notice under any of subsections (1) and 149.1(4.3) and (22).",
+        "Designation of Qualified Canadian Journalism Organizations"
+      ],
+      "section_index": 39
+    },
+    "chunk_index": 0,
+    "char_count": 29
+  }
+]

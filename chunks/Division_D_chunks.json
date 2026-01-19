@@ -1,0 +1,69 @@
+[
+  {
+    "id": "e053a7d1-e06f-4d3b-9a8d-cc3b64eb3467",
+    "text": "((1))\n((a))\n((i))\n((ii))\n((iii))\n((iii.1))\n((iii.2))\n((iii.21))\n((iii.22))\n((iii.3))\n((iv))\n((iv.1))\n((v))\n((vi))\n((vii))\n((b))\n((b.1))\n((c))\n((d))\n((e))\n((e.1))\n((f))\n((2))\n((a))\n((b))\n((b.1))\n((c))\n((i))\n((ii))\n((iii))\n((c.1))\n((i))\n((ii))\n((d))\n((e))\n((i))\n((ii))\n((iii))\n((iv))\n((v))\n((f))\n((i))\n((ii))\n((iii))\n((2.1))\n((2.2))\n((2.3))\n((a))\n((b))\n((c))\n((d))\n((e))\n((f))\n((g))\n((h))\n((3))\n((a))\n((b))\n((c))\n((d))\n((4))\n((a))\n((b))\n((c))\n((4.1))\n((a))\n((i))\n((ii))\n((b))\n((5))\n((6))",
+    "metadata": {
+      "source_file": "Division_D.txt",
+      "division_name": "DIVISION D",
+      "division_title": "Taxable Income Earned in Canada by Non-Residents",
+      "section_number": "115",
+      "marginal_note": "Non-resident’s taxable income in Canada",
+      "heading_context": [],
+      "section_index": 0
+    },
+    "chunk_index": 0,
+    "char_count": 485
+  },
+  {
+    "id": "6f5af622-fff2-4400-83b8-f67e0d8b230e",
+    "text": "((1))\n((2))",
+    "metadata": {
+      "source_file": "Division_D.txt",
+      "division_name": "DIVISION D",
+      "division_title": "Taxable Income Earned in Canada by Non-Residents",
+      "section_number": "115.1",
+      "marginal_note": "Competent authority agreements",
+      "heading_context": [
+        "The definitions in subsection 138(12) apply to this section."
+      ],
+      "section_index": 1
+    },
+    "chunk_index": 0,
+    "char_count": 11
+  },
+  {
+    "id": "7e05707e-8573-454c-b179-19b259fb7bf3",
+    "text": "((1))\n((2))\n((a))\n((b))\n((i))\n((ii))\n((iii))\n((c))\n((i))\n((ii))\n((iii))\n((3))\n((a))\n((b))\n((4))\n((5))",
+    "metadata": {
+      "source_file": "Division_D.txt",
+      "division_name": "DIVISION D",
+      "division_title": "Taxable Income Earned in Canada by Non-Residents",
+      "section_number": "115.2",
+      "marginal_note": "Definitions",
+      "heading_context": [
+        "Where rights and obligations under an agreement described in subsection 115.1(1) have been transferred to another person with the concurrence of the Minister, that other person shall be deemed, for the purpose of subsection 115.1(1), to have entered into the agreement with the Minister.",
+        "Non-Residents with Canadian Investment Service Providers"
+      ],
+      "section_index": 2
+    },
+    "chunk_index": 0,
+    "char_count": 101
+  },
+  {
+    "id": "47c06148-fa9b-45a6-92b5-4f3746e74820",
+    "text": "((1))\n((a))\n((b))\n((c))\n((d))\n((2))\n((a))\n((b))\n((3))\n((a))\n((b))\n((c))\n((d))\n((e))\n((f))\n((4))\n((a))\n((b))\n((5))\n((a))\n((a.1))\n((b))\n((c))\n((d))\n((5.01))\n((a))\n((b))\n((c))\n((5.02))\n((a))\n((b))\n((c))\n((d))\n((e))\n((5.1))\n((a))\n((b))\n((c))\n((d))\n((e))\n((f))\n((5.2))\n((a))\n((b))\n((5.3))\n((a))\n((i))\n((ii))\n((b))\n((5.4))\n((6))\n((a))\n((a.1))\n((b))\n((i))\n((ii))\n((c))\n((d))\n((e))\n((i))\n((ii))\n((f))\n((g))\n((h))\n((i))\n((6.1))\n((a))\n((b))\n((7))\n((8))\n((a))\n((b))\n((c))\n((i))\n((ii))",
+    "metadata": {
+      "source_file": "Division_D.txt",
+      "division_name": "DIVISION D",
+      "division_title": "Taxable Income Earned in Canada by Non-Residents",
+      "section_number": "116",
+      "marginal_note": "Disposition by non-resident person of certain property",
+      "heading_context": [
+        "[Repealed, 2013, c. 34, s. 244]"
+      ],
+      "section_index": 3
+    },
+    "chunk_index": 0,
+    "char_count": 473
+  }
+]

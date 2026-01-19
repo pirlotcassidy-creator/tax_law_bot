@@ -1,0 +1,467 @@
+Canadian Income Tax Act
+DIVISION D: Taxable Income Earned in Canada by Non-Residents
+=======================
+
+Section 115 — Non-resident’s taxable income in Canada
+-----------------------------------------------------
+((1))
+  For the purposes of this Act, the taxable income earned in Canada for a taxation year of a person who at no time in the year is resident in Canada is the amount, if any, by which the amount that would be the non-resident person’s income for the year under section 3 if
+
+((a))
+  the non-resident person had no income other than
+((i))
+    incomes from the duties of offices and employments performed by the non-resident person in Canada and, if the person was resident in Canada at the time the person performed the duties, outside Canada,
+((ii))
+    incomes from businesses carried on by the non-resident person in Canada which, in the case of the Canadian banking business of an authorized foreign bank, is, subject to this Part, the profit from that business computed using the bank’s branch financial statements (within the meaning assigned by subsection 20.2(1),
+((iii))
+    taxable capital gains from dispositions described in paragraph 115(1)(b),
+((iii.1))
+    the amount by which the amount required by paragraph 59(3.2)(c) to be included in computing the non-resident person’s income for the year exceeds any portion of that amount that was included in computing the non-resident person’s income from a business carried on by the non-resident person in Canada,
+((iii.2))
+    amounts required by section 13 to be included in computing the non-resident person’s income for the year in respect of dispositions of properties to the extent that those amounts were not included in computing the non-resident person’s income from a business carried on by the non-resident person in Canada,
+((iii.21))
+    the total of all amounts, each of which is an amount included under subparagraph 56(1)(r)(v) or section 56.3 in computing the non-resident person’s income for the year,
+((iii.22))
+    the total of all amounts, each of which is an amount included under subparagraph 56(1)(r)(iv.1) in computing the non-resident person’s income for the year,
+((iii.3))
+    in any case where, in the year, the non-resident person carried on a business in Canada described in any of paragraphs (a) to (g) of the definition principal-business corporation in subsection 66(15), all amounts in respect of a Canadian resource property that would be required to be included in computing the non-resident person’s income for the year under this Part if the non-resident person were resident in Canada at any time in the year, to the extent that those amounts are not included in computing the non-resident person’s income by virtue of subparagraph 115(1)(a)(ii) or 115(1)(a)(iii.1),
+((iv))
+    the amount, if any, by which any amount required by subsection 106(2) to be included in computing the non-resident person’s income for the year as proceeds of the disposition of an income interest in a trust resident in Canada exceeds the amount in respect of that income interest that would, if the non-resident person had been resident in Canada throughout the year, be deductible under subsection 106(1) in computing the non-resident person’s income for the year,
+((iv.1))
+    the amount, if any, by which any amount required by subsection 96(1.2) to be included in computing the non-resident person’s income for the year as proceeds of the disposition of a right to a share of the income or loss under an agreement referred to in paragraph 96(1.1)(a) exceeds the amount in respect of that right that would, if the non-resident person had been resident in Canada throughout the year, be deductible under subsection 96(1.3) in computing the non-resident person’s income for the year,
+((v))
+    in the case of a non-resident person described in subsection 115(2), the total determined under paragraph 115(2)(e) in respect of the non-resident person,
+((vi))
+    the amount that would have been required to be included in computing the non-resident person’s income in respect of a life insurance policy in Canada by virtue of subsection 148(1) or 148(1.1) if the non-resident person had been resident in Canada throughout the year, and
+((vii))
+    in the case of an authorized foreign bank, the amount claimed by the bank to the extent that the inclusion of the amount in income
+
+((b))
+  the only taxable capital gains and allowable capital losses referred to in paragraph 3(b) were taxable capital gains and allowable capital losses from dispositions, other than dispositions deemed under subsection 218.3(2), of taxable Canadian properties (other than treaty-protected properties), and
+
+((b.1))
+  [Repealed, 2001, c. 17, s. 90(4)]
+
+((c))
+  the only losses for the year referred to in paragraph 3(d) were losses from duties of an office or employment performed by the person in Canada and businesses (other than treaty-protected businesses) carried on by the person in Canada and allowable business investment losses in respect of property any gain from the disposition of which would, because of this subsection, be included in computing the person’s taxable income earned in Canada,
+
+((d))
+  the deductions permitted by subsection 111(1) and, to the extent that they relate to amounts included in computing the amount determined under any of paragraphs (a) to (c), the deductions permitted by any of paragraphs 110(1)(d) to (d.2), (e) and (f) and subsection 110.1(1),
+
+((e))
+  the deductions permitted by any of subsections 112(1) and (2) and 138(6) in respect of a dividend received by the non-resident person, to the extent that the dividend is included in computing the non-resident person’s taxable income earned in Canada for the year,
+
+((e.1))
+  the deduction permitted by subsection (4.1), and
+
+((f))
+  where all or substantially all of the non-resident person’s income for the year is included in computing the non-resident person’s taxable income earned in Canada for the year, such of the other deductions permitted for the purpose of computing taxable income as may reasonably be considered wholly applicable.
+
+((2))
+  Where, in a taxation year, a non-resident person was
+
+((a))
+  a student in full-time attendance at an educational institution in Canada that is a university, college or other educational institution providing courses at a post-secondary school level in Canada,
+
+((b))
+  a student attending, or a teacher teaching at, an educational institution outside Canada that is a university, college or other educational institution providing courses at a post-secondary school level, who in any preceding taxation year ceased to be resident in Canada in the course of or subsequent to moving to attend or to teach at the institution,
+
+((b.1))
+  an individual who in any preceding taxation year ceased to be resident in Canada in the course of or subsequent to moving to carry on research or any similar work under a grant received by the individual to enable the individual to carry on the research or work,
+
+((c))
+  an individual
+((i))
+    who had, in any previous year, ceased to be resident in Canada,
+((ii))
+    who received, in the taxation year, salary or wages or other remuneration in respect of an office or employment that was paid to the individual directly or indirectly by a person resident in Canada, and
+((iii))
+    who was, under an agreement or a convention with one or more countries that has the force of law in Canada, entitled to an exemption from an income tax otherwise payable in any of those countries in respect of the salary or wages or other remuneration, or
+
+((c.1))
+  a person who received in the year an amount, under a contract, that was or will be deductible in computing the income of a taxpayer subject to tax under this Part and the amount can, irrespective of when the contract was entered into or the form or legal effect of the contract, reasonably be regarded as having been received, in whole or in part,
+((i))
+    as consideration or partial consideration for entering into a contract of service or an agreement to perform a service where any such service is to be performed in Canada, or for undertaking not to enter into such a contract or agreement with another party, or
+((ii))
+    as remuneration or partial remuneration from the duties of an office or employment or as compensation or partial compensation for services to be performed in Canada,
+
+((d))
+  for the purposes of subsection 2(3) the non-resident person shall be deemed to have been employed in Canada in the year,
+
+((e))
+  for the purposes of subparagraph 115(1)(a)(v), the total determined under this paragraph in respect of the non-resident person is the total of
+((i))
+    any remuneration in respect of an office or employment that was paid to the non-resident person directly or indirectly by a person resident in Canada and was received by the non-resident person in the year, except to the extent that the remuneration is attributable to the duties of an office or employment performed by the non-resident person anywhere outside Canada and
+((ii))
+    amounts that would be required by paragraph 56(1)(n) or 56(1)(o) to be included in computing the non-resident person’s income for the year if the non-resident person were resident in Canada throughout the year and the reference in the applicable paragraph to “received by the taxpayer in the year” were read as a reference to “received by the taxpayer in the year from a source in Canada”,
+((iii))
+    [Repealed, 1994, c. 7, Sch. VII, s. 5(2)]
+((iv))
+    amounts that would be required by paragraph 56(1)(q) to be included in computing the non-resident person’s income for the year if the non-resident person were resident in Canada throughout the year, and
+((v))
+    amounts described in paragraph 115(2)(c.1) received by the non-resident person in the year, except to the extent that they are otherwise required to be included in computing the non-resident person’s taxable income earned in Canada for the year, and
+
+((f))
+  there may be deducted in computing the taxable income of the non-resident person for the year the amount that would be deductible in computing the non-resident person’s income for the year by virtue of section 62 if
+((i))
+    the definition eligible relocation in subsection 248(1) were read without reference to subparagraph (a)(i) of that definition, and
+((ii))
+    the amounts described in subparagraph 62(1)(c)(ii) were the amounts described in subparagraph (e)(ii) of this subsection.
+((iii))
+    [Repealed, 1999, c. 22, s. 29(4)] .
+
+((2.1))
+  Notwithstanding subsection (1), where a non-resident person is liable to tax under subsection 212(5.1), or would if this Act were read without reference to subsection 212(5.2) be so liable, in respect of an amount paid, credited or provided in a particular taxation year, the amount shall not be included in computing the non-resident person’s taxable income earned in Canada for any taxation year unless a valid election is made under subsection 216.1(1) in respect of the non-resident person for the particular year.
+
+((2.2))
+  Where a corporation is liable to tax under subsection 212(5.1) in respect of a corporation payment (within the meaning assigned by subsection 212(5.2)) made in a taxation year in respect of an actor and, in a subsequent year, the corporation makes an actor payment (within the meaning assigned by subsection 212(5.2)) to or for the benefit of the actor, the amount of the actor payment is not deductible in computing the income of the corporation for any taxation year and is not included in computing the taxable income earned in Canada of the actor for any taxation year.
+
+((2.3))
+  Notwithstanding subsection (1), no amount is to be included in computing the taxable income earned in Canada for any taxation year of a non-resident person, in respect of any amount paid or payable to that person in respect of activities performed in Canada by that person in connection with the 2010 Olympic Winter Games or the 2010 Paralympic Winter Games, after 2009 and before April 2010, if that person is
+
+((a))
+  an athlete who represents a country other than Canada;
+
+((b))
+  a member of an officially registered support staff associated with a team from a country other than Canada;
+
+((c))
+  a person who serves as a games official;
+
+((d))
+  the International Olympic Committee;
+
+((e))
+  the International Paralympic Committee;
+
+((f))
+  an international sports federation that is a member of the General Association of International Sports Federations;
+
+((g))
+  an accredited foreign media organization; or
+
+((h))
+  an individual, other than a trust, who is an employee, an officer or a member of a person described in any one or more of paragraphs (a) to (g), or who provides services under contract with one or more persons described in those paragraphs.
+
+((3))
+  For the purpose of applying subparagraph (1)(a)(i) to a non-resident person employed as an aircraft pilot, income of the non-resident person that is attributable to a flight (including a leg of a flight) and paid directly or indirectly by a person resident in Canada is attributable to duties performed in Canada in the following proportions:
+
+((a))
+  all of the income attributable to the flight if the flight departs from a location in Canada and arrives at a location in Canada;
+
+((b))
+  one-half of the income attributable to the flight if the flight departs from a location in Canada and arrives at a location outside Canada;
+
+((c))
+  one-half of the income attributable to the flight if the flight departs from a location outside Canada and arrives at a location in Canada; and
+
+((d))
+  none of the income attributable to the flight if the flight departs from a location outside Canada and arrives at a location outside Canada.
+
+((4))
+  Where a non-resident person ceases at any particular time in a taxation year to carry on such of the businesses described in any of paragraphs (a) to (g) of the definition principal business corporation in subsection 66(15) as were carried on by the non-resident person immediately before that time at one or more fixed places of business in Canada and either does not commence after that time and during the year to carry on any business so described at a fixed place of business in Canada or disposes of Canadian resource property at any time in the year during which the non-resident person was not carrying on any business so described at a fixed place of business in Canada, the following rules apply:
+
+((a))
+  the taxation year of the non-resident person that would otherwise have included the particular time shall be deemed to have ended at that time and a new taxation year shall be deemed to have commenced immediately thereafter;
+
+((b))
+  the non-resident person or any partnership of which the non-resident person was a member immediately after the particular time shall be deemed, for the purpose only of computing the non-resident person’s income earned in Canada for the taxation year that is deemed to have ended, to have disposed immediately before the particular time of each Canadian resource property that was owned by the non-resident person or by the partnership immediately after the particular time and to have received therefor immediately before the particular time proceeds of disposition equal to the fair market value thereof at the particular time; and
+
+((c))
+  the non-resident person or any partnership of which the non-resident person was a member immediately after the particular time shall be deemed, for the purpose only of computing the non-resident person’s income earned in Canada for a taxation year commencing after the particular time, to have reacquired immediately after the particular time, at a cost equal to the amount deemed by paragraph 115(4)(b) to have been received by the non-resident person or the partnership as the proceeds of disposition therefor, each property deemed by that paragraph to have been disposed of.
+
+((4.1))
+  Where a taxpayer ceases at any time after February 27, 2000 to be resident in Canada, a particular taxation year of the taxpayer ends after that time and the taxpayer was non-resident throughout the period (in this subsection referred to as the “non-resident period”) that begins at that time and ends at the end of the particular year,
+
+((a))
+  in computing the taxpayer’s taxable income earned in Canada for the particular year, there may be deducted each amount that would be permitted to be deducted in computing the taxpayer’s income for the particular year under subsection 66(4) or 66.21(4) if
+((i))
+    subsection 66(4) were read without reference to the words “who is resident throughout a taxation year in Canada” and as if the amount determined under subparagraph 66(4)(b)(ii) were nil, and
+((ii))
+    subsection 66.21(4) were read without reference to the words “throughout which the taxpayer is resident in Canada” and as if the amounts determined under subparagraph 66.21(4)(a)(ii) and paragraph 66.21(4)(b) were nil; and
+
+((b))
+  an amount deducted under this subsection in computing the taxpayer’s taxable income earned in Canada for the particular year is deemed, for the purpose of applying subsection 66(4) or 66.21(4), as the case may be, to a subsequent taxation year, to have been deducted in computing the taxpayer’s income for the particular year.
+
+((5))
+  For the purposes of subsection 115(4), partnership does not include a prescribed partnership.
+
+((6))
+  The definitions in subsection 138(12) apply to this section.
+
+
+Section 115.1 — Competent authority agreements
+----------------------------------------------
+((1))
+  Notwithstanding any other provision of this Act, where the Minister and another person have, under a provision contained in a tax convention or agreement with another country that has the force of law in Canada, entered into an agreement with respect to the taxation of the other person, all determinations made in accordance with the terms and conditions of the agreement shall be deemed to be in accordance with this Act.
+
+((2))
+  Where rights and obligations under an agreement described in subsection 115.1(1) have been transferred to another person with the concurrence of the Minister, that other person shall be deemed, for the purpose of subsection 115.1(1), to have entered into the agreement with the Minister.
+
+
+    Non-Residents with Canadian Investment Service Providers
+
+Section 115.2 — Definitions
+---------------------------
+((1))
+  The definitions in this subsection apply in this section.
+
+((2))
+  For the purposes of subsections 115(1) and 150(1), Part XIV and section 805 of the Income Tax Regulations , a non-resident person is not considered to be carrying on business in Canada at any particular time solely because of the provision to the person, or to a partnership of which the person is a member, at the particular time of designated investment services by a Canadian service provider if
+
+((a))
+  in the case of services provided to a non-resident individual other than a trust, the individual is not affiliated at the particular time with the Canadian service provider;
+
+((b))
+  in the case of services provided to a non-resident person that is a corporation or trust,
+((i))
+    the person has not, before the particular time, directly or through its agents,
+((ii))
+    the person has not, before the particular time, directly or through its agents, filed any document with a public authority in Canada in accordance with the securities legislation of Canada or of any province in order to permit the distribution of interests in the person to persons resident in Canada, and
+((iii))
+    when the particular time is more than one year after the time at which the person was created, the total of the fair market value, at the particular time, of investments in the person that are beneficially owned by persons and partnerships (other than a designated entity in respect of the Canadian service provider) that are affiliated with the Canadian service provider does not exceed 25% of the fair market value, at the particular time, of all investments in the person; and
+
+((c))
+  in the case of services provided to a partnership of which the non-resident person is a member,
+((i))
+    the particular time is not more than one year after the partnership was formed,
+((ii))
+    where the non-resident person is, or is affiliated with, a person or partnership described in clause (A) or (B), the total of the fair market value of all investments in the partnership at the particular time is not less than four times the total of the fair market value of each investment in the partnership beneficially owned at the particular time by
+((iii))
+    at the particular time, the non-resident person is not affiliated with the Canadian service provider and is not affiliated with any person or partnership (other than the partnership to which the services are provided) described in clause (ii)(A) or (B).
+
+((3))
+  For the purposes of this subsection and subparagraphs (2)(b)(iii) and (c)(ii),
+
+((a))
+  the fair market value of an investment in a corporation, trust or partnership shall be determined without regard to any voting rights attaching to that investment; and
+
+((b))
+  a person or partnership is, at a particular time, a designated entity in respect of a Canadian service provider if the total of the fair market value at the particular time, of investments in the entity that are beneficially owned by persons and partnerships (other than another designated entity in respect of the Canadian service provider) that are affiliated with the Canadian service provider does not exceed 25% of the fair market value, at the particular time, of all investments in the entity.
+
+((4))
+  For the purpose of section 247, where subsection (2) applies in respect of services provided to a person that is a corporation or trust or to a partnership, if the Canadian service provider referred to in that subsection does not deal at arm’s length with the promoter of the person or of the partnership, the service provider is deemed not to deal at arm’s length with the person or partnership.
+
+((5))
+  [Repealed, 2013, c. 34, s. 244]
+
+
+Section 116 — Disposition by non-resident person of certain property
+--------------------------------------------------------------------
+((1))
+  If a non-resident person proposes to dispose of any taxable Canadian property (other than property described in subsection (5.2) and excluded property) the non-resident person may, at any time before the disposition, send to the Minister a notice setting out
+
+((a))
+  the name and address of the person to whom he proposes to dispose of the property (in this section referred to as the “proposed purchaser”);
+
+((b))
+  a description of the property sufficient to identify it;
+
+((c))
+  the estimated amount of the proceeds of disposition to be received by the non-resident person for the property; and
+
+((d))
+  the amount of the adjusted cost base to the non-resident person of the property at the time of the sending of the notice.
+
+((2))
+  Where a non-resident person who has sent to the Minister a notice under subsection 116(1) in respect of a proposed disposition of any property has
+
+((a))
+  paid to the Receiver General, as or on account of tax under this Part payable by the non-resident person for the year, 25% of the amount, if any, by which the estimated amount set out in the notice in accordance with paragraph 116(1)(c) exceeds the amount set out in the notice in accordance with paragraph 116(1)(d), or
+
+((b))
+  furnished the Minister with security acceptable to the Minister in respect of the proposed disposition of the property,
+
+((3))
+  Every non-resident person who in a taxation year disposes of any taxable Canadian property of that person (other than property described in subsection 116(5.2) and excluded property) shall, not later than 10 days after the disposition, send to the Minister, by registered mail, a notice setting out
+
+((a))
+  the name and address of the person to whom the non-resident person disposed of the property (in this section referred to as the “purchaser”),
+
+((b))
+  a description of the property sufficient to identify it, and
+
+((c))
+  a statement of the proceeds of disposition of the property and the amount of its adjusted cost base to the non-resident person immediately before the disposition,
+
+((d))
+  the purchaser was the proposed purchaser referred to in that notice,
+
+((e))
+  the estimated amount set out in that notice in accordance with paragraph 116(1)(c) is equal to or greater than the proceeds of disposition of the property, and
+
+((f))
+  the amount set out in that notice in accordance with paragraph 116(1)(d) does not exceed the adjusted cost base to the non-resident person of the property immediately before the disposition.
+
+((4))
+  Where a non-resident person who has sent to the Minister a notice under subsection 116(3) in respect of a disposition of any property has
+
+((a))
+  paid to the Receiver General, as or on account of tax under this Part payable by the non-resident person for the year, 25% of the amount, if any, by which the proceeds of disposition of the property exceed the adjusted cost base to the non-resident person of the property immediately before the disposition, or
+
+((b))
+  furnished the Minister with security acceptable to the Minister in respect of the disposition of the property,
+
+((5))
+  Where in a taxation year a purchaser has acquired from a non-resident person any taxable Canadian property (other than depreciable property or excluded property) of the non-resident person, the purchaser, unless
+
+((a))
+  after reasonable inquiry the purchaser had no reason to believe that the non-resident person was not resident in Canada,
+
+((a.1))
+  subsection (5.01) applies to the acquisition, or
+
+((b))
+  a certificate under subsection 116(4) has been issued to the purchaser by the Minister in respect of the property,
+
+((c))
+  the cost to the purchaser of the property so acquired
+
+((d))
+  the certificate limit fixed by the certificate, if any, issued under subsection 116(2) in respect of the disposition of the property by the non-resident person to the purchaser,
+
+((5.01))
+  This subsection applies to the acquisition of a property by a person (referred to in this subsection as the “purchaser”) from a non-resident person if
+
+((a))
+  the purchaser concludes after reasonable inquiry that the non-resident person is, under a tax treaty that Canada has with a particular country, resident in the particular country;
+
+((b))
+  the property would be treaty-protected property of the non-resident person if the non-resident person were, under the tax treaty referred to in paragraph (a), resident in the particular country; and
+
+((c))
+  the purchaser provides notice under subsection (5.02) in respect of the acquisition.
+
+((5.02))
+  A person (referred to in this subsection as the “purchaser”) who acquires property from a non-resident person provides notice under this subsection in respect of the acquisition if the purchaser sends to the Minister, on or before the day that is 30 days after the date of the acquisition, a notice setting out
+
+((a))
+  the date of the acquisition;
+
+((b))
+  the name and address of the non-resident person;
+
+((c))
+  a description of the property sufficient to identify it;
+
+((d))
+  the amount paid or payable, as the case may be, by the purchaser for the property; and
+
+((e))
+  the name of the country with which Canada has concluded a tax treaty under which the property is a treaty-protected property for the purposes of subsection (5.01) or (6.1), as the case may be.
+
+((5.1))
+  If a non-resident person has disposed of or proposes to dispose of a life insurance policy in Canada, a Canadian resource property or a taxable Canadian property other than
+
+((a))
+  excluded property, or
+
+((b))
+  property that has been transferred or distributed on or after the non-resident person’s death and as a consequence thereof
+
+((c))
+  the reference in paragraph 116(1)(c) to “the proceeds of disposition to be received by the non-resident person for the property” shall be read as a reference to “the fair market value of the property at the time the non-resident person proposes to dispose of it”,
+
+((d))
+  the references in subsections 116(3) and (4) to “the proceeds of disposition of the property” shall be read as references to “the fair market value of the property immediately before the disposition”,
+
+((e))
+  the references in subsection 116(5) to “the cost to the purchaser of the property so acquired” shall be read as references to “the fair market value of the property at the time it was so acquired”, and
+
+((f))
+  the reference in subsection 116(5.3) to “the amount payable by the taxpayer for the property so acquired” shall be read as a reference to “the fair market value of the property at the time it was so acquired”.
+
+((5.2))
+  If a non-resident person has, in respect of a disposition, or a proposed disposition, in a taxation year to a taxpayer of property (other than excluded property) that is a life insurance policy in Canada, a Canadian resource property, a property (other than capital property) that is real property, or an immovable, situated in Canada, a timber resource property, depreciable property that is a taxable Canadian property or any interest in, or for civil law any right in, or any option in respect of, a property to which this subsection applies (whether or not that property exists),
+
+((a))
+  paid to the Receiver General, as or on account of tax under this Part payable by the non-resident person for the year, such amount as is acceptable to the Minister in respect of the disposition or proposed disposition of the property, or
+
+((b))
+  furnished the Minister with security acceptable to the Minister in respect of the disposition or proposed disposition of the property,
+
+((5.3))
+  Where in a taxation year a taxpayer has acquired from a non-resident person property referred to in subsection 116(5.2),
+
+((a))
+  the taxpayer, unless subsection (5.01) applies to the acquisition or unless after reasonable inquiry the taxpayer had no reason to believe that the non-resident person was not resident in Canada, is liable to pay, as tax under this Part for the year on behalf of the non-resident person, 50% of the amount, if any, by which
+((i))
+    the amount payable by the taxpayer for the property so acquired
+((ii))
+    the amount fixed in the certificate, if any, issued under subsection 116(5.2) in respect of the disposition of the property by the non-resident person to the taxpayer
+
+((b))
+  the taxpayer shall, within 30 days after the end of the month in which the taxpayer acquired the property, remit to the Receiver General the tax for which the taxpayer is liable under paragraph 116(5.3)(a).
+
+((5.4))
+  Where there has been a disposition by a non-resident of a life insurance policy in Canada by virtue of subsection 148(2) or any of paragraphs (a) to (c) and (e) of the definition disposition in subsection 148(9), the insurer under the policy shall, for the purposes of subsections 116(5.2) and (5.3) be deemed to be the taxpayer who acquired the property for an amount equal to the proceeds of disposition as determined under section 148.
+
+((6))
+  For the purposes of this section, excluded property of a non-resident person means
+
+((a))
+  a property that is a taxable Canadian property solely because a provision of this Act deems it to be a taxable Canadian property;
+
+((a.1))
+  a property (other than real or immovable property situated in Canada, a Canadian resource property or a timber resource property) that is described in an inventory of a business carried on in Canada by the person;
+
+((b))
+  a security that is
+((i))
+    listed on a recognized stock exchange, and
+((ii))
+    either
+
+((c))
+  a unit of a mutual fund trust;
+
+((d))
+  a bond, debenture, bill, note, mortgage, hypothecary claim or similar obligation;
+
+((e))
+  property of a non-resident insurer that
+((i))
+    is licensed or otherwise authorized under the laws of Canada or a province to carry on an insurance business in Canada, and
+((ii))
+    carries on an insurance business, within the meaning of subsection 138(1) of the Act, in Canada;
+
+((f))
+  property of an authorized foreign bank that carries on a Canadian banking business;
+
+((g))
+  an option in respect of property referred to in any of paragraphs (a) to (f) whether or not such property is in existence;
+
+((h))
+  an interest, or for civil law a right, in property referred to in any of paragraphs (a) to (g); and
+
+((i))
+  a property that is, at the time of its disposition, a treaty-exempt property of the person.
+
+((6.1))
+  For the purpose of subsection (6), a property is a treaty-exempt property of a non-resident person, at the time of the non-resident person’s disposition of the property to another person (referred to in this subsection as the “purchaser”), if
+
+((a))
+  it is, at that time, a treaty-protected property of the non-resident person; and
+
+((b))
+  where the purchaser and the non-resident person are related at that time, the purchaser provides notice under subsection (5.02) in respect of the disposition.
+
+((7))
+  The definitions in subsection 138(12) apply to this section.
+
+((8))
+  If, in the absence of this subsection, the Minister would be required to issue a certificate under subsection (2), (4) or (5.2) in respect of a disposition, or a proposed disposition, of property that is residential property , as defined in section 2 of the Underused Housing Tax Act , the Minister may decline to issue the certificate if
+
+((a))
+  the Minister is not satisfied that all returns that the non-resident person is required to file under section 7 of that Act in respect of the property have been filed;
+
+((b))
+  the Minister is not satisfied that all taxes and other amounts payable under that Act by the non-resident person have been paid; or
+
+((c))
+  the following conditions are met:
+((i))
+    the Minister has reasonable grounds to believe that, for the calendar year immediately preceding the calendar year in which the property is or is expected to be disposed of, the non-resident person will be required to file a return under section 7 of that Act in respect of the property or will become liable to pay an amount of tax under subsection 6(3) of that Act in respect of the property, and
+((ii))
+    the return has not been filed or the amount of tax has not been paid.
+

@@ -1,0 +1,845 @@
+Canadian Income Tax Act
+DIVISION H: Exemptions
+=======================
+
+    Miscellaneous Exemptions
+
+Section 149 — Miscellaneous exemptions
+--------------------------------------
+((1))
+  No tax is payable under this Part on the taxable income of a person for a period when that person was
+
+((a))
+  an officer or servant of the government of a country other than Canada whose duties require that person to reside in Canada
+((i))
+    if, immediately before assuming those duties, the person resided outside Canada,
+((ii))
+    if that country grants a similar privilege to an officer or servant of Canada of the same class,
+((iii))
+    if the person was not, at any time in the period, engaged in a business or performing the duties of an office or employment in Canada other than the person’s position with that government, and
+((iv))
+    if the person was not during the period a Canadian citizen;
+
+((b))
+  a member of the family of a person described in paragraph 149(1)(a) who resides with that person, or a servant employed by a person described in that paragraph,
+((i))
+    if the country of which the person described in paragraph 149(1)(a) is an officer or servant grants a similar privilege to members of the family residing with and servants employed by an officer or servant of Canada of the same class,
+((ii))
+    in the case of a member of the family, if that member was not at any time lawfully admitted to Canada for permanent residence, or at any time in the period engaged in a business or performing the duties of an office or employment in Canada,
+((iii))
+    in the case of a servant, if, immediately before assuming his or her duties as a servant of a person described in paragraph 149(1)(a), the servant resided outside Canada and, since first assuming those duties in Canada, has not at any time engaged in a business in Canada or been employed in Canada other than by a person described in that paragraph, and
+((iv))
+    if the member of the family or servant was not during the period a Canadian citizen;
+
+((c))
+  a municipality in Canada, or a municipal or public body performing a function of government in Canada;
+
+((d))
+  a corporation, commission or association all of the shares (except directors’ qualifying shares) or of the capital of which was owned by one or more persons each of which is Her Majesty in right of Canada or Her Majesty in right of a province;
+
+((d.1))
+  a corporation, commission or association not less than 90% of the shares (except directors’ qualifying shares) or of the capital of which was owned by one or more persons each of which is Her Majesty in right of Canada or Her Majesty in right of a province;
+
+((d.2))
+  a corporation all of the shares (except directors’ qualifying shares) or of the capital of which was owned by one or more persons each of which is a corporation, commission or association to which this paragraph or paragraph (d) applies for the period;
+
+((d.3))
+  a corporation, commission or association not less than 90% of the shares (except directors’ qualifying shares) or of the capital of which was owned by
+((i))
+    one or more persons each of which is Her Majesty in right of Canada or a province or a person to which paragraph (d) or (d.2) applies for the period, or
+((ii))
+    one or more municipalities in Canada in combination with one or more persons each of which is Her Majesty in right of Canada or a province or a person to which paragraph 149(1)(d) or 149(1)(d.2) applies for the period;
+
+((d.4))
+  a corporation all of the shares (except directors’ qualifying shares) or of the capital of which was owned by one or more persons each of which is a corporation, commission or association to which this paragraph or any of paragraphs (d) to (d.3) applies for the period;
+
+((d.5))
+  subject to subsections (1.2) and (1.3), a corporation, commission or association not less than 90% of the capital of which was owned by one or more entities each of which is a municipality in Canada, or a municipal or public body performing a function of government in Canada, if the income for the period of the corporation, commission or association from activities carried on outside the geographical boundaries of the entities does not exceed 10% of its income for the period;
+
+((d.6))
+  subject to subsections (1.2) and (1.3), a particular corporation all of the shares (except directors’ qualifying shares) or of the capital of which was owned by one or more entities (referred to in this paragraph as “qualifying owners”) each of which is, for the period, a corporation, commission or association to which paragraph (d.5) applies, a corporation to which this paragraph applies, a municipality in Canada, or a municipal or public body performing a function of government in Canada, if no more than 10% of the particular corporation’s income for the period is from activities carried on outside
+((i))
+    if a qualifying owner is a municipality in Canada, or a municipal or public body performing a function of government in Canada, the geographical boundaries of each such qualifying owner,
+((ii))
+    if paragraph (d.5) applies to a qualifying owner, the geographical boundaries of the municipality, or municipal or public body, referred to in that paragraph in its application to each such qualifying owner, and
+((iii))
+    if this paragraph applies to a qualifying owner, the geographical boundaries of the municipality, or municipal or public body, referred to in subparagraph (i) or paragraph (d.5), as the case may be, in their respective applications to each such qualifying owner;
+
+((e))
+  an agricultural organization, a board of trade or a chamber of commerce, no part of the income of which was payable to, or was otherwise available for the personal benefit of, any proprietor, member or shareholder thereof;
+
+((f))
+  a registered charity;
+
+((g))
+  a registered Canadian amateur athletic association;
+
+((h))
+  a registered journalism organization;
+
+((h.1))
+  the Association of Universities and Colleges of Canada, incorporated by the Act to incorporate Association of Universities and Colleges of Canada, chapter 75 of the Statutes of Canada, 1964-65;
+
+((i))
+  a corporation that was constituted exclusively for the purpose of providing low-cost housing accommodation for the aged, no part of the income of which was payable to, or was otherwise available for the personal benefit of, any proprietor, member or shareholder thereof;
+
+((j))
+  a corporation that was constituted exclusively for the purpose of carrying on or promoting scientific research and experimental development, no part of whose income was payable to, or was otherwise available for the personal benefit of, any proprietor, member or shareholder thereof, that has not acquired control of any other corporation and that, during the period,
+((i))
+    did not carry on any business, and
+((ii))
+    expended amounts in Canada each of which is
+
+((k))
+  a labour organization or society or a benevolent or fraternal benefit society or order;
+
+((l))
+  a club, society or association that, in the opinion of the Minister, was not a charity within the meaning assigned by subsection 149.1(1) and that was organized and operated exclusively for social welfare, civic improvement, pleasure or recreation or for any other purpose except profit, no part of the income of which was payable to, or was otherwise available for the personal benefit of, any proprietor, member or shareholder thereof unless the proprietor, member or shareholder was a club, society or association the primary purpose and function of which was the promotion of amateur athletics in Canada;
+
+((m))
+  a mutual insurance corporation that received its premiums wholly from the insurance of churches, schools or other charitable organizations;
+
+((n))
+  a limited-dividend housing company (within the meaning of that expression as defined in section 2 of the National Housing Act ), all or substantially all of the business of which is the construction, holding or management of low-rental housing projects;
+
+((o))
+  a trust governed by a registered pension plan;
+
+((o.1))
+  a corporation
+((i))
+    incorporated and operated throughout the period either
+((ii))
+    accepted by the Minister as a funding medium for the purpose of the registration of the pension plan;
+
+((o.2))
+  a corporation
+((i))
+    incorporated before November 17, 1978 solely in connection with, or for the administration of, a registered pension plan,
+((ii))
+    that has at all times since the later of November 16, 1978 and the date on which it was incorporated
+((ii.1))
+    that throughout the period
+((iii))
+    that made no investments other than investments that a pension fund or plan was permitted to make under the Pension Benefits Standards Act, 1985 or a similar law of a province, and
+((iv))
+    all of the shares, and rights to acquire shares, of the capital stock of the corporation are owned by
+((v))
+    in the case of a corporation without share capital, all the property of the corporation has been held exclusively for the benefit of one or more registered pension plans,
+
+((o.3))
+  a corporation that is prescribed to be a small business investment corporation;
+
+((o.4))
+  a trust that is prescribed to be a master trust and that elects to be such a trust under this paragraph in its return of income for its first taxation year ending in the period;
+
+((o.5))
+  the Pension Benefits Guarantee Fund under the Pension Benefits Act , R.S.O. 1990, c. P.8, and any corporation established solely for investing the assets of the Pension Benefits Guarantee Fund;
+
+((p))
+  a trust under an employees profit sharing plan to the extent provided by section 144;
+
+((q))
+  a trust under a registered supplementary unemployment benefit plan to the extent provided by section 145;
+
+((q.1))
+  an RCA trust (within the meaning assigned by subsection 207.5(1));
+
+((r))
+  a trust under a registered retirement savings plan to the extent provided by section 146;
+
+((s))
+  a trust under a deferred profit sharing plan to the extent provided by section 147;
+
+((s.1))
+  a trust governed by an eligible funeral arrangement;
+
+((s.2))
+  a cemetery care trust;
+
+((t))
+  [Repealed, 2017, c. 20, s. 24]
+
+((u))
+  a trust governed by a registered education savings plan to the extent provided by section 146.1;
+
+((u.1))
+  a trust governed by a registered disability savings plan to the extent provided by section 146.4;
+
+((u.2))
+  a trust governed by a TFSA to the extent provided by section 146.2;
+
+((u.3))
+  a trust governed by a pooled registered pension plan to the extent provided under section 147.5;
+
+((u.4))
+  a trust governed by a FHSA to the extent provided by section 146.6;
+
+((v))
+  an amateur athlete trust;
+
+((w))
+  a trust established as required under a law of Canada or of a province in order to provide funds out of which to compensate persons for claims against an owner of a business identified in the relevant law where that owner is unwilling or unable to compensate a customer or client, if no part of the property of the trust, after payment of its proper trust expenses, is available to any person other than as a consequence of that person being a customer or client of a business so identified;
+
+((x))
+  a trust governed by a registered retirement income fund to the extent provided by section 146.3;
+
+((y))
+  a trust established pursuant to the terms of a collective agreement between an employer or an association of employers and employees or their labour organization for the sole purpose of providing for the payment of vacation or holiday pay, if no part of the property of the trust, after payment of its reasonable expenses, is
+((i))
+    available at any time after 1980, or
+((ii))
+    paid after December 11, 1979
+
+((z))
+  a qualifying environmental trust;
+
+((z.1))
+  a trust
+((i))
+    that was created because of a requirement imposed by section 56 of the Environment Quality Act , R.S.Q., c. Q-2,
+((ii))
+    that is resident in Canada, and
+((iii))
+    in which the only persons that are beneficially interested are
+
+((z.2))
+  a trust
+((i))
+    that was created because of a requirement imposed by subsection 9(1) of the Nuclear Fuel Waste Act , S.C. 2002, c. 23,
+((ii))
+    that is resident in Canada, and
+((iii))
+    in which the only persons that are beneficially interested are
+
+((1.1))
+  Where at a particular time
+
+((a))
+  a corporation, commission or association (in this subsection referred to as “the entity”) would, but for this subsection, be described in any of paragraphs (1)(d) to (d.6),
+
+((b))
+  one or more other persons (other than Her Majesty in right of Canada or a province, a municipality in Canada or a person which, at the particular time, is a person described in any of subparagraphs (1)(d) to (d.6)) have at the particular time one or more rights in equity or otherwise, either immediately or in the future and either absolutely or contingently to, or to acquire, shares or capital of the entity, and
+
+((c))
+  the exercise of the rights referred to in paragraph (b) would result in the entity not being a person described in any of paragraphs (1)(d.1) to (d.6) at the particular time,
+
+((1.11))
+  Subsection (1) does not apply in respect of a person’s taxable income for a particular taxation year that begins after 1998 where
+
+((a))
+  paragraph (1)(d) did not apply in respect of the person’s taxable income for the person’s last taxation year that began before 1999;
+
+((b))
+  paragraph (1)(d.2), (d.3) or (d.4) would, but for this subsection, have applied in respect of the person’s taxable income for the person’s first taxation year that began after 1998;
+
+((c))
+  there has been no change in the direct or indirect control of the person during the period that
+((i))
+    began at the beginning of the person’s first taxation year that began after 1998, and
+((ii))
+    ends at the end of the particular year;
+
+((d))
+  the person elects in writing before 2002 that this subsection apply; and
+
+((e))
+  the person has not notified the Minister in writing before the particular year that the election has been revoked.
+
+((1.12))
+  If at any time there is an amalgamation (within the meaning assigned by subsection 87(1)) of a corporation (in this subsection referred to as the “parent”) and one or more other corporations (each of which in this subsection is referred to as the “subsidiary”) each of which is a subsidiary wholly-owned corporation of the parent, and immediately before that time the parent is a person to which subsection (1) does not apply by reason of the application of subsection (1.11), the new corporation is deemed, for the purposes of subsection (1.11), to be the same corporation as, and a continuation of, the parent.
+
+((1.2))
+  For the purposes of paragraphs (1)(d.5) and (d.6), income of a corporation, a commission or an association from activities carried on outside the geographical boundaries of a municipality or of a municipal or public body does not include income from activities carried on
+
+((a))
+  under an agreement that meets the following conditions:
+((i))
+    the agreement is in writing between
+((ii))
+    the agreement is applicable within the geographical boundaries of
+((iii))
+    the income earned from the activities carried on under the agreement is paid from the party described in clause (i)(B) to the party described in clause (i)(A), and
+((iv))
+    the activities under the agreement are activities normally carried out by a local government; or
+
+((b))
+  in a province as
+((i))
+    a producer of electrical energy or natural gas, or
+((ii))
+    a distributor of electrical energy, heat, natural gas or water,
+
+((1.3))
+  Paragraphs (1)(d) to (d.6) do not apply in respect of a person’s taxable income for a period in a taxation year if at any time during the period
+
+((a))
+  the person is a corporation shares of the capital stock of which are owned by one or more other persons that, in total, give them more than 10% of the votes that could be cast at a meeting of shareholders of the corporation, other than shares that are owned by one or more persons each of which is
+((i))
+    Her Majesty in right of Canada or of a province,
+((ii))
+    a municipality in Canada,
+((iii))
+    a municipal or public body performing a function of government in Canada, or
+((iv))
+    a corporation, a commission or an association, to which any of paragraphs (1)(d) to (d.6) apply; or
+
+((b))
+  the person is, or would be if the person were a corporation, controlled, directly or indirectly in any manner whatever, by a person, or by a group of persons that includes a person, who is not
+((i))
+    Her Majesty in right of Canada or of a province,
+((ii))
+    a municipality in Canada,
+((iii))
+    a municipal or public body performing a function of government in Canada, or
+((iv))
+    a corporation, a commission or an association, to which any of paragraphs (1)(d) to (d.6) apply.
+
+((2))
+  For the purposes of paragraphs 149(1)(e), 149(1)(i), 149(1)(j) and 149(1)(l), in computing the part, if any, of any income that was payable to or otherwise available for the personal benefit of any person or the total of any amounts that is not less than a percentage specified in any of those paragraphs of any income for a period, the amount of such income shall be deemed to be the amount thereof determined on the assumption that the amount of any taxable capital gain or allowable capital loss is nil.
+
+((3))
+  Subsection 149(1) does not apply in respect of the taxable income of a benevolent or fraternal society or order from carrying on a life insurance business or, for greater certainty, from the sale of property used by it in the year in, or held by it in the year in the course of, carrying on a life insurance business.
+
+((4))
+  For the purposes of subsection 149(3), the taxable income of a benevolent or fraternal benefit society or order from carrying on a life insurance business shall be computed on the assumption that it had no income or loss from any other sources.
+
+((4.1) to (4.3))
+  [Repealed, 2017, c. 20, s. 24]
+
+((5))
+  Notwithstanding subsections (1) and (2), where a club, society or association was for any period, a club, society or association described in paragraph (1)(l) the main purpose of which was to provide dining, recreational or sporting facilities for its members (in this subsection referred to as the “club”), a trust is deemed to have been created on the later of the commencement of the period and the end of 1971 and to have continued in existence throughout the period, and, throughout that period, the following rules apply:
+
+((a))
+  the property of the club shall be deemed to be the property of the trust;
+
+((b))
+  where the club is a corporation, the corporation shall be deemed to be the trustee having control of the trust property;
+
+((c))
+  where the club is not a corporation, the officers of the club shall be deemed to be the trustees having control of the trust property;
+
+((d))
+  tax under this Part is payable by the trust on its taxable income for each taxation year;
+
+((e))
+  the income and taxable income of the trust for each taxation year shall be computed on the assumption that it had no incomes or losses other than
+((i))
+    incomes and losses from property, and
+((ii))
+    taxable capital gains and allowable capital losses from dispositions of property, other than property used exclusively for and directly in the course of providing the dining, recreational or sporting facilities provided by it for its members;
+
+((f))
+  in computing the taxable income of the trust for each taxation year
+((i))
+    there may be deducted, in addition to any other deductions permitted by this Part, $2,000, and
+((ii))
+    no deduction shall be made under section 112 or 113; and
+
+((g))
+  the provisions of Subdivision K of Division B (except subsections 104(1) and 104(2)) do not apply in respect of the trust.
+
+((6))
+  Where it is necessary for the purpose of this section to ascertain the taxable income of a taxpayer for a period that is a part of a taxation year, the taxable income for the period shall be deemed to be the proportion of the taxable income for the taxation year that the number of days in the period is of the number of days in the taxation year.
+
+((7))
+  A corporation the taxable income of which for a taxation year is exempt from tax under this Part because of paragraph 149(1)(j) shall file with the Minister a prescribed form containing prescribed information on or before its filing-due date for the year.
+
+((7.1))
+  Where a corporation fails to file the prescribed form as required by subsection 149(7) for a taxation year, it is liable to a penalty equal to the amount determined by the formula
+
+((8))
+  For the purpose of paragraph 149(1)(j),
+
+((a))
+  a corporation is controlled by another corporation if more than 50% of its issued share capital (having full voting rights under all circumstances) belongs to
+((i))
+    the other corporation, or
+((ii))
+    the other corporation and persons with whom the other corporation does not deal at arm’s length,
+
+((b))
+  there shall be included in computing a corporation’s income and in determining its gross revenue the amount of all gifts received by the corporation and all amounts contributed to the corporation to be used for scientific research and experimental development.
+
+((9))
+  In determining the gross revenue of a corporation for the purpose of determining whether it is described by paragraph 149(1)(j) for a taxation year,
+
+((a))
+  there may be deducted an amount not exceeding its gross revenue for the year computed without including or deducting any amount under this subsection; and
+
+((b))
+  there shall be included any amount that has been deducted under this subsection for the preceding taxation year.
+
+((10))
+  If at any time (in this subsection referred to as that time ), a person — that is a corporation or, if that time is after September 12, 2013, a trust — becomes or ceases to be exempt from tax under this Part on its taxable income, the following rules apply:
+
+((a))
+  the taxation year of the person that would, but for this paragraph, have included that time is deemed to end immediately before that time, a new taxation year of the person is deemed to begin at that time and, for the purpose of determining the person’s fiscal period after that time, the person is deemed not to have established a fiscal period before that time;
+
+((a.1))
+  for the purpose of computing the person’s income for its first taxation year that ends after that time, the person is deemed to have deducted under sections 20, 138 and 140 in computing the person’s income for its taxation year that ended immediately before that time, the greatest amount that could have been claimed or deducted by the person for that year as a reserve under those sections;
+
+((b))
+  the person is deemed to have disposed, at the time (in this subsection referred to as the “disposition time”) that is immediately before the time that is immediately before that time, of each property held by the person immediately before that time for an amount equal to its fair market value at that time and to have reacquired the property at that time at a cost equal to that fair market value; and
+
+((c))
+  for the purposes of applying sections 37, 65 to 66.4, 66.7, 111 and 126, subsections 127(5) to (36) and section 127.3 to the person, the person is deemed to be a new corporation or trust, as the case may be, the first taxation year of which began at that time.
+
+((d))
+  [Repealed, 2016, c. 12, s. 54]
+
+((11))
+  For the purpose of this section, the geographical boundaries of a municipal or public body performing a function of government are
+
+((a))
+  the geographical boundaries that encompass the area in respect of which an Act of Parliament or an agreement given effect by an Act of Parliament recognizes or grants to the body a power to impose taxes; or
+
+((b))
+  if paragraph (a) does not apply, the geographical boundaries within which that body has been authorized by the laws of Canada or of a province to exercise that function.
+
+((12))
+  Every person who, because of paragraph 149(1)(e) or 149(1)(l), is exempt from tax under this Part on all or part of the person’s taxable income shall, within 6 months after the end of each fiscal period of the person and without notice or demand therefor, file with the Minister an information return for the period in prescribed form and containing prescribed information, if
+
+((a))
+  the total of all amounts each of which is a taxable dividend or an amount received or receivable by the person as, on account of, in lieu of or in satisfaction of, interest, rentals or royalties in the period exceeds $10,000;
+
+((b))
+  at the end of the person’s preceding fiscal period the total assets of the person (determined in accordance with generally accepted accounting principles) exceeded $200,000; or
+
+((c))
+  an information return was required to be filed under this subsection by the person for a preceding fiscal period.
+
+
+Section 149.01
+--------------
+[Repealed, 2017, c. 12, s. 12]
+
+
+    Qualified Donees
+
+Section 149.1 — Definitions
+---------------------------
+((1))
+  In this section and section 149.2,
+
+((1.01))
+  In this section, a reference to a record suspension is deemed also to be a reference to a pardon that is granted or issued under the Criminal Records Act .
+
+((1.02))
+  If, but for this subsection, a person, partnership, group, fund, unincorporated association or organization becomes a listed terrorist entity at a particular time and ceases to be a listed terrorist entity at a later time further to an application made under subsection 83.05(2) of the Criminal Code or as a result of paragraph 83.05(6)(d) of that Act, then the entity is deemed not to have become a listed terrorist entity and to not have been a listed terrorist entity throughout that period.
+
+((1.1))
+  For the purposes of paragraphs (2)(b), (3)(b) and (4)(b) and subsection (21), the following shall be deemed to be neither an amount expended in a taxation year on charitable activities nor a gift made to a qualified donee:
+
+((a))
+  a designated gift;
+
+((b))
+  [Repealed, 2018, c. 27, s. 17]
+
+((c))
+  a transfer that has, because of paragraph (c) of the description of B in subsection 188(1.1), paragraph 189(6.2)(b) or subsection 189(6.3), reduced the amount of a liability under Part V; and
+
+((d))
+  expenditures on administration and management of the charity.
+
+((1.2))
+  For the purposes of the determination of B in the definition disbursement quota in subsection 149.1(1), the Minister may
+
+((a))
+  authorize a change in the number of periods chosen by a registered charity in determining the prescribed amount; and
+
+((b))
+  accept any method for the determination of the fair market value of property or a portion thereof that may be required in determining the prescribed amount.
+
+((2))
+  The Minister may, in the manner described in section 168, revoke the registration of a charitable organization for any reason described in subsection 168(1) or where the organization
+
+((a))
+  carries on a business that is not a related business of that charity;
+
+((b))
+  fails to expend in any taxation year, on charitable activities carried on by it and by way of gifts made by it that are qualifying disbursements, amounts the total of which is at least equal to the organization’s disbursement quota for that year; or
+
+((c))
+  makes a disbursement, other than
+((i))
+    a disbursement made in the course of charitable activities carried on by it, or
+((ii))
+    a qualifying disbursement.
+
+((3))
+  The Minister may, in the manner described in section 168, revoke the registration of a public foundation for any reason described in subsection 168(1) or where the foundation
+
+((a))
+  carries on a business that is not a related business of that charity;
+
+((b))
+  fails to expend in any taxation year, on charitable activities carried on by it and by way of gifts made by it that are qualifying disbursements, amounts the total of which is at least equal to the foundation’s disbursement quota for that year;
+
+((b.1))
+  makes a disbursement, other than
+((i))
+    a disbursement made in the course of charitable activities carried on by it, or
+((ii))
+    a qualifying disbursement;
+
+((c))
+  since June 1, 1950, acquired control of any corporation;
+
+((d))
+  since June 1, 1950, incurred debts, other than debts for current operating expenses, debts incurred in connection with the purchase and sale of investments and debts incurred in the course of administering charitable activities; or
+
+((e))
+  at any time within the 24 month period preceding the day on which notice is given to the foundation by the Minister pursuant to subsection 168(1) and at a time when the foundation was a private foundation, took any action or failed to expend amounts such that the Minister was entitled, pursuant to subsection 149.1(4), to revoke its registration as a private foundation.
+
+((4))
+  The Minister may, in the manner described in section 168, revoke the registration of a private foundation for any reason described in subsection 168(1) or where the foundation
+
+((a))
+  carries on any business;
+
+((b))
+  fails to expend in any taxation year, on charitable activities carried on by it and by way of gifts made by it that are qualifying disbursements, amounts the total of which is at least equal to the foundation’s disbursement quota for that year;
+
+((b.1))
+  makes a disbursement, other than
+((i))
+    a disbursement made in the course of charitable activities carried on by it, or
+((ii))
+    a qualifying disbursement;
+
+((c))
+  has, in respect of a class of shares of the capital stock of a corporation, a divestment obligation percentage at the end of any taxation year;
+
+((d))
+  since June 1, 1950, incurred debts, other than debts for current operating expenses, debts incurred in connection with the purchase and sale of investments and debts incurred in the course of administering charitable activities.
+
+((4.1))
+  The Minister may, in the manner described in section 168, revoke the registration
+
+((a))
+  of a registered charity, if it has entered into a transaction (including a gift to another registered charity) and it may reasonably be considered that a purpose of the transaction was to avoid or unduly delay the expenditure of amounts on charitable activities;
+
+((b))
+  of a registered charity, if it may reasonably be considered that a purpose of entering into a transaction (including the acceptance of a gift) with another registered charity to which paragraph (a) applies was to assist the other registered charity in avoiding or unduly delaying the expenditure of amounts on charitable activities;
+
+((c))
+  of a registered charity, if a false statement (as defined in subsection 163.2(1)) was made in circumstances amounting to culpable conduct (as defined in subsection 163.2(1)) in the furnishing of information for the purpose of obtaining or maintaining its registration;
+
+((d))
+  of a registered charity, if it has in a taxation year received a gift of property (other than a designated gift) from another registered charity with which it does not deal at arm’s length and it has expended, before the end of the next taxation year, in addition to its disbursement quota for each of those taxation years, an amount that is less than the fair market value of the property, on charitable activities carried on by it or by way of gifts that are qualifying disbursements to qualified donees or grantee organizations, with which it deals at arm’s length;
+
+((e))
+  of a registered charity, if an ineligible individual is a director, trustee, officer or like official of the charity, or controls or manages the charity, directly or indirectly, in any manner whatever; and
+
+((f))
+  of a registered charity, if it accepts a gift from a foreign state, as defined in section 2 of the State Immunity Act , that is set out on the list referred to in subsection 6.1(2) of that Act.
+
+((4.2))
+  The Minister may, in the manner described in section 168, revoke the registration of a registered Canadian amateur athletic association
+
+((a))
+  for any reason described in subsection 168(1);
+
+((b))
+  if the association carries on a business that is not a related business of that association;
+
+((c))
+  if an ineligible individual is a director, trustee, officer or like official of the association, or controls or manages the association, directly or indirectly, in any manner whatever; or
+
+((d))
+  if the association accepts a gift from a foreign state, as defined in section 2 of the State Immunity Act , that is set out on the list referred to in subsection 6.1(2) of that Act.
+
+((4.3))
+  The Minister may, in the manner described in section 168, revoke the registration of a qualified donee referred to in paragraph (a) or (b.1) of the definition qualified donee in subsection (1) for any reason described in subsection 168(1).
+
+((5))
+  The Minister may, on application made to the Minister in prescribed form by a registered charity, specify an amount in respect of the charity for a taxation year and the registered charity’s disbursement quota shall be deemed to be reduced by that amount.
+
+((6))
+  A charitable organization shall be considered to be devoting its resources to charitable activities carried on by it to the extent that it uses those resources in carrying on a related business.
+
+((6.001))
+  In any taxation year, disbursements of income of a charitable organization by way of gifts to a qualified donee (other than disbursements of income to a registered charity that the Minister has designated in writing as a charity associated with the charitable organization) in excess of 50% of the charitable organization’s income for that year are not qualifying disbursements.
+
+((6.01))
+  A Canadian amateur athletic association is considered to devote its resources to its exclusive purpose and exclusive function to the extent that it carries on
+
+((a))
+  a related business; or
+
+((b))
+  activities involving the participation of professional athletes, if those activities are ancillary and incidental to its exclusive purpose and exclusive function.
+
+((6.1))
+  For the purposes of the definition charitable foundation in subsection (1), a corporation or trust that devotes any part of its resources to the direct or indirect support of, or opposition to, any political party or candidate for public office shall not be considered to be constituted and operated exclusively for charitable purposes.
+
+((6.2))
+  For the purposes of the definition charitable organization in subsection (1), an organization that devotes any part of its resources to the direct or indirect support of, or opposition to, any political party or candidate for public office shall not be considered to be constituted and operated exclusively for charitable purposes.
+
+((6.201))
+  For the purposes of the definition Canadian amateur athletic association in subsection (1), an association that devotes any part of its resources to the direct or indirect support of, or opposition to, any political party or candidate for public office shall not be considered to devote that part of its resources to its exclusive purpose and exclusive function.
+
+((6.21))
+  For greater certainty, subject to subsections (6.1) and (6.2), a registered charity with stated purposes that include the advancement of religion shall not have its registration revoked or be subject to any other penalty under Part V solely because it or any of its members, officials, supporters or adherents exercises, in relation to marriage between persons of the same sex, the freedom of conscience and religion guaranteed under the Canadian Charter of Rights and Freedoms .
+
+((6.3))
+  The Minister may, by notice sent by registered mail to a registered charity, on the Minister’s own initiative or on application made to the Minister in prescribed form, designate the charity to be a charitable organization, private foundation or public foundation and the charity shall be deemed to be registered as a charitable organization, private foundation or public foundation, as the case may be, for taxation years commencing after the day of mailing of the notice unless and until it is otherwise designated under this subsection or its registration is revoked under subsection 149.1(2), 149.1(3), 149.1(4), 149.1(4.1) or 168(2).
+
+((6.4))
+  Where an organization that
+
+((a))
+  has, on written application to the Minister of Communications describing all of its objects and activities, been designated by that Minister on approval of those objects and activities to be a national arts service organization,
+
+((b))
+  has, as its exclusive purpose and its exclusive function, the promotion of arts in Canada on a nation-wide basis,
+
+((c))
+  is resident in Canada and was formed or created in Canada, and
+
+((d))
+  complies with prescribed conditions
+
+((6.5))
+  The Minister of Communications may, at any time, revoke the designation of an organization made for the purpose of subsection 149.1(6.4) where
+
+((a))
+  an incorrect statement was made in the furnishing of information for the purpose of obtaining the designation, or
+
+((b))
+  the organization has amended its objects after its last designation was made,
+
+((7))
+  On application made to the Minister in prescribed form, the Minister may, in writing, designate a registered charity as a charity associated with one or more specified registered charities where the Minister is satisfied that the charitable aim or activity of each of the registered charities is substantially the same, and on and after a date specified in such a designation, the charities to which it relates shall, until such time, if any, as the Minister revokes the designation, be deemed to be associated.
+
+((8))
+  [Repealed, 2022, c. 19, s. 34]
+
+((9))
+  [Repealed, 2010, c. 25, s. 37]
+
+((10))
+  [Repealed, 2022, c. 10, s. 16]
+
+((10.1))
+  Subject to subsections (6.1) and (6.2), public policy dialogue and development activities carried on by an organization, corporation or trust in support of its stated purposes shall be considered to be carried on in furtherance of those purposes and not for any other purpose.
+
+((11))
+  For the purposes of this section and sections 149.2 and 188.1, each member of a partnership at any time is deemed at that time to own the portion of each property of the partnership equal to the proportion that the fair market value of the member’s interest in the partnership at that time is of the fair market value of all interests in the partnership at that time.
+
+((12))
+  For the purposes of this section,
+
+((a))
+  a corporation is controlled by a charitable foundation if more than 50% of the corporation’s issued share capital, having full voting rights under all circumstances, belongs to
+((i))
+    the foundation, or
+((ii))
+    the foundation and persons with whom the foundation does not deal at arm’s length,
+
+((b))
+  there shall be included in computing the income of a charity for a taxation year all gifts received by it in the year including gifts from any other charity but not including
+((i))
+    a designated gift,
+((ii))
+    any gift or portion of a gift in respect of which it is established that the donor is not a charity and
+((iii))
+    any gift or portion of a gift in respect of which it is established that the donor is a charity and that the gift was not made out of the income of the donor; and
+
+((c))
+  subsections 104(6) and 104(12) are not applicable in computing the income of a charitable foundation that is a trust.
+
+((13))
+  On application made to the Minister by a private foundation, the Minister may, on such terms and conditions as the Minister considers appropriate, designate the foundation to be a public foundation, and on and after the date specified in such a designation, the foundation to which it relates shall, until such time, if any, as the Minister revokes the designation, be deemed to be a public foundation.
+
+((14))
+  Every registered charity and registered Canadian amateur athletic association shall, within six months from the end of each taxation year of the charity or association and without notice or demand, file with the Minister both an information return and a public information return for the year in prescribed form and containing prescribed information.
+
+((14.1))
+  Every registered journalism organization shall, within six months from the end of each taxation year of the organization without notice or demand, file with the Minister both an information return and a public information return for the year in prescribed form and containing prescribed information including, for the public information return, for each donor whose total gifts to the organization in the year exceed $5,000, the name of the donor and the total amount donated.
+
+((15))
+  Notwithstanding section 241,
+
+((a))
+  the information contained in a public information return referred to in subsection (14) or (14.1), and the filing status of information returns required by that subsection, shall be communicated or otherwise made available to the public by the Minister in such manner as the Minister considers appropriate;
+
+((b))
+  the Minister may make available to the public in any manner that the Minister considers appropriate, in respect of each registered, or previously registered, charity, Canadian amateur athletic association, journalism organization and qualified donee referred to in paragraph (a) of the definition qualified donee in subsection (1),
+((i))
+    its name, address and date of registration,
+((ii))
+    in the case of a registered, or previously registered, charity, Canadian amateur athletic association or journalism organization, its registration number, and
+((iii))
+    the effective date of any suspension, revocation, annulment or termination of registration; and
+
+((c))
+  if, at any time during a taxation year of a private foundation that is a registered charity, the private foundation holds more than an insignificant interest in respect of a class of shares of the capital stock of a corporation, the Minister shall make available to the public in such manner as the Minister deems appropriate,
+((i))
+    the name of the corporation, and
+((ii))
+    in respect of each class of shares of the corporation, that portion of the total corporate holdings percentage of the private foundation in respect of the class that is attributable to
+
+((d))
+  [Repealed, 2017, c. 20, s. 25]
+
+((20))
+  Where a registered charity has expended a disbursement excess for a taxation year, the charity may, for the purpose of determining whether it complies with the requirements of paragraph (2)(b), (3)(b) or (4)(b), as the case may be, for the immediately preceding taxation year of the charity and five or less of its immediately subsequent taxation years, include in the computation of the amounts expended on charitable activities carried on by it and by way of gifts made by it that are qualifying disbursements, such portion of that disbursement excess as was not so included under this subsection for any preceding taxation year.
+
+((21))
+  For the purpose of subsection (20), disbursement excess , for a taxation year of a charity, means the amount, if any, by which the total of amounts expended in the year by the charity on charitable activities carried on by it and by way of gifts made by it that are qualifying disbursements exceeds its disbursement quota for the year.
+
+((22))
+  The Minister may, by registered mail, give notice to a person that the application of the person for registration as a registered charity, registered Canadian amateur athletic association, registered journalism organization or qualified donee referred to in subparagraph (a)(i) or (iii) of the definition qualified donee in subsection (1) is refused.
+
+((23))
+  The Minister may, by registered mail, give notice to a person that the registration of the person as a registered charity is annulled and deemed not to have been so registered, if the person was so registered by the Minister in error or the person has, solely as a result of a change in law, ceased to be a charity.
+
+((24))
+  An official receipt referred to in Part XXXV of the Income Tax Regulations issued, by a person whose registration has been annulled under subsection (23), before that annulment is, if the receipt would have been valid were the person a registered charity at the time the receipt was issued, deemed to be a valid receipt under that Part.
+
+((25))
+  The Minister may refuse to register a charity or Canadian amateur athletic association that has applied for registration as a registered charity or registered Canadian amateur athletic association if
+
+((a))
+  the application for registration is made on its behalf by an ineligible individual;
+
+((b))
+  an ineligible individual is a director, trustee, officer or like official of the charity or association, or controls or manages the charity or association, directly or indirectly, in any manner whatever; or
+
+((c))
+  the charity or association has accepted a gift from a foreign state, as defined in section 2 of the State Immunity Act , that is set out on the list referred to in subsection 6.1(2) of that Act.
+
+((26))
+  For the purposes of subparagraph (a)(v) of the definition qualified donee in subsection (1), the Minister may register, in consultation with the Minister of Finance, a foreign charity for a 24-month period that includes the time at which Her Majesty in right of Canada has made a gift to the foreign charity, if
+
+((a))
+  the foreign charity is not resident in Canada; and
+
+((b))
+  the Minister is satisfied that the foreign charity is
+((i))
+    carrying on relief activities in response to a disaster,
+((ii))
+    providing urgent humanitarian aid, or
+((iii))
+    carrying on activities in the national interest of Canada.
+
+
+Section 149.2 — Material and insignificant interests
+----------------------------------------------------
+((1))
+  In this section and section 149.1,
+
+((a))
+  a person has, at any time, a material interest in respect of a class of shares of the capital stock of a corporation if, at that time,
+((i))
+    the percentage of the shares of that class held by the person exceeds 0.5% of all the issued and outstanding shares of that class, or
+((ii))
+    the fair market value of the shares so held exceeds $100,000; and
+
+((b))
+  a private foundation has, at any time, an insignificant interest in respect of a class of shares of the capital stock of a corporation if, at that time, the percentage of shares of that class held by the private foundation does not exceed 2% of all the issued and outstanding shares of that class.
+
+((2))
+  If a private foundation or a relevant person in respect of the private foundation has engaged in one or more transactions or series of transactions or events, a purpose of which may reasonably be considered to be to avoid the application of the definition material transaction , each of those transactions or series of transactions or events is deemed to be a material transaction.
+
+((2.1))
+  For the purposes of the definition equity percentage , and subparagraph (b)(iii) of the definition exempt shares , in subsection 149.1(1), a person who, if paragraph 251(5)(b) applied would be deemed by that paragraph to have the same position in relation to the control of a corporation as if the person owned a share, is deemed to own the share.
+
+((3))
+  The net increase in the excess corporate holdings percentage of a private foundation for a taxation year, in respect of a class of shares of the capital stock of a corporation, is the number of percentage points, if any, determined by the formula
+
+((4))
+  The net decrease in the excess corporate holdings percentage of a private foundation for a taxation year, in respect of a class of shares of the capital stock of a corporation, is the number of percentage points, if any, by which the percentage determined for B in the formula in subsection (3) for the taxation year exceeds the percentage determined for A in that formula for the taxation year.
+
+((5))
+  For the purpose of the description of B in the definition divestment obligation percent-age in subsection 149.1(1), the net increase in the excess corporate holdings percentage of a private foundation in respect of a class of shares of the capital stock of a corporation, for a taxation year (in this subsection referred to as the “current year”) is to be allocated in the following order:
+
+((a))
+  first to the divestment obligation percent-age of the private foundation in respect of that class for the current year, to the extent that the private foundation has in the current year acquired for consideration shares of that class;
+
+((b))
+  then to the divestment obligation percent-age of the private foundation in respect of that class for its fifth subsequent taxation year, to the extent of the lesser of
+((i))
+    that portion of the net increase in the excess corporate holdings percentage of the private foundation in respect of that class for the current year that is not allocated under paragraph (a), and
+((ii))
+    the percentage of the issued and outstanding shares of that class that were acquired by the private foundation in the current year by way of bequest;
+
+((c))
+  then to the divestment obligation percent-age of the private foundation in respect of that class for its second subsequent taxation year, to the extent of the lesser of
+((i))
+    that portion of the net increase in the excess corporate holdings percentage of the private foundation in respect of that class for the current year that is not allocated under paragraph (a) or (b), and
+((ii))
+    the total of
+
+((d))
+  then to the divestment obligation percent-age of the private foundation in respect of that class for its subsequent taxation year, to the extent of that portion of the net increase in the excess corporate holdings percentage of the private foundation in respect of that class for the current year that is not allocated under paragraph (a), (b) or (c).
+
+((6))
+  Notwithstanding subsection (5), on application by a private foundation, the Minister may, if the Minister believes it would be just and equitable to do so, reallocate any portion of the net increase in the excess corporate holdings percentage of the private foundation in respect of a class of shares of the capital stock of a corporation for a taxation year, that would otherwise be allocated under subsection (5) to the private foundation’s divestment obligation percentage in respect of that class for a particular taxation year, to the private foundation’s divestment obligation percentage in respect of that class for any of the ten taxation years subsequent to the particular taxation year.
+
+((7))
+  For the purpose of the description of C in the definition divestment obligation percent-age in subsection 149.1(1), the net decrease in the excess corporate holdings percentage of a private foundation in respect of a class of shares of the capital stock of a corporation for a taxation year (in this subsection referred to as the “current year”) is to be allocated in the following order:
+
+((a))
+  first, to the divestment obligation percentage of the private foundation in respect of that class for the current year, to the extent of that divestment obligation percentage; and
+
+((b))
+  then to the divestment obligation percent-age of the private foundation in respect of that class for a subsequent taxation year of the private foundation (referred to in this paragraph as the “subject year”), to the extent of the lesser of
+((i))
+    that portion of the net decrease in the excess corporate holdings percentage of the private foundation in respect of that class for the current year that is not allocated under paragraph (a), or under this paragraph, to the divestment obligation percentage of the private foundation in respect of that class for a taxation year of the private foundation that precedes the subject year, and
+((ii))
+    the amount of the divestment obligation percentage of the private foundation in respect of that class for the subject year, calculated as at the end of the current year and without reference to this subsection.
+
+((8))
+  If the original corporate holdings percent-age of a private foundation in respect of a class of shares of the capital stock of a corporation exceeds 20%, for the purpose of applying the definition “excess corporate holdings percent-age” in subsection 149.1(1) to
+
+((a))
+  the first taxation year of the private foundation that begins after March 18, 2007, the reference to 20% in that definition in respect of that class is to be read as the original corporate holdings percentage of the private foundation in respect of that class;
+
+((b))
+  taxation years of the private foundation that are after the taxation year referred to in paragraph (a) and that begin before March 19, 2012, the reference to 20% in that definition in respect of that class is to be read as the greater of
+((i))
+    20%, and
+((ii))
+    the lesser of
+
+((c))
+  taxation years of the private foundation that begin after March 18, 2012 and before March 19, 2017, the reference to 20% in that definition in respect of that class is to be read as the greater of
+((i))
+    20%, and
+((ii))
+    the lesser of
+
+((d))
+  taxation years of the private foundation that begin after March 18, 2017 and before March 19, 2022, the reference to 20% in that definition in respect of that class is to be read as the greater of
+((i))
+    20%, and
+((ii))
+    the lesser of
+
+((e))
+  taxation years of the private foundation that begin after March 18, 2022 and before March 19, 2027, the reference to 20% in that definition in respect of that class is to be read as the greater of
+((i))
+    20%, and
+((ii))
+    the lesser of
+
+((9))
+  Subsection (10) applies for the purposes of applying section 149.1 and subsections (8) and 188.1(3.1) to a private foundation at a particular time if, both on March 18, 2007 and at the particular time,
+
+((a))
+  the private foundation was the sole trustee of a trust, or was a majority interest beneficiary (within the meaning assigned by section 251.1) of a trust more than 50% of the trustees of which were the private foundation and one or more relevant persons in respect of the private foundation; and
+
+((b))
+  the trust held one or more shares of a class of the capital stock of a corporation.
+
+((10))
+  If this subsection applies at a particular time to a private foundation in respect of shares of a class of the capital stock of a corporation held by a trust, the private foundation is deemed to hold at the particular time that number of those shares as is determined by the formula
+
+((11))
+  For the purpose of subsection (10), if the amount of income or capital of a trust that a person may receive as a beneficiary under the trust depends on the exercise by any person of, or the failure by any person to exercise, a discretionary power, that person is deemed to have fully exercised, or to have failed to exercise, the power, as the case may be.
+
