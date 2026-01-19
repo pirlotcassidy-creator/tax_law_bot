@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-"""
-Create chunks from division text files for RAG.
-Chunks are in JSON format with overlap and metadata.
-"""
 
 import json
 import re
@@ -125,7 +120,7 @@ def create_chunks_with_overlap(
                 current_sentence = ""
             continue
         
-        # Check if line starts a new paragraph/subsection (e.g., "((a))", "((1))")
+
         if re.match(r'^\(\([^)]+\)\)', line):
             if current_sentence:
                 sentences.append(current_sentence)
@@ -293,4 +288,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
